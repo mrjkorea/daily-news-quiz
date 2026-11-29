@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-01",
+  "date": "2026-12-01",
+  "title": "Daily News Quiz · 2026-12-01",
+  "headline": "A cheap long distance airline stops every flight",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Which airline suspended all its flights?",
+      "choices": [
+        "Pakistan International Airlines",
+        "Spirit Airlines",
+        "British Airways",
+        "Norwegian Air",
+        "Norse Atlantic Airways"
+      ],
+      "answerIndex": 4,
+      "hintKo": "The name has Norse in it, like the old people of Norway.",
+      "hintI18n": {
+        "en": "The name has Norse in it, like the old people of Norway.",
+        "ko": "이름에 노르스(Norse)가 들어 있어요. 노르웨이의 옛 사람들을 가리키는 말이에요.",
+        "zh-Hans": "名字里有“Norse”，指的是挪威的古老民族。",
+        "ja": "名前に「Norse」が入っていて、ノルウェーの古い人々を指します。",
+        "es": "El nombre contiene «Norse», como el antiguo pueblo de Noruega.",
+        "hi": "नाम में “Norse” है, जो नॉर्वे के पुराने लोगों जैसा है।",
+        "de": "Der Name enthält „Norse“, wie das alte Volk aus Norwegen.",
+        "vi": "Tên có chữ “Norse”, giống như người cổ ở Na Uy.",
+        "pt-BR": "O nome tem “Norse”, como o povo antigo da Noruega.",
+        "id": "Namanya mengandung “Norse”, seperti orang-orang kuno Norwegia.",
+        "fr": "Le nom contient « Norse », comme les anciens peuples de Norvège.",
+        "ar": "يحتوي الاسم على “Norse”، مثل شعب النرويج القديم.",
+        "tr": "İsimde “Norse” var; Norveç’in eski halkı gibi.",
+        "it": "Il nome contiene “Norse”, come gli antichi popoli della Norvegia.",
+        "pl": "Nazwa zawiera „Norse”, podobnie jak dawni mieszkańcy Norwegii."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "What did the companies that own the planes do?",
+      "choices": [
+        "They gave the airline free fuel",
+        "They moved the planes to Asia",
+        "They bought new planes for the airline",
+        "They ended the lease agreements for all twelve planes",
+        "They sold the planes to the government"
+      ],
+      "answerIndex": 3,
+      "hintKo": "The planes are not owned by the airline.",
+      "hintI18n": {
+        "en": "The planes are not owned by the airline.",
+        "ko": "비행기들은 그 항공사의 소유가 아닙니다.",
+        "zh-Hans": "这些飞机不属于这家航空公司。",
+        "ja": "その飛行機は航空会社の所有ではありません。",
+        "es": "Los aviones no son propiedad de la aerolínea.",
+        "hi": "विमान एयरलाइन के स्वामित्व में नहीं हैं।",
+        "de": "Die Flugzeuge gehören nicht der Fluggesellschaft.",
+        "vi": "Những chiếc máy bay không thuộc sở hữu của hãng hàng không.",
+        "pt-BR": "Os aviões não pertencem à companhia aérea.",
+        "id": "Pesawat-pesawat itu bukan milik maskapai.",
+        "fr": "Les avions n’appartiennent pas à la compagnie aérienne.",
+        "ar": "الطائرات ليست مملوكة لشركة الطيران.",
+        "tr": "Uçaklar havayoluna ait değil.",
+        "it": "Gli aerei non sono di proprietà della compagnia aerea.",
+        "pl": "Samoloty nie należą do linii lotniczych."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "When did the airline stop flying?",
+      "choices": [
+        "On Wednesday",
+        "Last spring",
+        "In January",
+        "On Friday evening",
+        "On Sunday"
+      ],
+      "answerIndex": 0,
+      "hintKo": "It was the middle of the working week.",
+      "hintI18n": {
+        "en": "It was the middle of the working week.",
+        "ko": "근무하는 주의 한가운데였어요.",
+        "zh-Hans": "那是工作周的中段。",
+        "ja": "それは勤務週の真ん中でした。",
+        "es": "Era la mitad de la semana laboral.",
+        "hi": "यह कार्य सप्ताह के बीच में था।",
+        "de": "Es war die Mitte der Arbeitswoche.",
+        "vi": "Đó là giữa tuần làm việc.",
+        "pt-BR": "Era o meio da semana de trabalho.",
+        "id": "Itu pertengahan minggu kerja.",
+        "fr": "C’était au milieu de la semaine de travail.",
+        "ar": "كان ذلك في منتصف أسبوع العمل.",
+        "tr": "Çalışma haftasının ortasıydı.",
+        "it": "Era a metà della settimana lavorativa.",
+        "pl": "To był środek tygodnia pracy."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "Where is the airline from?",
+      "choices": [
+        "Italy",
+        "Nigeria",
+        "Australia",
+        "Canada",
+        "Norway"
+      ],
+      "answerIndex": 4,
+      "hintKo": "The airline comes from the same country as the Vikings.",
+      "hintI18n": {
+        "en": "The airline comes from the same country as the Vikings.",
+        "ko": "그 항공사는 바이킹과 같은 나라 출신입니다.",
+        "zh-Hans": "这家航空公司来自和维京人相同的国家。",
+        "ja": "その航空会社はバイキングと同じ国出身です。",
+        "es": "La aerolínea es del mismo país que los vikingos.",
+        "hi": "यह एयरलाइन उसी देश की है जिसके वाइकिंग थे।",
+        "de": "Die Fluggesellschaft kommt aus demselben Land wie die Wikinger.",
+        "vi": "Hãng hàng không này đến từ cùng quốc gia với người Viking.",
+        "pt-BR": "A companhia aérea vem do mesmo país que os vikings.",
+        "id": "Maskapai ini berasal dari negara yang sama dengan orang Viking.",
+        "fr": "La compagnie aérienne vient du même pays que les Vikings.",
+        "ar": "شركة الطيران من نفس بلد الفايكنغ.",
+        "tr": "Havayolu, Vikinglerle aynı ülkeden.",
+        "it": "La compagnia aerea viene dallo stesso paese dei Vichinghi.",
+        "pl": "Te linie lotnicze pochodzą z tego samego kraju co Wikingowie."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "Why did the airline's problems get worse this year?",
+      "choices": [
+        "Its pilots went on strike for a year",
+        "Too many planes were new",
+        "Fuel prices rose sharply",
+        "It sold too many cheap tickets",
+        "The government closed all airports"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Look for the word fuel in the story.",
+      "hintI18n": {
+        "en": "Look for the word fuel in the story.",
+        "ko": "이야기에서 ‘연료’라는 단어를 찾아보세요.",
+        "zh-Hans": "在故事中找“fuel（燃料）”这个词。",
+        "ja": "物語の中で「fuel（燃料）」という単語を探してください。",
+        "es": "Busca la palabra «fuel» (combustible) en la historia.",
+        "hi": "कहानी में “fuel” (ईंधन) शब्द खोजें।",
+        "de": "Suche in der Geschichte nach dem Wort „fuel“ (Treibstoff).",
+        "vi": "Hãy tìm từ “fuel” (nhiên liệu) trong câu chuyện.",
+        "pt-BR": "Procure a palavra “fuel” (combustível) na história.",
+        "id": "Cari kata “fuel” (bahan bakar) dalam cerita.",
+        "fr": "Cherchez le mot « fuel » (carburant) dans l’histoire.",
+        "ar": "ابحث عن كلمة “fuel” (وقود) في القصة.",
+        "tr": "Hikâyede “fuel” (yakıt) kelimesini arayın.",
+        "it": "Cerca la parola “fuel” (carburante) nella storia.",
+        "pl": "Poszukaj w opowieści słowa „fuel” (paliwo)."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "How much did the airline lose in the first half of the year?",
+      "choices": [
+        "Nine million dollars",
+        "Ninety four point six million dollars",
+        "Twenty million pounds",
+        "One hundred dollars",
+        "Three billion dollars"
+      ],
+      "answerIndex": 1,
+      "hintKo": "The number starts with ninety and has a point six.",
+      "hintI18n": {
+        "en": "The number starts with ninety and has a point six.",
+        "ko": "그 숫자는 90으로 시작하고 소수점 6이 붙습니다.",
+        "zh-Hans": "这个数字以九十开头，后面是零点六。",
+        "ja": "その数は90で始まり、小数点以下が6です。",
+        "es": "El número empieza por noventa y tiene un punto seis.",
+        "hi": "संख्या नब्बे से शुरू होती है और उसमें दशमलव छह है।",
+        "de": "Die Zahl beginnt mit neunzig und hat ein Komma sechs.",
+        "vi": "Con số bắt đầu bằng chín mươi và có phẩy sáu.",
+        "pt-BR": "O número começa com noventa e tem uma vírgula seguida de seis.",
+        "id": "Angka itu dimulai dengan sembilan puluh dan ada koma enam.",
+        "fr": "Le nombre commence par quatre-vingt-dix et a une virgule six.",
+        "ar": "الرقم يبدأ بتسعين وفيه فاصلة ستة.",
+        "tr": "Sayı doksanla başlıyor ve virgülden sonra altı var.",
+        "it": "Il numero inizia con novanta e ha una virgola sei.",
+        "pl": "Liczba zaczyna się od dziewięćdziesięciu i ma przecinek sześć."
+      }
+    }
+  ]
+}

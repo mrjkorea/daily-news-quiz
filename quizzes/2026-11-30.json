@@ -1,0 +1,195 @@
+{
+  "id": "2026-11-30",
+  "date": "2026-11-30",
+  "title": "Daily News Quiz · 2026-11-30",
+  "headline": "A cyber attack closes Britain's benefit and pension services",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Which British department confirmed the cyber attack?",
+      "choices": [
+        "The Department for Work and Pensions",
+        "The Department of Health",
+        "The Home Office",
+        "The Bank of England",
+        "The Ministry of Defence"
+      ],
+      "answerIndex": 0,
+      "hintKo": "It pays pensions and benefits, so its name has work and pensions in it.",
+      "hintI18n": {
+        "en": "It pays pensions and benefits, so its name has work and pensions in it.",
+        "ko": "연금과 복지급여를 지급하는 부서라서 이름에 ‘일과 연금’이 들어갑니다.",
+        "zh-Hans": "它负责发放养老金和福利，所以名称里有“工作与养老金”。",
+        "ja": "年金と給付を支払う部署なので、名前には「仕事と年金」が入っています。",
+        "es": "Paga pensiones y prestaciones, así que su nombre incluye trabajo y pensiones.",
+        "hi": "यह पेंशन और लाभ देता है, इसलिए इसके नाम में काम और पेंशन शामिल है।",
+        "de": "Es zahlt Renten und Sozialleistungen aus, daher enthält sein Name Arbeit und Rente.",
+        "vi": "Cơ quan này trả lương hưu và phúc lợi, nên tên của nó có chữ việc làm và lương hưu.",
+        "pt-BR": "Ele paga pensões e benefícios, por isso o nome inclui trabalho e pensões.",
+        "id": "Ini membayar pensiun dan tunjangan, jadi namanya memuat kata kerja dan pensiun.",
+        "fr": "Il verse des pensions et des prestations, donc son nom contient travail et pensions.",
+        "ar": "إنها تدفع المعاشات والمزايا، لذا يتضمن اسمها العمل والمعاشات.",
+        "tr": "Emekli aylıkları ve sosyal yardımlar ödüyor, bu yüzden adında çalışma ve emeklilik geçiyor.",
+        "it": "Paga pensioni e sussidi, quindi il suo nome contiene lavoro e pensioni.",
+        "pl": "Wypłaca emerytury i świadczenia, więc jego nazwa zawiera pracę i emerytury."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "What did the department do with its online services?",
+      "choices": [
+        "It sold them to a private company",
+        "It took them offline to protect the public",
+        "It moved them to another country",
+        "It opened them to everyone",
+        "It closed the whole department forever"
+      ],
+      "answerIndex": 1,
+      "hintKo": "Safety first: they stopped the service instead of leaving it open.",
+      "hintI18n": {
+        "en": "Safety first: they stopped the service instead of leaving it open.",
+        "ko": "안전이 우선이라서 서비스를 열어 두지 않고 중단했습니다.",
+        "zh-Hans": "安全第一：他们没有让服务保持开放，而是停止了服务。",
+        "ja": "安全第一で、サービスを開いたままにせず停止しました。",
+        "es": "La seguridad primero: detuvieron el servicio en lugar de dejarlo abierto.",
+        "hi": "सुरक्षा पहले: उन्होंने सेवा को खुला छोड़ने के बजाय उसे रोक दिया।",
+        "de": "Sicherheit zuerst: Sie stoppten den Dienst, statt ihn offen zu lassen.",
+        "vi": "An toàn là trên hết: họ đã dừng dịch vụ thay vì để nó mở.",
+        "pt-BR": "Segurança em primeiro lugar: eles pararam o serviço em vez de deixá-lo aberto.",
+        "id": "Utamakan keamanan: mereka menghentikan layanan daripada membiarkannya terbuka.",
+        "fr": "La sécurité avant tout : ils ont arrêté le service au lieu de le laisser ouvert.",
+        "ar": "الأمان أولاً: أوقفوا الخدمة بدلاً من تركها مفتوحة.",
+        "tr": "Önce güvenlik: hizmeti açık bırakmak yerine durdurdular.",
+        "it": "La sicurezza prima di tutto: hanno fermato il servizio invece di lasciarlo aperto.",
+        "pl": "Bezpieczeństwo przede wszystkim: zatrzymali usługę, zamiast zostawiać ją otwartą."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "When did the minister learn about the incident?",
+      "choices": [
+        "On Monday afternoon",
+        "Overnight between Thursday and Friday",
+        "Two weeks ago",
+        "On Saturday evening",
+        "At the start of the summer"
+      ],
+      "answerIndex": 1,
+      "hintKo": "Late at night, between two weekdays.",
+      "hintI18n": {
+        "en": "Late at night, between two weekdays.",
+        "ko": "평일 두 날 사이의 늦은 밤이에요.",
+        "zh-Hans": "在一个深夜，位于两个工作日之间。",
+        "ja": "平日と平日の間の、夜遅くです。",
+        "es": "Tarde en la noche, entre dos días laborables.",
+        "hi": "देर रात, दो कार्यदिवसों के बीच।",
+        "de": "Spät in der Nacht, zwischen zwei Wochentagen.",
+        "vi": "Đêm muộn, giữa hai ngày trong tuần.",
+        "pt-BR": "Tarde da noite, entre dois dias úteis.",
+        "id": "Larut malam, di antara dua hari kerja.",
+        "fr": "Tard dans la nuit, entre deux jours de semaine.",
+        "ar": "في وقت متأخر من الليل، بين يومي عمل.",
+        "tr": "Gece geç saatte, iki hafta içi günü arasında.",
+        "it": "A tarda notte, tra due giorni feriali.",
+        "pl": "Późno w nocy, między dwoma dniami roboczymi."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "Where does the department pay benefits and pensions?",
+      "choices": [
+        "In Britain",
+        "In Canada",
+        "In Japan",
+        "In Brazil",
+        "In Egypt"
+      ],
+      "answerIndex": 0,
+      "hintKo": "The story is about the government in London.",
+      "hintI18n": {
+        "en": "The story is about the government in London.",
+        "ko": "이 이야기는 런던의 정부에 관한 것입니다.",
+        "zh-Hans": "这件事说的是伦敦的政府。",
+        "ja": "この話はロンドンの政府についてです。",
+        "es": "La historia trata sobre el gobierno de Londres.",
+        "hi": "यह कहानी लंदन की सरकार के बारे में है।",
+        "de": "In der Geschichte geht es um die Regierung in London.",
+        "vi": "Câu chuyện nói về chính phủ ở London.",
+        "pt-BR": "A história é sobre o governo em Londres.",
+        "id": "Kisah ini tentang pemerintah di London.",
+        "fr": "L’histoire concerne le gouvernement à Londres.",
+        "ar": "القصة عن الحكومة في لندن.",
+        "tr": "Hikâye Londra'daki hükümetle ilgili.",
+        "it": "La storia riguarda il governo a Londra.",
+        "pl": "Ta historia dotyczy rządu w Londynie."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "Why did the government keep the systems offline?",
+      "choices": [
+        "To save electricity",
+        "To train new staff",
+        "To protect people and their personal data",
+        "To change the website colours",
+        "Because the offices were closed"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Look for the words safe and protect.",
+      "hintI18n": {
+        "en": "Look for the words safe and protect.",
+        "ko": "‘안전’과 ‘보호’라는 단어를 찾아보세요.",
+        "zh-Hans": "找找“安全”和“保护”这两个词。",
+        "ja": "「安全」と「守る」という言葉を探してください。",
+        "es": "Busca las palabras seguro y proteger.",
+        "hi": "‘सुरक्षित’ और ‘बचाना’ शब्दों को खोजें।",
+        "de": "Suche nach den Wörtern sicher und schützen.",
+        "vi": "Hãy tìm các từ an toàn và bảo vệ.",
+        "pt-BR": "Procure as palavras seguro e proteger.",
+        "id": "Cari kata aman dan lindungi.",
+        "fr": "Cherchez les mots sûr et protéger.",
+        "ar": "ابحث عن كلمتي آمن ويحمي.",
+        "tr": "Güvenli ve korumak kelimelerini arayın.",
+        "it": "Cerca le parole sicuro e proteggere.",
+        "pl": "Szukaj słów bezpieczny i chronić."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "How much data does the department keep, by its own plan?",
+      "choices": [
+        "About twenty seven petabytes",
+        "About two gigabytes",
+        "About five hundred megabytes",
+        "About one terabyte",
+        "About ninety kilobytes"
+      ],
+      "answerIndex": 0,
+      "hintKo": "One petabyte is one million gigabytes, so this is a very big number.",
+      "hintI18n": {
+        "en": "One petabyte is one million gigabytes, so this is a very big number.",
+        "ko": "1페타바이트는 100만 기가바이트이므로 아주 큰 숫자입니다.",
+        "zh-Hans": "一拍字节等于一百万吉字节，所以这是一个非常大的数字。",
+        "ja": "1ペタバイトは100万ギガバイトなので、これは非常に大きな数字です。",
+        "es": "Un petabyte es un millón de gigabytes, así que es un número muy grande.",
+        "hi": "एक पेटाबाइट दस लाख गीगाबाइट होता है, इसलिए यह बहुत बड़ी संख्या है।",
+        "de": "Ein Petabyte sind eine Million Gigabyte, also ist das eine sehr große Zahl.",
+        "vi": "Một petabyte là một triệu gigabyte, nên đây là một con số rất lớn.",
+        "pt-BR": "Um petabyte é um milhão de gigabytes, então este é um número muito grande.",
+        "id": "Satu petabyte sama dengan satu juta gigabyte, jadi ini angka yang sangat besar.",
+        "fr": "Un pétaoctet représente un million de gigaoctets, donc c’est un très grand nombre.",
+        "ar": "البيتابايت الواحد يساوي مليون جيجابايت، لذا هذا رقم كبير جدًا.",
+        "tr": "Bir petabayt bir milyon gigabayttır, yani bu çok büyük bir sayıdır.",
+        "it": "Un petabyte equivale a un milione di gigabyte, quindi è un numero molto grande.",
+        "pl": "Jeden petabajt to milion gigabajtów, więc to bardzo duża liczba."
+      }
+    }
+  ]
+}

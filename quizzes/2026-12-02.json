@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-02",
+  "date": "2026-12-02",
+  "title": "Daily News Quiz · 2026-12-02",
+  "headline": "New satellite pictures show that some African cities are sinking",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Who led the new study?",
+      "choices": [
+        "A satellite company in Europe",
+        "The city government of Lagos",
+        "Students at a school in Egypt",
+        "Researchers at Virginia Tech",
+        "The United Nations climate panel"
+      ],
+      "answerIndex": 3,
+      "hintKo": "The team works at a university in the United States.",
+      "hintI18n": {
+        "en": "The team works at a university in the United States.",
+        "ko": "그 팀은 미국의 한 대학에서 일합니다.",
+        "zh-Hans": "这个团队在美国的一所大学工作。",
+        "ja": "そのチームはアメリカの大学で働いています。",
+        "es": "El equipo trabaja en una universidad de Estados Unidos.",
+        "hi": "यह टीम अमेरिका के एक विश्वविद्यालय में काम करती है।",
+        "de": "Das Team arbeitet an einer Universität in den USA.",
+        "vi": "Nhóm này làm việc tại một trường đại học ở Hoa Kỳ.",
+        "pt-BR": "A equipe trabalha em uma universidade nos Estados Unidos.",
+        "id": "Tim ini bekerja di sebuah universitas di Amerika Serikat.",
+        "fr": "L'équipe travaille dans une université aux États-Unis.",
+        "ar": "يعمل الفريق في جامعة في الولايات المتحدة.",
+        "tr": "Ekip Amerika Birleşik Devletleri'ndeki bir üniversitede çalışıyor.",
+        "it": "Il team lavora in un'università negli Stati Uniti.",
+        "pl": "Zespół pracuje na uniwersytecie w Stanach Zjednoczonych."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "What did the satellites measure?",
+      "choices": [
+        "The number of new buildings",
+        "How much rain fell",
+        "The width of the rivers",
+        "The temperature of the sea",
+        "How much the ground moved"
+      ],
+      "answerIndex": 4,
+      "hintKo": "The pictures came from space.",
+      "hintI18n": {
+        "en": "The pictures came from space.",
+        "ko": "그 사진들은 우주에서 왔습니다.",
+        "zh-Hans": "这些图片来自太空。",
+        "ja": "その写真は宇宙から来ました。",
+        "es": "Las imágenes vinieron del espacio.",
+        "hi": "तस्वीरें अंतरिक्ष से आईं।",
+        "de": "Die Bilder kamen aus dem Weltraum.",
+        "vi": "Những bức ảnh đến từ không gian.",
+        "pt-BR": "As imagens vieram do espaço.",
+        "id": "Gambar-gambar itu datang dari luar angkasa.",
+        "fr": "Les images venaient de l'espace.",
+        "ar": "جاءت الصور من الفضاء.",
+        "tr": "Görüntüler uzaydan geldi.",
+        "it": "Le immagini sono arrivate dallo spazio.",
+        "pl": "Zdjęcia pochodziły z kosmosu."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "When could seven million people be at risk of floods?",
+      "choices": [
+        "By the year two thousand",
+        "In twenty twenty seven",
+        "In a thousand years",
+        "Next summer",
+        "By twenty fifty"
+      ],
+      "answerIndex": 4,
+      "hintKo": "The number is only about twenty four years away.",
+      "hintI18n": {
+        "en": "The number is only about twenty four years away.",
+        "ko": "그때까지 약 24년밖에 남지 않았습니다.",
+        "zh-Hans": "这大约只是二十四年后的事。",
+        "ja": "それは約24年先のことです。",
+        "es": "Eso está a solo unos veinticuatro años de distancia.",
+        "hi": "यह केवल लगभग चौबीस साल बाद की बात है।",
+        "de": "Das ist nur etwa vierundzwanzig Jahre entfernt.",
+        "vi": "Điều đó chỉ còn khoảng hai mươi bốn năm nữa.",
+        "pt-BR": "Isso está a apenas cerca de vinte e quatro anos de distância.",
+        "id": "Itu hanya sekitar dua puluh empat tahun lagi.",
+        "fr": "C'est seulement dans environ vingt-quatre ans.",
+        "ar": "هذا على بعد نحو أربع وعشرين سنة فقط.",
+        "tr": "Bu, yalnızca yaklaşık yirmi dört yıl sonrası.",
+        "it": "Sono solo circa ventiquattro anni da adesso.",
+        "pl": "To tylko około dwadzieścia cztery lata od teraz."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "Where are the two cities that are sinking fastest?",
+      "choices": [
+        "In Canada and Chile",
+        "In Norway and Sweden",
+        "In Egypt and Nigeria",
+        "In Spain and Italy",
+        "In Japan and Korea"
+      ],
+      "answerIndex": 2,
+      "hintKo": "One city is in Egypt and the other is in Nigeria.",
+      "hintI18n": {
+        "en": "One city is in Egypt and the other is in Nigeria.",
+        "ko": "한 도시는 이집트에 있고 다른 도시는 나이지리아에 있습니다.",
+        "zh-Hans": "一座城市在埃及，另一座在尼日利亚。",
+        "ja": "一方の都市はエジプトにあり、もう一方はナイジェリアにあります。",
+        "es": "Una ciudad está en Egipto y la otra en Nigeria.",
+        "hi": "एक शहर मिस्र में है और दूसरा नाइजीरिया में है।",
+        "de": "Eine Stadt liegt in Ägypten und die andere in Nigeria.",
+        "vi": "Một thành phố ở Ai Cập và thành phố kia ở Nigeria.",
+        "pt-BR": "Uma cidade fica no Egito e a outra na Nigéria.",
+        "id": "Satu kota berada di Mesir dan yang lainnya di Nigeria.",
+        "fr": "Une ville se trouve en Égypte et l'autre au Nigeria.",
+        "ar": "إحدى المدينتين في مصر والأخرى في نيجيريا.",
+        "tr": "Şehirlerden biri Mısır'da, diğeri Nijerya'da.",
+        "it": "Una città si trova in Egitto e l'altra in Nigeria.",
+        "pl": "Jedno miasto jest w Egipcie, a drugie w Nigerii."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "Why does the ground go down under these cities?",
+      "choices": [
+        "Because it rains too often",
+        "Because the buildings are too light",
+        "Because the moon pulls it",
+        "Because too much water is taken from under the ground",
+        "Because the sea pushes it down"
+      ],
+      "answerIndex": 3,
+      "hintKo": "Look for the words water and ground.",
+      "hintI18n": {
+        "en": "Look for the words water and ground.",
+        "ko": "물과 땅이라는 단어를 찾아보세요.",
+        "zh-Hans": "找一找“水”和“地面”这两个词。",
+        "ja": "「水」と「地面」という言葉を探してください。",
+        "es": "Busca las palabras “agua” y “suelo”.",
+        "hi": "पानी और ज़मीन शब्दों को देखें।",
+        "de": "Suche nach den Wörtern „Wasser“ und „Boden“.",
+        "vi": "Hãy tìm các từ “nước” và “mặt đất”.",
+        "pt-BR": "Procure as palavras “água” e “solo”.",
+        "id": "Cari kata “air” dan “tanah”.",
+        "fr": "Cherchez les mots « eau » et « sol ».",
+        "ar": "ابحث عن كلمتي “الماء” و“الأرض”.",
+        "tr": "“Su” ve “zemin” kelimelerini arayın.",
+        "it": "Cerca le parole “acqua” e “terreno”.",
+        "pl": "Poszukaj słów „woda” i „grunt”."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "How much more could the sea rise around Alexandria by twenty fifty?",
+      "choices": [
+        "Five times more than the UN estimate",
+        "The same as the UN estimate",
+        "Thirty six percent more than the UN estimate",
+        "Ten percent less than the UN estimate",
+        "One hundred percent more than the UN estimate"
+      ],
+      "answerIndex": 2,
+      "hintKo": "The number has a three and a six in it.",
+      "hintI18n": {
+        "en": "The number has a three and a six in it.",
+        "ko": "그 숫자에는 3과 6이 들어 있습니다.",
+        "zh-Hans": "这个数字里有 3 和 6。",
+        "ja": "その数字には3と6が含まれています。",
+        "es": "El número contiene un tres y un seis.",
+        "hi": "उस संख्या में 3 और 6 हैं।",
+        "de": "Die Zahl enthält eine Drei und eine Sechs.",
+        "vi": "Con số đó có số ba và số sáu.",
+        "pt-BR": "O número contém um três e um seis.",
+        "id": "Angka itu berisi angka tiga dan enam.",
+        "fr": "Le nombre contient un trois et un six.",
+        "ar": "يحتوي هذا الرقم على ثلاثة وستة.",
+        "tr": "Bu sayının içinde üç ve altı var.",
+        "it": "Il numero contiene un tre e un sei.",
+        "pl": "Ta liczba zawiera trójkę i szóstkę."
+      }
+    }
+  ]
+}

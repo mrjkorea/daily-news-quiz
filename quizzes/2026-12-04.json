@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-04",
+  "date": "2026-12-04",
+  "title": "Daily News Quiz · 2026-12-04",
+  "headline": "Spain's young workers cannot afford to leave their parents' homes",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Who is Nuria Cifuentes?",
+      "choices": [
+        "The mayor of Valencia",
+        "A member of the Spanish parliament",
+        "A teacher in Barcelona",
+        "A young sports journalist in Valencia",
+        "A landlord in Madrid"
+      ],
+      "answerIndex": 3,
+      "hintKo": "She works in the city with the science museum like a whale.",
+      "hintI18n": {
+        "en": "She works in the city with the science museum like a whale.",
+        "ko": "그녀는 고래처럼 생긴 과학관이 있는 도시에서 일합니다.",
+        "zh-Hans": "她在有鲸鱼形状科学博物馆的城市工作。",
+        "ja": "彼女はクジラのような形の科学博物館がある都市で働いています。",
+        "es": "Ella trabaja en la ciudad con el museo de ciencias que parece una ballena.",
+        "hi": "वह उस शहर में काम करती है जहाँ व्हेल जैसा विज्ञान संग्रहालय है।",
+        "de": "Sie arbeitet in der Stadt mit dem Wissenschaftsmuseum, das wie ein Wal aussieht.",
+        "vi": "Cô ấy làm việc ở thành phố có bảo tàng khoa học trông như một con cá voi.",
+        "pt-BR": "Ela trabalha na cidade com o museu de ciências que parece uma baleia.",
+        "id": "Dia bekerja di kota dengan museum sains yang tampak seperti ikan paus.",
+        "fr": "Elle travaille dans la ville avec le musée des sciences qui ressemble à une baleine.",
+        "ar": "تعمل في المدينة التي بها متحف علوم يشبه الحوت.",
+        "tr": "O, balinaya benzeyen bilim müzesi olan şehirde çalışıyor.",
+        "it": "Lei lavora nella città con il museo della scienza che sembra una balena.",
+        "pl": "Ona pracuje w mieście z muzeum nauki, które wygląda jak wieloryb."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "What was the biggest issue in the election?",
+      "choices": [
+        "The national football team",
+        "Roads and bridges",
+        "The cost of housing",
+        "The weather",
+        "The price of food only"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Look for the word housing in the story.",
+      "hintI18n": {
+        "en": "Look for the word housing in the story.",
+        "ko": "이야기에서 ‘주거’라는 단어를 찾으세요.",
+        "zh-Hans": "在故事里找“住房”这个词。",
+        "ja": "物語の中で「住宅」という言葉を探してください。",
+        "es": "Busca la palabra vivienda en la historia.",
+        "hi": "कहानी में आवास शब्द खोजें।",
+        "de": "Suche im Text nach dem Wort Wohnen.",
+        "vi": "Tìm từ nhà ở trong câu chuyện.",
+        "pt-BR": "Procure a palavra habitação na história.",
+        "id": "Cari kata perumahan dalam cerita.",
+        "fr": "Cherche le mot logement dans l'histoire.",
+        "ar": "ابحث عن كلمة الإسكان في القصة.",
+        "tr": "Hikâyede konut kelimesini ara.",
+        "it": "Cerca la parola abitazione nella storia.",
+        "pl": "Poszukaj w tekście słowa „mieszkania”."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "Between which years did rents in Valencia rise by seventy eight percent?",
+      "choices": [
+        "Between the years nineteen ninety and two thousand",
+        "In the last three months",
+        "Between twenty twenty and twenty twenty five",
+        "Between the years two thousand and ten",
+        "Between twenty twenty five and twenty thirty"
+      ],
+      "answerIndex": 2,
+      "hintKo": "The five years start with twenty twenty.",
+      "hintI18n": {
+        "en": "The five years start with twenty twenty.",
+        "ko": "5년 기간은 2020년에 시작됩니다.",
+        "zh-Hans": "这五年从2020年开始。",
+        "ja": "その5年間は2020年から始まります。",
+        "es": "Los cinco años empiezan en 2020.",
+        "hi": "पाँच साल 2020 से शुरू होते हैं।",
+        "de": "Die fünf Jahre beginnen im Jahr 2020.",
+        "vi": "Khoảng năm năm bắt đầu từ năm 2020.",
+        "pt-BR": "Os cinco anos começam em 2020.",
+        "id": "Lima tahun itu dimulai pada 2020.",
+        "fr": "Les cinq années commencent en 2020.",
+        "ar": "تبدأ السنوات الخمس من عام 2020.",
+        "tr": "Beş yıl 2020'de başlıyor.",
+        "it": "I cinque anni iniziano nel 2020.",
+        "pl": "Te pięć lat zaczyna się w 2020 roku."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "Where did rents rise faster than in any other large Spanish city?",
+      "choices": [
+        "In Seville",
+        "In Bilbao",
+        "In Valencia",
+        "In Barcelona",
+        "In Madrid"
+      ],
+      "answerIndex": 2,
+      "hintKo": "The city is on the east coast.",
+      "hintI18n": {
+        "en": "The city is on the east coast.",
+        "ko": "그 도시는 동부 해안에 있습니다.",
+        "zh-Hans": "这座城市在东海岸。",
+        "ja": "その都市は東海岸にあります。",
+        "es": "La ciudad está en la costa este.",
+        "hi": "यह शहर पूर्वी तट पर है।",
+        "de": "Die Stadt liegt an der Ostküste.",
+        "vi": "Thành phố nằm ở bờ biển phía đông.",
+        "pt-BR": "A cidade fica na costa leste.",
+        "id": "Kota itu ada di pantai timur.",
+        "fr": "La ville est sur la côte est.",
+        "ar": "تقع المدينة على الساحل الشرقي.",
+        "tr": "Şehir doğu kıyısındadır.",
+        "it": "La città è sulla costa orientale.",
+        "pl": "To miasto leży na wschodnim wybrzeżu."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "Why do Nuria and Miguel still live with their families?",
+      "choices": [
+        "Because they prefer a long journey to work",
+        "Because they work in another country",
+        "Because they do not have jobs",
+        "Because rent costs too much for their salaries",
+        "Because they are still students"
+      ],
+      "answerIndex": 3,
+      "hintKo": "Their jobs do not pay enough for a flat.",
+      "hintI18n": {
+        "en": "Their jobs do not pay enough for a flat.",
+        "ko": "그들의 직장은 집을 구할 만큼 충분한 돈을 주지 않습니다.",
+        "zh-Hans": "他们的工作收入不够租一套公寓。",
+        "ja": "二人の仕事ではアパートを借りるのに十分なお金がもらえません。",
+        "es": "Sus trabajos no pagan lo suficiente para un piso.",
+        "hi": "उनकी नौकरियों से फ्लैट के लिए पर्याप्त पैसा नहीं मिलता।",
+        "de": "Ihre Jobs zahlen nicht genug für eine Wohnung.",
+        "vi": "Công việc của họ không trả đủ tiền cho một căn hộ.",
+        "pt-BR": "Os empregos deles não pagam o suficiente para um apartamento.",
+        "id": "Pekerjaan mereka tidak membayar cukup untuk sebuah flat.",
+        "fr": "Leurs emplois ne paient pas assez pour un appartement.",
+        "ar": "وظائفهم لا تدفع ما يكفي لشقة.",
+        "tr": "İşleri bir daire için yeterince ödemiyor.",
+        "it": "I loro lavori non pagano abbastanza per un appartamento.",
+        "pl": "Ich praca nie płaci wystarczająco na mieszkanie."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "How do protesters show their anger about housing?",
+      "choices": [
+        "They sing outside every bank",
+        "They jangle their house keys in the streets",
+        "They leave the country for a month",
+        "They stop paying all their taxes",
+        "They paint the houses white"
+      ],
+      "answerIndex": 1,
+      "hintKo": "Think of the sound of keys in a pocket.",
+      "hintI18n": {
+        "en": "Think of the sound of keys in a pocket.",
+        "ko": "주머니 속 열쇠 소리를 생각해 보세요.",
+        "zh-Hans": "想想口袋里钥匙的声音。",
+        "ja": "ポケットの中の鍵の音を思い浮かべてください。",
+        "es": "Piensa en el sonido de las llaves en un bolsillo.",
+        "hi": "जेब में चाबियों की आवाज़ के बारे में सोचें।",
+        "de": "Denk an das Geräusch von Schlüsseln in einer Tasche.",
+        "vi": "Hãy nghĩ đến tiếng chìa khóa trong túi.",
+        "pt-BR": "Pense no som de chaves no bolso.",
+        "id": "Pikirkan suara kunci di dalam saku.",
+        "fr": "Pense au bruit des clés dans une poche.",
+        "ar": "فكر في صوت المفاتيح داخل الجيب.",
+        "tr": "Cebindeki anahtarların sesini düşün.",
+        "it": "Pensa al suono delle chiavi in tasca.",
+        "pl": "Pomyśl o dźwięku kluczy w kieszeni."
+      }
+    }
+  ]
+}

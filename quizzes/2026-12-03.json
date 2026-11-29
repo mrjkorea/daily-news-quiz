@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-03",
+  "date": "2026-12-03",
+  "title": "Daily News Quiz · 2026-12-03",
+  "headline": "The United States loses its measles free status",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Which organization took away the measles free status?",
+      "choices": [
+        "The American Football League",
+        "The World Trade Organization",
+        "The Red Cross",
+        "The European Space Agency",
+        "The Pan American Health Organization"
+      ],
+      "answerIndex": 4,
+      "hintKo": "The name of the group begins with Pan American.",
+      "hintI18n": {
+        "en": "The name of the group begins with Pan American.",
+        "ko": "그 단체의 이름은 '팬아메리칸'으로 시작합니다.",
+        "zh-Hans": "这个组织的名称以“Pan American”开头。",
+        "ja": "その団体の名前は「Pan American」で始まります。",
+        "es": "El nombre del grupo empieza con «Pan American».",
+        "hi": "समूह का नाम “Pan American” से शुरू होता है।",
+        "de": "Der Name der Gruppe beginnt mit „Pan American“.",
+        "vi": "Tên của nhóm bắt đầu bằng “Pan American”.",
+        "pt-BR": "O nome do grupo começa com “Pan American”.",
+        "id": "Nama kelompok itu diawali dengan “Pan American”.",
+        "fr": "Le nom du groupe commence par « Pan American ».",
+        "ar": "يبدأ اسم المجموعة بـ Pan American.",
+        "tr": "Grubun adı “Pan American” ile başlıyor.",
+        "it": "Il nome del gruppo inizia con “Pan American”.",
+        "pl": "Nazwa grupy zaczyna się od „Pan American”."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "What did the United States lose?",
+      "choices": [
+        "Its place in the United Nations",
+        "Its vaccine factories",
+        "Its hospitals in the south",
+        "Its children's health service",
+        "Its measles elimination status"
+      ],
+      "answerIndex": 4,
+      "hintKo": "The word is in the title of the story.",
+      "hintI18n": {
+        "en": "The word is in the title of the story.",
+        "ko": "그 단어는 이야기 제목에 들어 있습니다.",
+        "zh-Hans": "这个词在故事标题里。",
+        "ja": "その言葉は物語のタイトルにあります。",
+        "es": "La palabra está en el título de la historia.",
+        "hi": "वह शब्द कहानी के शीर्षक में है।",
+        "de": "Das Wort steht im Titel der Geschichte.",
+        "vi": "Từ đó có trong tiêu đề của câu chuyện.",
+        "pt-BR": "A palavra está no título da história.",
+        "id": "Kata itu ada di judul cerita.",
+        "fr": "Le mot se trouve dans le titre de l’histoire.",
+        "ar": "الكلمة موجودة في عنوان القصة.",
+        "tr": "Kelime hikâyenin başlığında geçiyor.",
+        "it": "La parola è nel titolo della storia.",
+        "pl": "To słowo jest w tytule opowieści."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "When can children in the United States get the two MMR shots?",
+      "choices": [
+        "Between the ages of ten and fifteen",
+        "Only after they are eighteen",
+        "Between the ages of one and six",
+        "Before they are born",
+        "At the age of thirty"
+      ],
+      "answerIndex": 2,
+      "hintKo": "The ages are one and six.",
+      "hintI18n": {
+        "en": "The ages are one and six.",
+        "ko": "해당 나이는 1세와 6세입니다.",
+        "zh-Hans": "年龄是一岁和六岁。",
+        "ja": "年齢は1歳と6歳です。",
+        "es": "Las edades son uno y seis años.",
+        "hi": "उम्र एक और छह वर्ष है।",
+        "de": "Die Altersangaben sind eins und sechs Jahre.",
+        "vi": "Độ tuổi là một và sáu tuổi.",
+        "pt-BR": "As idades são um e seis anos.",
+        "id": "Usianya satu dan enam tahun.",
+        "fr": "Les âges sont un et six ans.",
+        "ar": "العمران هما سنة وست سنوات.",
+        "tr": "Yaşlar bir ve altıdır.",
+        "it": "Le età sono uno e sei anni.",
+        "pl": "Wiek to jeden i sześć lat."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "Where else did countries lose the same status this year?",
+      "choices": [
+        "In Japan and Korea",
+        "Nowhere else",
+        "In Europe, including Britain, Spain and Austria",
+        "In South America only",
+        "In Antarctica"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Think of countries across the Atlantic.",
+      "hintI18n": {
+        "en": "Think of countries across the Atlantic.",
+        "ko": "대서양 건너편 나라들을 생각해 보세요.",
+        "zh-Hans": "想想大西洋对岸的国家。",
+        "ja": "大西洋の向こう側の国々を考えてください。",
+        "es": "Piensa en países al otro lado del Atlántico.",
+        "hi": "अटलांटिक के उस पार के देशों के बारे में सोचें।",
+        "de": "Denken Sie an Länder auf der anderen Seite des Atlantiks.",
+        "vi": "Hãy nghĩ đến các nước bên kia Đại Tây Dương.",
+        "pt-BR": "Pense em países do outro lado do Atlântico.",
+        "id": "Pikirkan negara-negara di seberang Atlantik.",
+        "fr": "Pensez aux pays de l’autre côté de l’Atlantique.",
+        "ar": "فكّر في الدول الواقعة عبر المحيط الأطلسي.",
+        "tr": "Atlantik'in diğer tarafındaki ülkeleri düşünün.",
+        "it": "Pensa ai paesi dall’altra parte dell’Atlantico.",
+        "pl": "Pomyśl o krajach po drugiej stronie Atlantyku."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "Why did measles spread again?",
+      "choices": [
+        "Because hospitals closed",
+        "Because the virus became weaker",
+        "Because the vaccine stopped working completely",
+        "Because fewer children are vaccinated",
+        "Because the weather was cold"
+      ],
+      "answerIndex": 3,
+      "hintKo": "Look for the words vaccination and gap.",
+      "hintI18n": {
+        "en": "Look for the words vaccination and gap.",
+        "ko": "'예방접종'과 '격차'라는 말을 찾아보세요.",
+        "zh-Hans": "找找“疫苗接种”和“缺口”这两个词。",
+        "ja": "「予防接種」と「ギャップ」という言葉を探してください。",
+        "es": "Busca las palabras vacunación y brecha.",
+        "hi": "टीकाकरण और अंतर शब्दों को देखें।",
+        "de": "Suchen Sie nach den Wörtern Impfung und Lücke.",
+        "vi": "Hãy tìm các từ tiêm chủng và khoảng trống.",
+        "pt-BR": "Procure as palavras vacinação e lacuna.",
+        "id": "Cari kata vaksinasi dan kesenjangan.",
+        "fr": "Cherchez les mots vaccination et écart.",
+        "ar": "ابحث عن كلمتي التطعيم والفجوة.",
+        "tr": "Aşılama ve boşluk kelimelerini arayın.",
+        "it": "Cerca le parole vaccinazione e divario.",
+        "pl": "Szukaj słów szczepienie i luka."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "How many measles cases did the country have this year?",
+      "choices": [
+        "Four thousand",
+        "Five hundred",
+        "Five thousand four hundred",
+        "Fifty thousand",
+        "Ninety seven"
+      ],
+      "answerIndex": 2,
+      "hintKo": "The number is between five thousand and six thousand.",
+      "hintI18n": {
+        "en": "The number is between five thousand and six thousand.",
+        "ko": "그 수는 5,000과 6,000 사이입니다.",
+        "zh-Hans": "这个数字在五千到六千之间。",
+        "ja": "その数は5,000と6,000の間です。",
+        "es": "El número está entre cinco mil y seis mil.",
+        "hi": "संख्या पाँच हज़ार और छह हज़ार के बीच है।",
+        "de": "Die Zahl liegt zwischen fünftausend und sechstausend.",
+        "vi": "Con số nằm giữa năm nghìn và sáu nghìn.",
+        "pt-BR": "O número está entre cinco mil e seis mil.",
+        "id": "Angkanya antara lima ribu dan enam ribu.",
+        "fr": "Le nombre est entre cinq mille et six mille.",
+        "ar": "الرقم بين خمسة آلاف وستة آلاف.",
+        "tr": "Sayı beş bin ile altı bin arasında.",
+        "it": "Il numero è tra cinquemila e seimila.",
+        "pl": "Liczba jest między pięć tysięcy a sześć tysięcy."
+      }
+    }
+  ]
+}
