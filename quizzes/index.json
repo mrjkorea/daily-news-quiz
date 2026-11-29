@@ -754,5 +754,12 @@
     "title": "Daily News Quiz · 2026-11-30",
     "questionCount": 6,
     "data": "quizzes/2026-11-30.json"
+  },
+  {
+    "id": "2026-12-01",
+    "date": "2026-12-01",
+    "title": "Daily News Quiz · 2026-12-01",
+    "questionCount": 6,
+    "data": "quizzes/2026-12-01.json"
   }
 ]
