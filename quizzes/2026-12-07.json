@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-07",
+  "date": "2026-12-07",
+  "title": "Daily News Quiz · 2026-12-07",
+  "headline": "Hospitals fill early as flu arrives weeks ahead of normal",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Who asked people in England to take the flu vaccine?",
+      "choices": [
+        "The manager of a supermarket",
+        "The health secretary",
+        "A famous footballer",
+        "The mayor of London",
+        "The head of the army"
+      ],
+      "answerIndex": 1,
+      "hintKo": "This person speaks for the health of the whole country.",
+      "hintI18n": {
+        "en": "This person speaks for the health of the whole country.",
+        "ko": "이 사람은 전국의 건강을 대표해 말합니다.",
+        "zh-Hans": "这个人为全国的健康发声。",
+        "ja": "この人は国全体の健康のために発言します。",
+        "es": "Esta persona habla por la salud de todo el país.",
+        "hi": "यह व्यक्ति पूरे देश के स्वास्थ्य के लिए बोलता है।",
+        "de": "Diese Person spricht für die Gesundheit des ganzen Landes.",
+        "vi": "Người này nói thay cho sức khỏe của cả đất nước.",
+        "pt-BR": "Essa pessoa fala pela saúde de todo o país.",
+        "id": "Orang ini berbicara mewakili kesehatan seluruh negara.",
+        "fr": "Cette personne parle pour la santé de tout le pays.",
+        "ar": "هذا الشخص يتحدث باسم صحة البلد كله.",
+        "tr": "Bu kişi tüm ülkenin sağlığı adına konuşuyor.",
+        "it": "Questa persona parla per la salute di tutto il paese.",
+        "pl": "Ta osoba mówi w imieniu zdrowia całego kraju."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "What happened to the number of flu patients in hospital?",
+      "choices": [
+        "It rose only in Scotland",
+        "It fell by half",
+        "It fell to almost zero",
+        "It stayed the same as last year",
+        "It more than doubled in a year"
+      ],
+      "answerIndex": 4,
+      "hintKo": "More than double means much more than the year before.",
+      "hintI18n": {
+        "en": "More than double means much more than the year before.",
+        "ko": "두 배 이상은 전년보다 훨씬 많다는 뜻입니다.",
+        "zh-Hans": "“两倍以上”意味着比前一年多得多。",
+        "ja": "「2倍以上」は前年よりずっと多いという意味です。",
+        "es": "Más del doble significa mucho más que el año anterior.",
+        "hi": "दोगुने से अधिक का मतलब है पिछले साल से बहुत अधिक।",
+        "de": "Mehr als doppelt bedeutet viel mehr als im Jahr davor.",
+        "vi": "Hơn gấp đôi nghĩa là nhiều hơn hẳn so với năm trước.",
+        "pt-BR": "Mais que o dobro significa muito mais que no ano anterior.",
+        "id": "Lebih dari dua kali berarti jauh lebih banyak daripada tahun sebelumnya.",
+        "fr": "Plus du double signifie beaucoup plus que l’année précédente.",
+        "ar": "أكثر من الضعف يعني أكثر بكثير من العام السابق.",
+        "tr": "İki katından fazla, önceki yıldan çok daha fazla anlamına gelir.",
+        "it": "Più del doppio significa molto più dell’anno precedente.",
+        "pl": "Więcej niż dwukrotnie oznacza znacznie więcej niż rok wcześniej."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "When did the week covered by the new figures end?",
+      "choices": [
+        "The last day of December",
+        "The first of October",
+        "The twenty ninth of November",
+        "The first week of summer",
+        "The middle of January"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Look for the last week of the eleventh month.",
+      "hintI18n": {
+        "en": "Look for the last week of the eleventh month.",
+        "ko": "십일월의 마지막 주를 찾으세요.",
+        "zh-Hans": "找第十一个月的最后一周。",
+        "ja": "十一月の最後の週を探してください。",
+        "es": "Busca la última semana del undécimo mes.",
+        "hi": "ग्यारहवें महीने के आखिरी हफ़्ते को देखें।",
+        "de": "Suche die letzte Woche des elften Monats.",
+        "vi": "Hãy tìm tuần cuối cùng của tháng thứ mười một.",
+        "pt-BR": "Procure a última semana do décimo primeiro mês.",
+        "id": "Cari minggu terakhir bulan kesebelas.",
+        "fr": "Cherchez la dernière semaine du onzième mois.",
+        "ar": "ابحث عن الأسبوع الأخير من الشهر الحادي عشر.",
+        "tr": "On birinci ayın son haftasını arayın.",
+        "it": "Cerca l’ultima settimana dell’undicesimo mese.",
+        "pl": "Poszukaj ostatniego tygodnia jedenastego miesiąca."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "Where do the hospital figures in the story come from?",
+      "choices": [
+        "Brazil",
+        "Japan",
+        "Australia",
+        "Canada",
+        "England"
+      ],
+      "answerIndex": 4,
+      "hintKo": "The figures come from one country inside Britain.",
+      "hintI18n": {
+        "en": "The figures come from one country inside Britain.",
+        "ko": "이 수치는 영국을 이루는 나라 중 하나에서 나옵니다.",
+        "zh-Hans": "这些数字来自英国境内的一个国家。",
+        "ja": "この数字はイギリス内の一つの国から来ています。",
+        "es": "Las cifras provienen de uno de los países dentro de Gran Bretaña.",
+        "hi": "ये आंकड़े ब्रिटेन के अंदर के एक देश से आते हैं।",
+        "de": "Die Zahlen kommen aus einem Land innerhalb Großbritanniens.",
+        "vi": "Các số liệu đến từ một quốc gia bên trong nước Anh.",
+        "pt-BR": "Os números vêm de um país dentro da Grã-Bretanha.",
+        "id": "Angka-angka ini berasal dari salah satu negara di dalam Britania.",
+        "fr": "Les chiffres viennent d’un pays à l’intérieur de la Grande-Bretagne.",
+        "ar": "تأتي الأرقام من إحدى الدول داخل بريطانيا.",
+        "tr": "Rakamlar Britanya içindeki bir ülkeden geliyor.",
+        "it": "I dati provengono da uno dei paesi all’interno della Gran Bretagna.",
+        "pl": "Dane pochodzą z jednego kraju w obrębie Wielkiej Brytanii."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "Why are hospitals under great pressure this winter?",
+      "choices": [
+        "Many doctors are on holiday",
+        "Flu arrived early and filled thousands of beds",
+        "The weather has been very warm",
+        "Some hospitals have closed",
+        "There is no vaccine this year"
+      ],
+      "answerIndex": 1,
+      "hintKo": "Look for the words early, thousands, and full beds.",
+      "hintI18n": {
+        "en": "Look for the words early, thousands, and full beds.",
+        "ko": "‘early’, ‘thousands’, ‘full beds’라는 단어를 찾으세요.",
+        "zh-Hans": "寻找“early”“thousands”和“full beds”这几个词。",
+        "ja": "「early」「thousands」「full beds」という言葉を探してください。",
+        "es": "Busca las palabras “early”, “thousands” y “full beds”.",
+        "hi": "“early”, “thousands” और “full beds” शब्दों को देखें।",
+        "de": "Suche nach den Wörtern „early“, „thousands“ und „full beds“.",
+        "vi": "Hãy tìm các từ “early”, “thousands” và “full beds”.",
+        "pt-BR": "Procure as palavras “early”, “thousands” e “full beds”.",
+        "id": "Cari kata “early”, “thousands”, dan “full beds”.",
+        "fr": "Cherchez les mots « early », « thousands » et « full beds ».",
+        "ar": "ابحث عن الكلمات “early” و“thousands” و“full beds”.",
+        "tr": "“early”, “thousands” ve “full beds” kelimelerini arayın.",
+        "it": "Cerca le parole “early”, “thousands” e “full beds”.",
+        "pl": "Poszukaj słów „early”, „thousands” i „full beds”."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "How many flu vaccines did England give out this autumn?",
+      "choices": [
+        "About seventeen million",
+        "About two million",
+        "About one hundred",
+        "About seven thousand",
+        "About fifty"
+      ],
+      "answerIndex": 0,
+      "hintKo": "One million is a thousand thousand, so this is a very large number.",
+      "hintI18n": {
+        "en": "One million is a thousand thousand, so this is a very large number.",
+        "ko": "백만은 천의 천 배이므로 아주 큰 수입니다.",
+        "zh-Hans": "一百万是一千个一千，所以这是一个非常大的数字。",
+        "ja": "100万は1000の1000倍なので、とても大きな数です。",
+        "es": "Un millón es mil veces mil, así que es un número muy grande.",
+        "hi": "दस लाख एक हज़ार का एक हज़ार गुना है, इसलिए यह बहुत बड़ी संख्या है।",
+        "de": "Eine Million ist tausend mal tausend, also ist das eine sehr große Zahl.",
+        "vi": "Một triệu là một nghìn lần một nghìn, nên đây là một con số rất lớn.",
+        "pt-BR": "Um milhão é mil vezes mil, então este é um número muito grande.",
+        "id": "Satu juta adalah seribu kali seribu, jadi ini angka yang sangat besar.",
+        "fr": "Un million, c’est mille fois mille, donc c’est un très grand nombre.",
+        "ar": "المليون هو ألف ألف، لذا هذا عدد كبير جدًا.",
+        "tr": "Bir milyon bin kere bindir, yani bu çok büyük bir sayıdır.",
+        "it": "Un milione è mille volte mille, quindi è un numero molto grande.",
+        "pl": "Milion to tysiąc razy tysiąc, więc to bardzo duża liczba."
+      }
+    }
+  ]
+}
