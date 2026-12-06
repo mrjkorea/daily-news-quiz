@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-08",
+  "date": "2026-12-08",
+  "title": "Daily News Quiz · 2026-12-08",
+  "headline": "America's big share markets open almost all day and night",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Who said the longer trading day will meet demand from investors around the world?",
+      "choices": [
+        "The head of a football club",
+        "The president of the New York Stock Exchange",
+        "A shop owner in Tokyo",
+        "The boss of a large bank",
+        "The mayor of New York"
+      ],
+      "answerIndex": 1,
+      "hintKo": "This person leads the oldest American exchange.",
+      "hintI18n": {
+        "en": "This person leads the oldest American exchange.",
+        "ko": "이 사람은 미국에서 가장 오래된 거래소를 이끈다.",
+        "zh-Hans": "这个人领导美国最古老的交易所。",
+        "ja": "この人はアメリカで最も古い取引所を率いています。",
+        "es": "Esta persona dirige la bolsa más antigua de Estados Unidos.",
+        "hi": "यह व्यक्ति अमेरिका के सबसे पुराने शेयर बाज़ार का नेतृत्व करता है।",
+        "de": "Diese Person leitet die älteste amerikanische Börse.",
+        "vi": "Người này lãnh đạo sàn giao dịch lâu đời nhất của Mỹ.",
+        "pt-BR": "Esta pessoa lidera a bolsa mais antiga dos Estados Unidos.",
+        "id": "Orang ini memimpin bursa tertua di Amerika.",
+        "fr": "Cette personne dirige la plus ancienne bourse américaine.",
+        "ar": "هذا الشخص يقود أقدم بورصة أمريكية.",
+        "tr": "Bu kişi Amerika'nın en eski borsasını yönetiyor.",
+        "it": "Questa persona guida la borsa più antica d'America.",
+        "pl": "Ta osoba kieruje najstarszą amerykańską giełdą."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "What changed for five American share markets on Sunday?",
+      "choices": [
+        "The price of every share",
+        "The name of the company",
+        "The hours when they trade",
+        "The building they use",
+        "The colour of the logo"
+      ],
+      "answerIndex": 2,
+      "hintKo": "The article is about when trading happens, not about prices.",
+      "hintI18n": {
+        "en": "The article is about when trading happens, not about prices.",
+        "ko": "이 기사는 가격이 아니라 거래가 언제 일어나는지를 다룹니다.",
+        "zh-Hans": "这篇文章讲的是交易何时进行，而不是价格。",
+        "ja": "この記事は価格ではなく、取引がいつ行われるかについてです。",
+        "es": "El artículo trata de cuándo ocurre la negociación, no de los precios.",
+        "hi": "यह लेख कीमतों के बारे में नहीं, बल्कि यह बताता है कि व्यापार कब होता है।",
+        "de": "In diesem Artikel geht es darum, wann gehandelt wird, nicht um Preise.",
+        "vi": "Bài viết nói về thời điểm giao dịch diễn ra, không phải về giá.",
+        "pt-BR": "O artigo trata de quando a negociação acontece, não de preços.",
+        "id": "Artikel ini membahas kapan perdagangan berlangsung, bukan tentang harga.",
+        "fr": "L'article porte sur le moment où les échanges ont lieu, pas sur les prix.",
+        "ar": "يتناول المقال وقت حدوث التداول، وليس الأسعار.",
+        "tr": "Makale fiyatlar değil, işlemlerin ne zaman yapıldığı hakkındadır.",
+        "it": "L'articolo riguarda quando avvengono le negoziazioni, non i prezzi.",
+        "pl": "Artykuł dotyczy tego, kiedy odbywa się handel, a nie cen."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "When does the new trading day begin in New York?",
+      "choices": [
+        "On Saturday at noon",
+        "On Sunday evening",
+        "On Monday morning",
+        "At the start of next year",
+        "On Friday night"
+      ],
+      "answerIndex": 1,
+      "hintKo": "New York is many hours behind Asia, so the change starts late in the day.",
+      "hintI18n": {
+        "en": "New York is many hours behind Asia, so the change starts late in the day.",
+        "ko": "뉴욕은 아시아보다 여러 시간 늦으므로 이 변화는 하루 중 늦은 시간에 시작된다.",
+        "zh-Hans": "纽约比亚洲晚很多小时，所以这一变化在当天较晚时开始。",
+        "ja": "ニューヨークはアジアより何時間も遅れているので、この変更はその日の遅い時間に始まります。",
+        "es": "Nueva York está muchas horas detrás de Asia, así que el cambio empieza tarde en el día.",
+        "hi": "न्यूयॉर्क एशिया से कई घंटे पीछे है, इसलिए यह बदलाव दिन में देर से शुरू होता है।",
+        "de": "New York liegt viele Stunden hinter Asien, deshalb beginnt die Änderung spät am Tag.",
+        "vi": "New York chậm hơn châu Á nhiều giờ, nên thay đổi này bắt đầu vào cuối ngày.",
+        "pt-BR": "Nova York está muitas horas atrás da Ásia, então a mudança começa no fim do dia.",
+        "id": "New York tertinggal beberapa jam dari Asia, jadi perubahan ini dimulai larut dalam hari.",
+        "fr": "New York a plusieurs heures de retard sur l'Asie, donc le changement commence en fin de journée.",
+        "ar": "نيويورك متأخرة عن آسيا بعدة ساعات، لذلك يبدأ التغيير في وقت متأخر من اليوم.",
+        "tr": "New York Asya'dan saatlerce geride olduğu için değişiklik günün geç saatlerinde başlıyor.",
+        "it": "New York è molte ore indietro rispetto all'Asia, quindi il cambiamento inizia a tarda ora.",
+        "pl": "Nowy Jork jest wiele godzin za Azją, więc zmiana zaczyna się późno w ciągu dnia."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "Where are the five markets that changed their hours?",
+      "choices": [
+        "In Britain",
+        "In Germany",
+        "In Japan",
+        "In Brazil",
+        "In the United States"
+      ],
+      "answerIndex": 4,
+      "hintKo": "The Nasdaq and four other markets are all in one country.",
+      "hintI18n": {
+        "en": "The Nasdaq and four other markets are all in one country.",
+        "ko": "나스닥과 다른 네 시장은 모두 한 나라에 있습니다.",
+        "zh-Hans": "纳斯达克和其他四个市场都在同一个国家。",
+        "ja": "ナスダックと他の4つの市場はすべて同じ国にあります。",
+        "es": "El Nasdaq y otros cuatro mercados están todos en un solo país.",
+        "hi": "नैस्डैक और चार अन्य बाज़ार सभी एक ही देश में हैं।",
+        "de": "Die Nasdaq und vier weitere Märkte sind alle in einem Land.",
+        "vi": "Nasdaq và bốn thị trường khác đều ở trong cùng một quốc gia.",
+        "pt-BR": "A Nasdaq e outros quatro mercados estão todos em um só país.",
+        "id": "Nasdaq dan empat pasar lainnya semuanya berada di satu negara.",
+        "fr": "Le Nasdaq et quatre autres marchés se trouvent tous dans un seul pays.",
+        "ar": "ناسداك وأربع أسواق أخرى كلها في بلد واحد.",
+        "tr": "Nasdaq ve diğer dört piyasa da aynı ülkede.",
+        "it": "Il Nasdaq e altri quattro mercati sono tutti in un solo paese.",
+        "pl": "Nasdaq i cztery inne rynki są wszystkie w jednym kraju."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "Why do some experts worry about trading late at night?",
+      "choices": [
+        "Fewer buyers and sellers make a true price hard to see",
+        "The computers stop working",
+        "Share prices are always higher at night",
+        "The staff must sleep at work",
+        "Only young people can trade"
+      ],
+      "answerIndex": 0,
+      "hintKo": "Think about a shop with very few customers.",
+      "hintI18n": {
+        "en": "Think about a shop with very few customers.",
+        "ko": "손님이 아주 적은 가게를 생각해 보세요.",
+        "zh-Hans": "想一想一家顾客很少的商店。",
+        "ja": "客がとても少ない店を考えてみてください。",
+        "es": "Piensa en una tienda con muy pocos clientes.",
+        "hi": "ऐसी दुकान के बारे में सोचिए जिसमें बहुत कम ग्राहक हों।",
+        "de": "Denk an einen Laden mit sehr wenigen Kunden.",
+        "vi": "Hãy nghĩ đến một cửa hàng có rất ít khách.",
+        "pt-BR": "Pense em uma loja com muito poucos clientes.",
+        "id": "Bayangkan sebuah toko dengan sangat sedikit pelanggan.",
+        "fr": "Pensez à une boutique avec très peu de clients.",
+        "ar": "فكّر في متجر لديه عدد قليل جدًا من الزبائن.",
+        "tr": "Müşterisi çok az olan bir dükkânı düşünün.",
+        "it": "Pensa a un negozio con pochissimi clienti.",
+        "pl": "Pomyśl o sklepie z bardzo małą liczbą klientów."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "How many hours a day will the markets trade?",
+      "choices": [
+        "Eight",
+        "Twelve",
+        "Twenty three",
+        "Sixteen",
+        "Twenty four"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Four and twenty is a day. One hour is taken out.",
+      "hintI18n": {
+        "en": "Four and twenty is a day. One hour is taken out.",
+        "ko": "하루는 이십사 시간입니다. 거기서 한 시간을 빼면 됩니다.",
+        "zh-Hans": "一天有二十四小时。去掉一小时。",
+        "ja": "一日は二十四時間です。そこから一時間を除きます。",
+        "es": "Un día tiene veinticuatro horas. Se quita una hora.",
+        "hi": "एक दिन में चौबीस घंटे होते हैं। उसमें से एक घंटा हटा दिया जाता है।",
+        "de": "Ein Tag hat vierundzwanzig Stunden. Eine Stunde wird abgezogen.",
+        "vi": "Một ngày có hai mươi bốn giờ. Người ta trừ đi một giờ.",
+        "pt-BR": "Um dia tem vinte e quatro horas. Uma hora é retirada.",
+        "id": "Sehari ada dua puluh empat jam. Satu jam dikurangkan.",
+        "fr": "Un jour compte vingt-quatre heures. On en retire une heure.",
+        "ar": "اليوم أربع وعشرون ساعة. وتُطرح منه ساعة واحدة.",
+        "tr": "Bir gün yirmi dört saattir. Bundan bir saat çıkarılır.",
+        "it": "Un giorno ha ventiquattro ore. Se ne toglie una.",
+        "pl": "Doba ma dwadzieścia cztery godziny. Odejmuje się jedną godzinę."
+      }
+    }
+  ]
+}
