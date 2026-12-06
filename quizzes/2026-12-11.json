@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-11",
+  "date": "2026-12-11",
+  "title": "Daily News Quiz · 2026-12-11",
+  "headline": "Two British men come home after eighteen years in a Dubai prison",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Who was arrested at Dubai airport?",
+      "choices": [
+        "A newspaper reporter",
+        "Ryan Cornelius",
+        "A British minister",
+        "A police officer",
+        "A pilot"
+      ],
+      "answerIndex": 1,
+      "hintKo": "The story names one of the two men.",
+      "hintI18n": {
+        "en": "The story names one of the two men.",
+        "ko": "이 이야기에는 두 남자 중 한 명의 이름이 나옵니다.",
+        "zh-Hans": "故事里提到了两名男子中的一人。",
+        "ja": "物語には二人の男性のうち一人の名前が出てきます。",
+        "es": "La historia menciona a uno de los dos hombres.",
+        "hi": "कहानी में दो आदमियों में से एक का नाम आता है।",
+        "de": "Die Geschichte nennt einen der beiden Männer.",
+        "vi": "Câu chuyện nêu tên một trong hai người đàn ông.",
+        "pt-BR": "A história cita um dos dois homens.",
+        "id": "Cerita itu menyebut salah satu dari dua pria itu.",
+        "fr": "L'histoire nomme l'un des deux hommes.",
+        "ar": "تذكر القصة اسم أحد الرجلين.",
+        "tr": "Hikâye iki adamdan birinin adını veriyor.",
+        "it": "La storia nomina uno dei due uomini.",
+        "pl": "Historia wymienia jednego z dwóch mężczyzn."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "What did the authorities do after the men finished their first sentence?",
+      "choices": [
+        "They gave them a fine",
+        "They sent them home",
+        "They added twenty more years",
+        "They moved them to Britain",
+        "They said they were free"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Ten years plus twenty more makes a very long time.",
+      "hintI18n": {
+        "en": "Ten years plus twenty more makes a very long time.",
+        "ko": "10년에 20년을 더하면 아주 긴 시간이 됩니다.",
+        "zh-Hans": "十年再加二十年，就是很长的时间。",
+        "ja": "10年とさらに20年で、とても長い時間になります。",
+        "es": "Diez años más veinte más hacen mucho tiempo.",
+        "hi": "दस साल और बीस साल मिलकर बहुत लंबा समय बनता है।",
+        "de": "Zehn Jahre plus zwanzig weitere ergeben eine sehr lange Zeit.",
+        "vi": "Mười năm cộng thêm hai mươi năm nữa thành một thời gian rất dài.",
+        "pt-BR": "Dez anos mais vinte anos resultam em muito tempo.",
+        "id": "Sepuluh tahun ditambah dua puluh tahun lagi menjadi waktu yang sangat lama.",
+        "fr": "Dix ans plus vingt autres font très longtemps.",
+        "ar": "عشر سنوات زائد عشرين سنة أخرى تصنع وقتًا طويلًا جدًا.",
+        "tr": "On yıl artı yirmi yıl daha çok uzun bir zaman eder.",
+        "it": "Dieci anni più altri venti fanno molto tempo.",
+        "pl": "Dziesięć lat plus kolejne dwadzieścia to bardzo długi czas."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "When did the two men land in London?",
+      "choices": [
+        "Two years ago",
+        "On Saturday evening",
+        "On Friday night",
+        "Last month",
+        "On Monday morning"
+      ],
+      "answerIndex": 1,
+      "hintKo": "Look for the day of the week in the last line about his flight.",
+      "hintI18n": {
+        "en": "Look for the day of the week in the last line about his flight.",
+        "ko": "그의 비행에 관한 마지막 줄에서 요일을 찾으세요.",
+        "zh-Hans": "在他航班的最后一行里找星期几。",
+        "ja": "彼のフライトについての最後の行で曜日を探しましょう。",
+        "es": "Busca el día de la semana en la última línea sobre su vuelo.",
+        "hi": "उसकी उड़ान के बारे में आखिरी पंक्ति में हफ्ते का दिन देखें।",
+        "de": "Suche den Wochentag in der letzten Zeile über seinen Flug.",
+        "vi": "Tìm thứ trong tuần ở dòng cuối về chuyến bay của ông ấy.",
+        "pt-BR": "Procure o dia da semana na última linha sobre o voo dele.",
+        "id": "Cari hari dalam seminggu di baris terakhir tentang penerbangannya.",
+        "fr": "Cherchez le jour de la semaine dans la dernière ligne sur son vol.",
+        "ar": "ابحث عن يوم الأسبوع في السطر الأخير عن رحلته.",
+        "tr": "Onun uçuşuyla ilgili son satırda haftanın gününü ara.",
+        "it": "Cerca il giorno della settimana nell'ultima riga sul suo volo.",
+        "pl": "Poszukaj dnia tygodnia w ostatnim wierszu o jego locie."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "Where were the two men held?",
+      "choices": [
+        "In Britain",
+        "In France",
+        "In the United Arab Emirates",
+        "In India",
+        "In the United States"
+      ],
+      "answerIndex": 2,
+      "hintKo": "The prison is in a country in the Middle East.",
+      "hintI18n": {
+        "en": "The prison is in a country in the Middle East.",
+        "ko": "그 감옥은 중동의 한 나라에 있습니다.",
+        "zh-Hans": "这座监狱在中东的一个国家。",
+        "ja": "その刑務所は中東のある国にあります。",
+        "es": "La prisión está en un país de Oriente Medio.",
+        "hi": "जेल मध्य पूर्व के एक देश में है।",
+        "de": "Das Gefängnis liegt in einem Land im Nahen Osten.",
+        "vi": "Nhà tù nằm ở một quốc gia ở Trung Đông.",
+        "pt-BR": "A prisão fica em um país do Oriente Médio.",
+        "id": "Penjara itu berada di sebuah negara di Timur Tengah.",
+        "fr": "La prison se trouve dans un pays du Moyen-Orient.",
+        "ar": "السجن في بلد في الشرق الأوسط.",
+        "tr": "Hapishane Orta Doğu'daki bir ülkede.",
+        "it": "La prigione si trova in un paese del Medio Oriente.",
+        "pl": "Więzienie znajduje się w kraju na Bliskim Wschodzie."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "Why were the men let go this week?",
+      "choices": [
+        "The prison closed",
+        "Their families paid a large fine",
+        "The British government asked for it many times",
+        "They escaped from prison",
+        "A court in London set them free"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Think about who spoke to the leaders there.",
+      "hintI18n": {
+        "en": "Think about who spoke to the leaders there.",
+        "ko": "그곳 지도자들과 누가 이야기했는지 생각해 보세요.",
+        "zh-Hans": "想一想是谁和那里的领导人谈了话。",
+        "ja": "そこで指導者たちと話したのが誰かを考えてください。",
+        "es": "Piensa en quién habló con los líderes de allí.",
+        "hi": "सोचें कि वहां के नेताओं से किसने बात की।",
+        "de": "Denk daran, wer mit den Anführern dort gesprochen hat.",
+        "vi": "Hãy nghĩ xem ai đã nói chuyện với các nhà lãnh đạo ở đó.",
+        "pt-BR": "Pense em quem falou com os líderes de lá.",
+        "id": "Pikirkan siapa yang berbicara dengan para pemimpin di sana.",
+        "fr": "Pensez à qui a parlé aux dirigeants là-bas.",
+        "ar": "فكّر فيمن تحدّث إلى القادة هناك.",
+        "tr": "Oradaki liderlerle kimin konuştuğunu düşün.",
+        "it": "Pensa a chi ha parlato con i leader lì.",
+        "pl": "Pomyśl, kto rozmawiał z tamtejszymi przywódcami."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "How old is Ryan Cornelius now?",
+      "choices": [
+        "Eighty",
+        "Forty",
+        "Fifty two",
+        "Seventy two",
+        "Sixty"
+      ],
+      "answerIndex": 3,
+      "hintKo": "He was in his fifties when he went to prison, and eighteen years passed.",
+      "hintI18n": {
+        "en": "He was in his fifties when he went to prison, and eighteen years passed.",
+        "ko": "그는 감옥에 갈 때 50대였고, 18년이 지났습니다.",
+        "zh-Hans": "他入狱时五十多岁，十八年过去了。",
+        "ja": "彼は刑務所に入ったとき50代で、18年が経ちました。",
+        "es": "Tenía cincuenta y tantos años cuando entró en prisión, y pasaron dieciocho años.",
+        "hi": "जब वह जेल गया तब वह पचास के दशक में था, और अठारह साल बीत गए।",
+        "de": "Er war in seinen Fünfzigern, als er ins Gefängnis kam, und achtzehn Jahre vergingen.",
+        "vi": "Ông ấy ngoài năm mươi tuổi khi vào tù, và mười tám năm đã trôi qua.",
+        "pt-BR": "Ele tinha mais de cinquenta anos quando foi para a prisão, e dezoito anos se passaram.",
+        "id": "Dia berusia lima puluhan ketika masuk penjara, dan delapan belas tahun telah berlalu.",
+        "fr": "Il avait la cinquantaine quand il est allé en prison, et dix-huit ans ont passé.",
+        "ar": "كان في الخمسينيات من عمره عندما دخل السجن، ومرّت ثمانية عشر عامًا.",
+        "tr": "Hapishaneye girdiğinde ellili yaşlarındaydı ve on sekiz yıl geçti.",
+        "it": "Aveva più di cinquant'anni quando è andato in prigione, e sono passati diciotto anni.",
+        "pl": "Był w wieku pięćdziesięciu kilku lat, gdy trafił do więzienia, i minęło osiemnaście lat."
+      }
+    }
+  ]
+}
