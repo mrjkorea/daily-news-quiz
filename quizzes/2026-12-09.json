@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-09",
+  "date": "2026-12-09",
+  "title": "Daily News Quiz · 2026-12-09",
+  "headline": "A strong El Niño brings floods to one coast and fires to another",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Who expects this El Niño to reach its strongest point soon?",
+      "choices": [
+        "Fishermen in Peru",
+        "Shop owners in Japan",
+        "Farmers in Australia",
+        "Researchers",
+        "The government of Indonesia"
+      ],
+      "answerIndex": 3,
+      "hintKo": "These people study the sea and the air.",
+      "hintI18n": {
+        "en": "These people study the sea and the air.",
+        "ko": "이 사람들은 바다와 공기를 연구합니다.",
+        "zh-Hans": "这些人研究海洋和空气。",
+        "ja": "これらの人々は海と空気を研究しています。",
+        "es": "Estas personas estudian el mar y el aire.",
+        "hi": "ये लोग समुद्र और हवा का अध्ययन करते हैं।",
+        "de": "Diese Menschen untersuchen das Meer und die Luft.",
+        "vi": "Những người này nghiên cứu biển và không khí.",
+        "pt-BR": "Essas pessoas estudam o mar e o ar.",
+        "id": "Orang-orang ini mempelajari laut dan udara.",
+        "fr": "Ces personnes étudient la mer et l'air.",
+        "ar": "هؤلاء الناس يدرسون البحر والهواء.",
+        "tr": "Bu insanlar denizi ve havayı inceliyor.",
+        "it": "Queste persone studiano il mare e l'aria.",
+        "pl": "Ci ludzie badają morze i powietrze."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "What happens to the usual winds during El Niño?",
+      "choices": [
+        "They stop for a whole year",
+        "They become strong and cold",
+        "They become weak or turn around",
+        "They bring snow to the Pacific",
+        "They blow only at night"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Think of a wind that loses its push.",
+      "hintI18n": {
+        "en": "Think of a wind that loses its push.",
+        "ko": "힘을 잃는 바람을 생각해 보세요.",
+        "zh-Hans": "想想一股失去推力的风。",
+        "ja": "勢いを失う風を思い浮かべてください。",
+        "es": "Piensa en un viento que pierde su impulso.",
+        "hi": "ऐसी हवा के बारे में सोचें जो अपना धक्का खो देती है।",
+        "de": "Denk an einen Wind, der seinen Schub verliert.",
+        "vi": "Hãy nghĩ đến một cơn gió mất đi lực đẩy.",
+        "pt-BR": "Pense em um vento que perde seu impulso.",
+        "id": "Bayangkan angin yang kehilangan dorongannya.",
+        "fr": "Pensez à un vent qui perd sa poussée.",
+        "ar": "فكّر في ريح تفقد دفعتها.",
+        "tr": "İtici gücünü kaybeden bir rüzgâr düşünün.",
+        "it": "Pensa a un vento che perde la sua spinta.",
+        "pl": "Pomyśl o wietrze, który traci swój napór."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "When is this El Niño expected to be at its strongest?",
+      "choices": [
+        "This month or next",
+        "At the end of the decade",
+        "Last year",
+        "In two years",
+        "In the middle of summer"
+      ],
+      "answerIndex": 0,
+      "hintKo": "Look for the words this month or next.",
+      "hintI18n": {
+        "en": "Look for the words this month or next.",
+        "ko": "이번 달이나 다음 달이라는 말을 찾아보세요.",
+        "zh-Hans": "找找“本月”或“下个月”这些词。",
+        "ja": "「今月」または「来月」という言葉を探してください。",
+        "es": "Busca las palabras “este mes” o “el próximo”.",
+        "hi": "इस महीने या अगले महीने जैसे शब्दों को देखें।",
+        "de": "Achte auf die Wörter „diesen Monat“ oder „nächsten“.",
+        "vi": "Hãy tìm các từ “tháng này” hoặc “tháng sau”.",
+        "pt-BR": "Procure as palavras “este mês” ou “no próximo”.",
+        "id": "Cari kata-kata “bulan ini” atau “bulan depan”.",
+        "fr": "Cherchez les mots « ce mois-ci » ou « le mois prochain ».",
+        "ar": "ابحث عن كلمتي «هذا الشهر» أو «الشهر القادم».",
+        "tr": "“Bu ay” veya “gelecek ay” ifadelerini arayın.",
+        "it": "Cerca le parole “questo mese” o “il prossimo”.",
+        "pl": "Szukaj słów „w tym miesiącu” lub „w przyszłym”."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "Where has heavy rain brought floods?",
+      "choices": [
+        "In the mountains of Japan",
+        "On the Pacific coast of the Americas",
+        "In northern Europe",
+        "On the east coast of Africa",
+        "In the Sahara desert"
+      ],
+      "answerIndex": 1,
+      "hintKo": "The floods are on the side of the ocean that touches America.",
+      "hintI18n": {
+        "en": "The floods are on the side of the ocean that touches America.",
+        "ko": "홍수는 바다에서 아메리카와 맞닿은 쪽에 있습니다.",
+        "zh-Hans": "洪水发生在海洋靠近美洲的一侧。",
+        "ja": "洪水は海のアメリカに接する側で起きています。",
+        "es": "Las inundaciones están en el lado del océano que toca América.",
+        "hi": "बाढ़ समुद्र के उस हिस्से में है जो अमेरिका से मिलता है।",
+        "de": "Die Überschwemmungen sind auf der Seite des Ozeans, die Amerika berührt.",
+        "vi": "Lũ lụt ở phía đại dương tiếp giáp với châu Mỹ.",
+        "pt-BR": "As enchentes estão no lado do oceano que toca a América.",
+        "id": "Banjir terjadi di sisi laut yang menyentuh Amerika.",
+        "fr": "Les inondations se trouvent du côté de l'océan qui touche l'Amérique.",
+        "ar": "الفيضانات في الجانب من المحيط الملامس لأمريكا.",
+        "tr": "Seller, okyanusun Amerika'ya dokunan tarafındadır.",
+        "it": "Le inondazioni sono sul lato dell'oceano che tocca l'America.",
+        "pl": "Powodzie są po stronie oceanu, która dotyka Ameryki."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "Why does Australia's spring surprise scientists?",
+      "choices": [
+        "People there expected hot and dry weather",
+        "The country had no rain at all",
+        "It was the coldest spring ever",
+        "The wind stopped blowing",
+        "The seasons changed place"
+      ],
+      "answerIndex": 0,
+      "hintKo": "Australia usually gets dry weather from El Niño.",
+      "hintI18n": {
+        "en": "Australia usually gets dry weather from El Niño.",
+        "ko": "호주는 보통 엘니뇨 때문에 건조한 날씨를 겪습니다.",
+        "zh-Hans": "澳大利亚通常因厄尔尼诺出现干燥天气。",
+        "ja": "オーストラリアは通常、エルニーニョで乾燥した天気になります。",
+        "es": "Australia normalmente tiene tiempo seco por El Niño.",
+        "hi": "ऑस्ट्रेलिया में आमतौर पर एल नीनो से सूखा मौसम होता है।",
+        "de": "Australien bekommt durch El Niño normalerweise trockenes Wetter.",
+        "vi": "Ô-xtrây-li-a thường có thời tiết khô do El Niño.",
+        "pt-BR": "A Austrália costuma ter tempo seco por causa do El Niño.",
+        "id": "Australia biasanya mengalami cuaca kering akibat El Niño.",
+        "fr": "L'Australie connaît généralement un temps sec à cause d'El Niño.",
+        "ar": "عادةً ما تشهد أستراليا طقسًا جافًا بسبب إل نينيو.",
+        "tr": "Avustralya genellikle El Niño nedeniyle kuru hava yaşar.",
+        "it": "L'Australia di solito ha tempo secco a causa di El Niño.",
+        "pl": "Australia zwykle ma suchą pogodę z powodu El Niño."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "How far above the old level was the world average temperature in November?",
+      "choices": [
+        "Exactly one degree",
+        "Below zero",
+        "More than two degrees",
+        "Half a degree",
+        "More than ten degrees"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Two is a small number, but it matters a lot here.",
+      "hintI18n": {
+        "en": "Two is a small number, but it matters a lot here.",
+        "ko": "2는 작은 숫자이지만, 여기서는 매우 중요합니다.",
+        "zh-Hans": "二是个小数字，但在这里很重要。",
+        "ja": "2は小さな数字ですが、ここではとても重要です。",
+        "es": "Dos es un número pequeño, pero aquí importa mucho.",
+        "hi": "दो एक छोटी संख्या है, लेकिन यहाँ इसका बहुत महत्व है।",
+        "de": "Zwei ist eine kleine Zahl, aber hier spielt sie eine große Rolle.",
+        "vi": "Hai là một con số nhỏ, nhưng ở đây nó rất quan trọng.",
+        "pt-BR": "Dois é um número pequeno, mas aqui importa muito.",
+        "id": "Dua adalah angka kecil, tetapi di sini sangat penting.",
+        "fr": "Deux est un petit nombre, mais cela compte beaucoup ici.",
+        "ar": "اثنان رقم صغير، لكنه مهم جدًا هنا.",
+        "tr": "İki küçük bir sayıdır, ama burada çok önemlidir.",
+        "it": "Due è un numero piccolo, ma qui conta molto.",
+        "pl": "Dwa to mała liczba, ale tutaj ma duże znaczenie."
+      }
+    }
+  ]
+}
