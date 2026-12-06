@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-10",
+  "date": "2026-12-10",
+  "title": "Daily News Quiz · 2026-12-10",
+  "headline": "Britain tells game companies to protect children from loot boxes",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Who must do more to protect children from loot boxes?",
+      "choices": [
+        "Games companies",
+        "Shop workers",
+        "Football clubs",
+        "Banks",
+        "School teachers"
+      ],
+      "answerIndex": 0,
+      "hintKo": "The message is for the companies that make the games.",
+      "hintI18n": {
+        "en": "The message is for the companies that make the games.",
+        "ko": "이 메시지는 게임을 만드는 회사들을 위한 것입니다.",
+        "zh-Hans": "这条信息是针对制作游戏的公司说的。",
+        "ja": "このメッセージはゲームを作る会社に向けたものです。",
+        "es": "El mensaje es para las empresas que hacen los juegos.",
+        "hi": "यह संदेश उन कंपनियों के लिए है जो गेम बनाती हैं।",
+        "de": "Die Botschaft richtet sich an die Unternehmen, die die Spiele herstellen.",
+        "vi": "Thông điệp này dành cho các công ty làm ra trò chơi.",
+        "pt-BR": "A mensagem é para as empresas que fazem os jogos.",
+        "id": "Pesan ini ditujukan kepada perusahaan yang membuat game.",
+        "fr": "Le message s’adresse aux entreprises qui fabriquent les jeux.",
+        "ar": "الرسالة موجهة إلى الشركات التي تصنع الألعاب.",
+        "tr": "Bu mesaj oyunları yapan şirketlere yöneliktir.",
+        "it": "Il messaggio è rivolto alle aziende che producono i giochi.",
+        "pl": "Ten komunikat jest skierowany do firm, które tworzą gry."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "What is a loot box?",
+      "choices": [
+        "A free gift for a new player",
+        "A message from a parent",
+        "A paid box with a random item inside",
+        "A shop that sells games",
+        "A kind of computer"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Think of a present you pay for before you open it.",
+      "hintI18n": {
+        "en": "Think of a present you pay for before you open it.",
+        "ko": "열기 전에 돈을 내는 선물을 생각해 보세요.",
+        "zh-Hans": "想一想一个你先付钱、然后才能打开的礼物。",
+        "ja": "開ける前に料金を払うプレゼントを考えてみましょう。",
+        "es": "Piensa en un regalo que pagas antes de abrirlo.",
+        "hi": "ऐसे उपहार के बारे में सोचें जिसके लिए आप खोलने से पहले पैसे देते हैं।",
+        "de": "Denk an ein Geschenk, für das du bezahlst, bevor du es öffnest.",
+        "vi": "Hãy nghĩ đến một món quà mà bạn phải trả tiền trước khi mở.",
+        "pt-BR": "Pense em um presente que você paga antes de abrir.",
+        "id": "Bayangkan hadiah yang harus Anda bayar sebelum membukanya.",
+        "fr": "Pensez à un cadeau que vous payez avant de l’ouvrir.",
+        "ar": "فكّر في هدية تدفع ثمنها قبل أن تفتحها.",
+        "tr": "Açmadan önce parasını ödediğiniz bir hediyeyi düşünün.",
+        "it": "Pensa a un regalo che paghi prima di aprirlo.",
+        "pl": "Wyobraź sobie prezent, za który płacisz, zanim go otworzysz."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "When did Pegi start giving a sixteen plus rating to games with loot boxes?",
+      "choices": [
+        "Two years ago",
+        "Next year",
+        "In January",
+        "Last week",
+        "In June"
+      ],
+      "answerIndex": 4,
+      "hintKo": "The story names a month in the middle of the year.",
+      "hintI18n": {
+        "en": "The story names a month in the middle of the year.",
+        "ko": "이 이야기에서는 한 해의 중간에 있는 달을 언급합니다.",
+        "zh-Hans": "报道中提到了一年中间的一个月份。",
+        "ja": "この記事には、年の半ばにあたる月の名前が出てきます。",
+        "es": "La historia menciona un mes de mitad de año.",
+        "hi": "इस खबर में साल के बीच वाले महीने का नाम आता है।",
+        "de": "In der Geschichte wird ein Monat aus der Mitte des Jahres genannt.",
+        "vi": "Câu chuyện có nhắc đến một tháng ở giữa năm.",
+        "pt-BR": "A reportagem menciona um mês no meio do ano.",
+        "id": "Berita itu menyebutkan sebuah bulan di pertengahan tahun.",
+        "fr": "L’article mentionne un mois au milieu de l’année.",
+        "ar": "تذكر القصة شهرًا في منتصف السنة.",
+        "tr": "Haber, yılın ortasındaki bir aydan söz ediyor.",
+        "it": "La storia nomina un mese a metà anno.",
+        "pl": "W artykule wymieniony jest miesiąc w środku roku."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "Where does Pegi give age ratings to games?",
+      "choices": [
+        "In Australia",
+        "In Europe",
+        "In Brazil",
+        "In Japan",
+        "In Canada"
+      ],
+      "answerIndex": 1,
+      "hintKo": "Pegi works across a whole continent.",
+      "hintI18n": {
+        "en": "Pegi works across a whole continent.",
+        "ko": "Pegi는 한 대륙 전체에서 활동합니다.",
+        "zh-Hans": "Pegi 在整个大陆范围内运作。",
+        "ja": "Pegiは大陸全体で活動しています。",
+        "es": "Pegi trabaja en todo un continente.",
+        "hi": "Pegi पूरे एक महाद्वीप में काम करता है।",
+        "de": "Pegi ist auf einem ganzen Kontinent tätig.",
+        "vi": "Pegi hoạt động trên khắp một châu lục.",
+        "pt-BR": "A Pegi atua em todo um continente.",
+        "id": "Pegi beroperasi di seluruh benua.",
+        "fr": "Pegi travaille dans tout un continent.",
+        "ar": "تعمل Pegi في قارة بأكملها.",
+        "tr": "Pegi kıtanın tamamında çalışır.",
+        "it": "Pegi opera in un intero continente.",
+        "pl": "Pegi działa na całym kontynencie."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "Why do some people want loot boxes stopped for children?",
+      "choices": [
+        "The boxes arrive too late",
+        "The games are too easy",
+        "Children cannot read the rules",
+        "Children may not understand how much money they spend",
+        "The boxes are too heavy to carry"
+      ],
+      "answerIndex": 3,
+      "hintKo": "Think about what a child sees on the screen.",
+      "hintI18n": {
+        "en": "Think about what a child sees on the screen.",
+        "ko": "아이가 화면에서 무엇을 보는지 생각해 보세요.",
+        "zh-Hans": "想一想孩子在屏幕上看到什么。",
+        "ja": "子どもが画面で何を見ているか考えてみましょう。",
+        "es": "Piensa en lo que un niño ve en la pantalla.",
+        "hi": "सोचें कि बच्चा स्क्रीन पर क्या देखता है।",
+        "de": "Denk daran, was ein Kind auf dem Bildschirm sieht.",
+        "vi": "Hãy nghĩ xem một đứa trẻ nhìn thấy gì trên màn hình.",
+        "pt-BR": "Pense no que uma criança vê na tela.",
+        "id": "Pikirkan apa yang dilihat anak di layar.",
+        "fr": "Pensez à ce qu’un enfant voit à l’écran.",
+        "ar": "فكّر فيما يراه الطفل على الشاشة.",
+        "tr": "Bir çocuğun ekranda ne gördüğünü düşünün.",
+        "it": "Pensa a ciò che un bambino vede sullo schermo.",
+        "pl": "Pomyśl, co dziecko widzi na ekranie."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "How many children in the research had spent money on loot boxes?",
+      "choices": [
+        "About ninety in every hundred",
+        "About forty five in every hundred",
+        "About one in every hundred",
+        "About five in every hundred",
+        "None of them"
+      ],
+      "answerIndex": 1,
+      "hintKo": "Nearly half means forty five out of a hundred.",
+      "hintI18n": {
+        "en": "Nearly half means forty five out of a hundred.",
+        "ko": "거의 절반은 백 명 중 마흔다섯 명을 뜻합니다.",
+        "zh-Hans": "将近一半是指一百人中的四十五人。",
+        "ja": "ほぼ半分とは、百人中四十五人という意味です。",
+        "es": "Casi la mitad significa cuarenta y cinco de cada cien.",
+        "hi": "लगभग आधा का मतलब है सौ में से पैंतालीस।",
+        "de": "Fast die Hälfte bedeutet fünfundvierzig von hundert.",
+        "vi": "Gần một nửa nghĩa là bốn mươi lăm trên một trăm.",
+        "pt-BR": "Quase metade significa quarenta e cinco em cada cem.",
+        "id": "Hampir setengah berarti empat puluh lima dari seratus.",
+        "fr": "Presque la moitié signifie quarante-cinq sur cent.",
+        "ar": "يقارب النصف يعني خمسة وأربعين من كل مئة.",
+        "tr": "Neredeyse yarısı, yüzde kırk beş anlamına gelir.",
+        "it": "Quasi la metà significa quarantacinque su cento.",
+        "pl": "Prawie połowa oznacza czterdzieści pięć na sto."
+      }
+    }
+  ]
+}
