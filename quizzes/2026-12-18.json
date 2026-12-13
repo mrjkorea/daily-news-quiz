@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-18",
+  "date": "2026-12-18",
+  "title": "Daily News Quiz · 2026-12-18",
+  "headline": "Six goals and no winner as City and Chelsea draw",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Who played at the Etihad Stadium on Saturday?",
+      "choices": [
+        "United and Tottenham",
+        "City and Arsenal",
+        "Everton and Newcastle",
+        "Chelsea and Liverpool",
+        "City and Chelsea"
+      ],
+      "answerIndex": 4,
+      "hintKo": "Both teams are from England.",
+      "hintI18n": {
+        "en": "Both teams are from England.",
+        "ko": "두 팀 모두 잉글랜드 출신입니다.",
+        "zh-Hans": "两支球队都来自英格兰。",
+        "ja": "両チームともイングランド出身です。",
+        "es": "Ambos equipos son de Inglaterra.",
+        "hi": "दोनों टीमें इंग्लैंड की हैं।",
+        "de": "Beide Teams kommen aus England.",
+        "vi": "Cả hai đội đều đến từ Anh.",
+        "pt-BR": "As duas equipes são da Inglaterra.",
+        "id": "Kedua tim berasal dari Inggris.",
+        "fr": "Les deux équipes sont d’Angleterre.",
+        "ar": "كلا الفريقين من إنجلترا.",
+        "tr": "İki takım da İngiltere'den.",
+        "it": "Entrambe le squadre sono inglesi.",
+        "pl": "Obie drużyny są z Anglii."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "What was the final score?",
+      "choices": [
+        "Four nil",
+        "One one",
+        "Three three",
+        "Five two",
+        "Two one"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Add the goals for each team.",
+      "hintI18n": {
+        "en": "Add the goals for each team.",
+        "ko": "각 팀의 골을 더하세요.",
+        "zh-Hans": "把每队的进球数相加。",
+        "ja": "各チームのゴールを合計します。",
+        "es": "Suma los goles de cada equipo.",
+        "hi": "हर टीम के गोल जोड़ें।",
+        "de": "Addiere die Tore jeder Mannschaft.",
+        "vi": "Cộng số bàn thắng của mỗi đội.",
+        "pt-BR": "Some os gols de cada equipe.",
+        "id": "Jumlahkan gol masing-masing tim.",
+        "fr": "Additionnez les buts de chaque équipe.",
+        "ar": "اجمع أهداف كل فريق.",
+        "tr": "Her takımın gollerini toplayın.",
+        "it": "Somma i gol di ciascuna squadra.",
+        "pl": "Dodaj gole każdej drużyny."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "When did Chelsea score their first goal?",
+      "choices": [
+        "In the first minute",
+        "After twenty minutes",
+        "After an hour",
+        "At the end of the game",
+        "Before the match started"
+      ],
+      "answerIndex": 1,
+      "hintKo": "A quarter of an hour plus five minutes.",
+      "hintI18n": {
+        "en": "A quarter of an hour plus five minutes.",
+        "ko": "15분에 5분을 더한 시간입니다.",
+        "zh-Hans": "十五分钟加五分钟。",
+        "ja": "15分に5分を足した時間です。",
+        "es": "Quince minutos más cinco minutos.",
+        "hi": "पंद्रह मिनट और पाँच मिनट।",
+        "de": "Eine Viertelstunde plus fünf Minuten.",
+        "vi": "Mười lăm phút cộng năm phút.",
+        "pt-BR": "Quinze minutos mais cinco minutos.",
+        "id": "Lima belas menit ditambah lima menit.",
+        "fr": "Un quart d’heure plus cinq minutes.",
+        "ar": "ربع ساعة زائد خمس دقائق.",
+        "tr": "Çeyrek saat artı beş dakika.",
+        "it": "Un quarto d'ora più cinque minuti.",
+        "pl": "Kwadrans plus pięć minut."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "Where was the game played?",
+      "choices": [
+        "At the Etihad Stadium",
+        "In Madrid",
+        "At Stamford Bridge",
+        "In Paris",
+        "At Wembley"
+      ],
+      "answerIndex": 0,
+      "hintKo": "The home of Manchester City.",
+      "hintI18n": {
+        "en": "The home of Manchester City.",
+        "ko": "맨체스터 시티의 홈구장입니다.",
+        "zh-Hans": "曼城的主场。",
+        "ja": "マンチェスター・シティの本拠地です。",
+        "es": "El estadio del Manchester City.",
+        "hi": "मैनचेस्टर सिटी का होम ग्राउंड।",
+        "de": "Das Heimstadion von Manchester City.",
+        "vi": "Sân nhà của Manchester City.",
+        "pt-BR": "O estádio do Manchester City.",
+        "id": "Kandang Manchester City.",
+        "fr": "Le stade de Manchester City.",
+        "ar": "ملعب مانشستر سيتي.",
+        "tr": "Manchester City'nin sahası.",
+        "it": "Lo stadio di casa del Manchester City.",
+        "pl": "Dom Manchester City."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "Why did the referee look at the video?",
+      "choices": [
+        "To count the crowd",
+        "To check the last goal",
+        "To find a lost ball",
+        "To choose a new player",
+        "To check the time"
+      ],
+      "answerIndex": 1,
+      "hintKo": "The goal was not clear at first.",
+      "hintI18n": {
+        "en": "The goal was not clear at first.",
+        "ko": "처음에는 골이 명확하지 않았습니다.",
+        "zh-Hans": "一开始进球并不清楚。",
+        "ja": "最初はゴールがはっきりしませんでした。",
+        "es": "Al principio, el gol no estaba claro.",
+        "hi": "शुरू में गोल स्पष्ट नहीं था।",
+        "de": "Das Tor war zuerst nicht klar.",
+        "vi": "Lúc đầu, bàn thắng chưa rõ ràng.",
+        "pt-BR": "No início, o gol não estava claro.",
+        "id": "Awalnya, golnya tidak jelas.",
+        "fr": "Au début, le but n’était pas clair.",
+        "ar": "لم يكن الهدف واضحًا في البداية.",
+        "tr": "Başta gol net değildi.",
+        "it": "All'inizio il gol non era chiaro.",
+        "pl": "Na początku gol nie był jasny."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "How many league games have City won in their last eight?",
+      "choices": [
+        "None",
+        "Four",
+        "Six",
+        "Eight",
+        "One"
+      ],
+      "answerIndex": 4,
+      "hintKo": "Nearly a whole set of games, with one win.",
+      "hintI18n": {
+        "en": "Nearly a whole set of games, with one win.",
+        "ko": "거의 전체 경기 세트에서 한 번 승리했습니다.",
+        "zh-Hans": "几乎整套比赛，赢了一场。",
+        "ja": "ほぼ1セット全部の試合で、1勝です。",
+        "es": "Casi todo un conjunto de partidos, con una victoria.",
+        "hi": "लगभग पूरे सेट के मैचों में, एक जीत के साथ।",
+        "de": "Fast der ganze Satz Spiele, mit einem Sieg.",
+        "vi": "Gần như cả loạt trận, với một trận thắng.",
+        "pt-BR": "Quase todo um conjunto de jogos, com uma vitória.",
+        "id": "Hampir seluruh rangkaian pertandingan, dengan satu kemenangan.",
+        "fr": "Presque toute une série de matchs, avec une victoire.",
+        "ar": "تقريبًا مجموعة كاملة من المباريات، مع فوز واحد.",
+        "tr": "Neredeyse tam bir maç seti, bir galibiyetle.",
+        "it": "Quasi un'intera serie di partite, con una vittoria.",
+        "pl": "Prawie cały zestaw meczów, z jednym zwycięstwem."
+      }
+    }
+  ]
+}

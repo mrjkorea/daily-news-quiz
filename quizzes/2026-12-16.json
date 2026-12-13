@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-16",
+  "date": "2026-12-16",
+  "title": "Daily News Quiz · 2026-12-16",
+  "headline": "A tiger escapes from a zoo and hides for almost a week",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Who escaped from the zoo?",
+      "choices": [
+        "A large brown bear",
+        "Two lions",
+        "A tiger called T thirty seven",
+        "A young elephant",
+        "A family of monkeys"
+      ],
+      "answerIndex": 2,
+      "hintKo": "The animal has stripes and a name with a letter and two numbers.",
+      "hintI18n": {
+        "en": "The animal has stripes and a name with a letter and two numbers.",
+        "ko": "그 동물은 줄무늬가 있고 이름에 글자 하나와 숫자 두 개가 있어요.",
+        "zh-Hans": "这只动物有条纹，名字里有一个字母和两个数字。",
+        "ja": "その動物には縞模様があり、名前には文字1つと数字2つがあります。",
+        "es": "El animal tiene rayas y un nombre con una letra y dos números.",
+        "hi": "उस जानवर पर धारियाँ हैं और उसके नाम में एक अक्षर और दो संख्याएँ हैं।",
+        "de": "Das Tier hat Streifen und einen Namen mit einem Buchstaben und zwei Zahlen.",
+        "vi": "Con vật có sọc và tên gồm một chữ cái và hai chữ số.",
+        "pt-BR": "O animal tem listras e um nome com uma letra e dois números.",
+        "id": "Hewan itu memiliki belang dan namanya berisi satu huruf dan dua angka.",
+        "fr": "L’animal a des rayures et un nom avec une lettre et deux chiffres.",
+        "ar": "الحيوان لديه خطوط واسمه يحتوي على حرف ورقمين.",
+        "tr": "Hayvanın çizgileri var ve adında bir harf ile iki sayı var.",
+        "it": "L’animale ha le strisce e un nome con una lettera e due numeri.",
+        "pl": "To zwierzę ma paski, a jego imię zawiera jedną literę i dwie cyfry."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "What did the vet do when he saw the tiger?",
+      "choices": [
+        "He fired a dart with a sleeping drug",
+        "He took a photograph",
+        "He opened a gate",
+        "He called the police",
+        "He gave the tiger food"
+      ],
+      "answerIndex": 0,
+      "hintKo": "Think about a needle, not a gun.",
+      "hintI18n": {
+        "en": "Think about a needle, not a gun.",
+        "ko": "총이 아니라 주사바늘을 생각해 보세요.",
+        "zh-Hans": "想想针，而不是枪。",
+        "ja": "銃ではなく針を考えてください。",
+        "es": "Piensa en una aguja, no en una pistola.",
+        "hi": "बंदूक नहीं, सुई के बारे में सोचें।",
+        "de": "Denk an eine Nadel, nicht an eine Waffe.",
+        "vi": "Hãy nghĩ đến cây kim, không phải khẩu súng.",
+        "pt-BR": "Pense em uma agulha, não em uma arma.",
+        "id": "Pikirkan tentang jarum, bukan pistol.",
+        "fr": "Pensez à une aiguille, pas à une arme.",
+        "ar": "فكر في إبرة، لا في بندقية.",
+        "tr": "Silahı değil iğneyi düşünün.",
+        "it": "Pensa a un ago, non a una pistola.",
+        "pl": "Pomyśl o igle, a nie o pistolecie."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "When did the tiger arrive at the zoo?",
+      "choices": [
+        "Last week",
+        "Two years ago",
+        "In the summer",
+        "In January",
+        "In September"
+      ],
+      "answerIndex": 4,
+      "hintKo": "The month before October.",
+      "hintI18n": {
+        "en": "The month before October.",
+        "ko": "10월 바로 전 달이에요.",
+        "zh-Hans": "十月的前一个月。",
+        "ja": "10月の前の月です。",
+        "es": "El mes anterior a octubre.",
+        "hi": "अक्टूबर से पिछला महीना।",
+        "de": "Der Monat vor Oktober.",
+        "vi": "Tháng trước tháng Mười.",
+        "pt-BR": "O mês anterior a outubro.",
+        "id": "Bulan sebelum Oktober.",
+        "fr": "Le mois avant octobre.",
+        "ar": "الشهر الذي قبل أكتوبر.",
+        "tr": "Ekimden önceki ay.",
+        "it": "Il mese prima di ottobre.",
+        "pl": "Miesiąc przed październikiem."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "Where is the zoo?",
+      "choices": [
+        "In Brazil",
+        "In Japan",
+        "In Spain",
+        "In northern Canada",
+        "In southern India"
+      ],
+      "answerIndex": 4,
+      "hintKo": "The state is at the southern end of India.",
+      "hintI18n": {
+        "en": "The state is at the southern end of India.",
+        "ko": "그 주는 인도 남쪽 끝에 있어요.",
+        "zh-Hans": "这个邦位于印度南端。",
+        "ja": "その州はインドの南端にあります。",
+        "es": "El estado está en el extremo sur de la India.",
+        "hi": "वह राज्य भारत के दक्षिणी छोर पर है।",
+        "de": "Der Bundesstaat liegt am südlichen Ende Indiens.",
+        "vi": "Bang đó nằm ở cực nam của Ấn Độ.",
+        "pt-BR": "O estado fica no extremo sul da Índia.",
+        "id": "Negara bagian itu berada di ujung selatan India.",
+        "fr": "L’État se trouve à l’extrémité sud de l’Inde.",
+        "ar": "الولاية تقع في الطرف الجنوبي من الهند.",
+        "tr": "Eyalet Hindistan'ın güney ucundadır.",
+        "it": "Lo stato si trova all’estremità meridionale dell’India.",
+        "pl": "Ten stan znajduje się na południowym krańcu Indii."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "Why did the two elephants leave the search?",
+      "choices": [
+        "They found the tiger",
+        "They were afraid of the tiger",
+        "One of them became ill",
+        "Their owner called them home",
+        "They were too slow"
+      ],
+      "answerIndex": 2,
+      "hintKo": "One animal could not work because it was sick.",
+      "hintI18n": {
+        "en": "One animal could not work because it was sick.",
+        "ko": "한 동물은 아파서 일할 수 없었어요.",
+        "zh-Hans": "有一只动物生病了，不能工作。",
+        "ja": "1匹の動物は病気で働けませんでした。",
+        "es": "Un animal no pudo trabajar porque estaba enfermo.",
+        "hi": "एक जानवर बीमार था, इसलिए काम नहीं कर सका।",
+        "de": "Ein Tier konnte nicht arbeiten, weil es krank war.",
+        "vi": "Một con vật không thể làm việc vì bị ốm.",
+        "pt-BR": "Um animal não pôde trabalhar porque estava doente.",
+        "id": "Satu hewan tidak bisa bekerja karena sakit.",
+        "fr": "Un animal ne pouvait pas travailler parce qu’il était malade.",
+        "ar": "حيوان واحد لم يستطع العمل لأنه كان مريضًا.",
+        "tr": "Bir hayvan hastaydı ve çalışamadı.",
+        "it": "Un animale non poteva lavorare perché era malato.",
+        "pl": "Jedno zwierzę nie mogło pracować, bo było chore."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "How long has the tiger been free?",
+      "choices": [
+        "About two hours",
+        "Almost a week",
+        "Three days",
+        "More than a year",
+        "One month"
+      ],
+      "answerIndex": 1,
+      "hintKo": "Count the days since the escape.",
+      "hintI18n": {
+        "en": "Count the days since the escape.",
+        "ko": "탈출한 뒤로 며칠이 지났는지 세어 보세요.",
+        "zh-Hans": "数一数逃跑后过了多少天。",
+        "ja": "逃げてから何日たったか数えてください。",
+        "es": "Cuenta los días desde la fuga.",
+        "hi": "भागने के बाद से कितने दिन हुए हैं, गिनें।",
+        "de": "Zähle die Tage seit der Flucht.",
+        "vi": "Hãy đếm số ngày kể từ khi nó trốn thoát.",
+        "pt-BR": "Conte os dias desde a fuga.",
+        "id": "Hitung hari-hari sejak hewan itu kabur.",
+        "fr": "Comptez les jours depuis l’évasion.",
+        "ar": "احسب الأيام منذ الهروب.",
+        "tr": "Kaçıştan bu yana geçen günleri say.",
+        "it": "Conta i giorni dalla fuga.",
+        "pl": "Policz dni od ucieczki."
+      }
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-17",
+  "date": "2026-12-17",
+  "title": "Daily News Quiz · 2026-12-17",
+  "headline": "A Greek epic leads the race for the Golden Globe awards",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Who read the list of nominees?",
+      "choices": [
+        "A group of teachers",
+        "One news reporter",
+        "Two actors",
+        "Three film directors",
+        "Two football players"
+      ],
+      "answerIndex": 2,
+      "hintKo": "They are people who act, not people who write.",
+      "hintI18n": {
+        "en": "They are people who act, not people who write.",
+        "ko": "그들은 글을 쓰는 사람이 아니라 연기하는 사람들입니다.",
+        "zh-Hans": "他们是演戏的人，不是写作的人。",
+        "ja": "彼らは書く人ではなく、演じる人たちです。",
+        "es": "Son personas que actúan, no personas que escriben.",
+        "hi": "वे अभिनय करने वाले लोग हैं, लिखने वाले नहीं।",
+        "de": "Sie sind Menschen, die schauspielern, nicht Menschen, die schreiben.",
+        "vi": "Họ là người diễn xuất, không phải người viết.",
+        "pt-BR": "São pessoas que atuam, não pessoas que escrevem.",
+        "id": "Mereka adalah orang yang berakting, bukan orang yang menulis.",
+        "fr": "Ce sont des personnes qui jouent, pas des personnes qui écrivent.",
+        "ar": "هم أشخاص يمثلون، وليسوا أشخاصًا يكتبون.",
+        "tr": "Onlar yazan değil, oyunculuk yapan insanlar.",
+        "it": "Sono persone che recitano, non persone che scrivono.",
+        "pl": "To ludzie, którzy grają, a nie ludzie, którzy piszą."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "What film has the most nominations?",
+      "choices": [
+        "Possible Love",
+        "The Invite",
+        "Club Kid",
+        "The Odyssey",
+        "La Bola Negra"
+      ],
+      "answerIndex": 3,
+      "hintKo": "The film comes from an ancient poem.",
+      "hintI18n": {
+        "en": "The film comes from an ancient poem.",
+        "ko": "이 영화는 고대 시에서 나왔습니다.",
+        "zh-Hans": "这部电影源自一首古诗。",
+        "ja": "この映画は古代の詩に由来します。",
+        "es": "La película proviene de un poema antiguo.",
+        "hi": "यह फ़िल्म एक प्राचीन कविता से आई है।",
+        "de": "Der Film stammt aus einem alten Gedicht.",
+        "vi": "Bộ phim bắt nguồn từ một bài thơ cổ.",
+        "pt-BR": "O filme vem de um poema antigo.",
+        "id": "Film ini berasal dari sebuah puisi kuno.",
+        "fr": "Le film vient d’un poème ancien.",
+        "ar": "الفيلم مستوحى من قصيدة قديمة.",
+        "tr": "Film eski bir şiirden geliyor.",
+        "it": "Il film proviene da una poesia antica.",
+        "pl": "Film pochodzi ze starożytnego poematu."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "When is the awards ceremony?",
+      "choices": [
+        "Tomorrow evening",
+        "The last day of June",
+        "The first of March",
+        "The seventh of December",
+        "The tenth of January"
+      ],
+      "answerIndex": 4,
+      "hintKo": "The awards happen in the first month of the year.",
+      "hintI18n": {
+        "en": "The awards happen in the first month of the year.",
+        "ko": "시상식은 한 해의 첫 번째 달에 열립니다.",
+        "zh-Hans": "颁奖典礼在一年的第一个月举行。",
+        "ja": "授賞式は一年の最初の月に行われます。",
+        "es": "La ceremonia de premios se celebra en el primer mes del año.",
+        "hi": "पुरस्कार समारोह साल के पहले महीने में होता है।",
+        "de": "Die Preisverleihung findet im ersten Monat des Jahres statt.",
+        "vi": "Lễ trao giải diễn ra vào tháng đầu tiên của năm.",
+        "pt-BR": "A premiação acontece no primeiro mês do ano.",
+        "id": "Penghargaan berlangsung pada bulan pertama dalam setahun.",
+        "fr": "La cérémonie des prix a lieu le premier mois de l’année.",
+        "ar": "تُقام الجوائز في الشهر الأول من العام.",
+        "tr": "Ödüller yılın ilk ayında yapılır.",
+        "it": "I premi si svolgono nel primo mese dell'anno.",
+        "pl": "Nagrody odbywają się w pierwszym miesiącu roku."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "Where were the nominations announced?",
+      "choices": [
+        "In London",
+        "In Beverly Hills",
+        "In Madrid",
+        "In Sydney",
+        "In Seoul"
+      ],
+      "answerIndex": 1,
+      "hintKo": "The city is in California.",
+      "hintI18n": {
+        "en": "The city is in California.",
+        "ko": "그 도시는 캘리포니아에 있습니다.",
+        "zh-Hans": "这座城市位于加利福尼亚。",
+        "ja": "その都市はカリフォルニアにあります。",
+        "es": "La ciudad está en California.",
+        "hi": "यह शहर कैलिफ़ोर्निया में है।",
+        "de": "Die Stadt liegt in Kalifornien.",
+        "vi": "Thành phố này nằm ở California.",
+        "pt-BR": "A cidade fica na Califórnia.",
+        "id": "Kota itu berada di California.",
+        "fr": "La ville se trouve en Californie.",
+        "ar": "تقع المدينة في كاليفورنيا.",
+        "tr": "Şehir Kaliforniya'da.",
+        "it": "La città si trova in California.",
+        "pl": "To miasto znajduje się w Kalifornii."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "Why do many people watch this list?",
+      "choices": [
+        "It decides the price of films",
+        "It names the best teachers",
+        "It lists new books",
+        "It gives free tickets",
+        "It often shows which films may win at the Oscars"
+      ],
+      "answerIndex": 4,
+      "hintKo": "Think about the next big award show in March.",
+      "hintI18n": {
+        "en": "Think about the next big award show in March.",
+        "ko": "3월에 열리는 다음 큰 시상식을 생각해 보세요.",
+        "zh-Hans": "想想三月份即将举行的下一场大型颁奖典礼。",
+        "ja": "3月の次回の大きな授賞式を考えてみてください。",
+        "es": "Piensa en la próxima gran ceremonia de premios en marzo.",
+        "hi": "मार्च में होने वाले अगले बड़े पुरस्कार समारोह के बारे में सोचें।",
+        "de": "Denk an die nächste große Preisverleihung im März.",
+        "vi": "Hãy nghĩ về lễ trao giải lớn tiếp theo vào tháng Ba.",
+        "pt-BR": "Pense na próxima grande premiação em março.",
+        "id": "Pikirkan acara penghargaan besar berikutnya pada bulan Maret.",
+        "fr": "Pensez à la prochaine grande cérémonie de remise des prix en mars.",
+        "ar": "فكّر في حفل الجوائز الكبير القادم في مارس.",
+        "tr": "Mart ayındaki bir sonraki büyük ödül törenini düşünün.",
+        "it": "Pensa alla prossima grande cerimonia di premiazione a marzo.",
+        "pl": "Pomyśl o następnej wielkiej gali nagród w marcu."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "How many nominations does Possible Love have?",
+      "choices": [
+        "Nine",
+        "One",
+        "Seven",
+        "Four",
+        "Two"
+      ],
+      "answerIndex": 3,
+      "hintKo": "Best drama, best screenplay, best non-English film, best actress.",
+      "hintI18n": {
+        "en": "Best drama, best screenplay, best non-English film, best actress.",
+        "ko": "최우수 드라마상, 최우수 각본상, 최우수 비영어 영화상, 최우수 여우주연상.",
+        "zh-Hans": "最佳剧情片、最佳剧本、最佳非英语电影、最佳女主角。",
+        "ja": "最優秀ドラマ賞、最優秀脚本賞、最優秀非英語映画賞、最優秀主演女優賞。",
+        "es": "Mejor drama, mejor guion, mejor película no en inglés, mejor actriz.",
+        "hi": "सर्वश्रेष्ठ ड्रामा, सर्वश्रेष्ठ पटकथा, सर्वश्रेष्ठ गैर-अंग्रेज़ी फ़िल्म, सर्वश्रेष्ठ अभिनेत्री।",
+        "de": "Bestes Drama, bestes Drehbuch, bester nicht-englischsprachiger Film, beste Schauspielerin.",
+        "vi": "Phim chính kịch hay nhất, kịch bản hay nhất, phim không nói tiếng Anh hay nhất, nữ diễn viên chính hay nhất.",
+        "pt-BR": "Melhor drama, melhor roteiro, melhor filme em língua não inglesa, melhor atriz.",
+        "id": "Drama terbaik, skenario terbaik, film non-Inggris terbaik, aktris terbaik.",
+        "fr": "Meilleur drame, meilleur scénario, meilleur film non anglophone, meilleure actrice.",
+        "ar": "أفضل دراما، أفضل سيناريو، أفضل فيلم غير ناطق بالإنجليزية، أفضل ممثلة.",
+        "tr": "En iyi drama, en iyi senaryo, en iyi İngilizce olmayan film, en iyi kadın oyuncu.",
+        "it": "Miglior dramma, miglior sceneggiatura, miglior film non in inglese, migliore attrice.",
+        "pl": "Najlepszy dramat, najlepszy scenariusz, najlepszy film nieanglojęzyczny, najlepsza aktorka."
+      }
+    }
+  ]
+}

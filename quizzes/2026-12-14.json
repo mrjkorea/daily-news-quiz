@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-14",
+  "date": "2026-12-14",
+  "title": "Daily News Quiz · 2026-12-14",
+  "headline": "Scientists find thirty giant bubbles in our own galaxy",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Who made the new map of the dust in our galaxy?",
+      "choices": [
+        "A school class in Canada",
+        "A group of farmers in Brazil",
+        "Two reporters in London",
+        "A team of scientists in China",
+        "A film studio in America"
+      ],
+      "answerIndex": 3,
+      "hintKo": "The team works in one large country in Asia.",
+      "hintI18n": {
+        "en": "The team works in one large country in Asia.",
+        "ko": "그 팀은 아시아의 한 큰 나라에서 일합니다.",
+        "zh-Hans": "这个团队在亚洲的一个大国工作。",
+        "ja": "そのチームはアジアの大きな国の一つで働いています。",
+        "es": "El equipo trabaja en un país grande de Asia.",
+        "hi": "यह टीम एशिया के एक बड़े देश में काम करती है।",
+        "de": "Das Team arbeitet in einem großen Land in Asien.",
+        "vi": "Nhóm làm việc ở một quốc gia lớn ở châu Á.",
+        "pt-BR": "A equipe trabalha em um grande país da Ásia.",
+        "id": "Tim itu bekerja di satu negara besar di Asia.",
+        "fr": "L’équipe travaille dans un grand pays d’Asie.",
+        "ar": "يعمل الفريق في بلد كبير واحد في آسيا.",
+        "tr": "Ekip Asya'daki büyük bir ülkede çalışıyor.",
+        "it": "Il team lavora in un grande paese dell'Asia.",
+        "pl": "Zespół pracuje w jednym dużym kraju w Azji."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "What did the team find near the Sun?",
+      "choices": [
+        "A new planet",
+        "One large moon",
+        "Thirty giant bubbles",
+        "Ten broken stars",
+        "Two small black holes"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Count the bubbles in the story: three times ten.",
+      "hintI18n": {
+        "en": "Count the bubbles in the story: three times ten.",
+        "ko": "이야기 속 거품을 세어 보세요: 3 곱하기 10입니다.",
+        "zh-Hans": "数一数故事里的气泡：三乘十。",
+        "ja": "物語の中の泡を数えてください。三かける十です。",
+        "es": "Cuenta las burbujas de la historia: tres por diez.",
+        "hi": "कहानी में बुलबुले गिनें: तीन गुणा दस।",
+        "de": "Zähle die Blasen in der Geschichte: drei mal zehn.",
+        "vi": "Đếm số bong bóng trong câu chuyện: ba nhân mười.",
+        "pt-BR": "Conte as bolhas na história: três vezes dez.",
+        "id": "Hitung gelembung dalam cerita: tiga kali sepuluh.",
+        "fr": "Compte les bulles dans l’histoire : trois fois dix.",
+        "ar": "عُدّ الفقاعات في القصة: ثلاثة ضرب عشرة.",
+        "tr": "Hikâyedeki baloncukları say: üç çarpı on.",
+        "it": "Conta le bolle nella storia: tre per dieci.",
+        "pl": "Policz bąble w opowieści: trzy razy dziesięć."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "When did the study come out?",
+      "choices": [
+        "On the first of January",
+        "On the tenth of December",
+        "In the middle of June",
+        "Last September",
+        "On the last day of the year"
+      ],
+      "answerIndex": 1,
+      "hintKo": "Look for the month with a winter holiday.",
+      "hintI18n": {
+        "en": "Look for the month with a winter holiday.",
+        "ko": "겨울 휴일이 있는 달을 찾아보세요.",
+        "zh-Hans": "找一找有冬季假日的月份。",
+        "ja": "冬の祝日がある月を探してください。",
+        "es": "Busca el mes que tiene una festividad de invierno.",
+        "hi": "उस महीने को देखें जिसमें सर्दियों की छुट्टी है।",
+        "de": "Suche den Monat mit einem Winterfeiertag.",
+        "vi": "Tìm tháng có một ngày lễ mùa đông.",
+        "pt-BR": "Procure o mês com um feriado de inverno.",
+        "id": "Cari bulan yang memiliki hari libur musim dingin.",
+        "fr": "Cherche le mois qui a un jour férié d’hiver.",
+        "ar": "ابحث عن الشهر الذي فيه عطلة شتوية.",
+        "tr": "Kış tatili olan ayı ara.",
+        "it": "Cerca il mese con una festività invernale.",
+        "pl": "Poszukaj miesiąca ze świętem zimowym."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "Where is the Radcliffe Wave?",
+      "choices": [
+        "Between two planets",
+        "In our own galaxy",
+        "On the Moon",
+        "In a galaxy far away",
+        "Inside the Sun"
+      ],
+      "answerIndex": 1,
+      "hintKo": "The wave is inside the galaxy that holds our Sun.",
+      "hintI18n": {
+        "en": "The wave is inside the galaxy that holds our Sun.",
+        "ko": "그 파동은 우리 태양이 있는 은하 안에 있습니다.",
+        "zh-Hans": "这个波位于包含我们太阳的星系中。",
+        "ja": "その波は、私たちの太陽がある銀河の中にあります。",
+        "es": "La onda está dentro de la galaxia que contiene nuestro Sol.",
+        "hi": "यह तरंग उस आकाशगंगा के अंदर है जिसमें हमारा सूर्य है।",
+        "de": "Die Welle befindet sich in der Galaxie, die unsere Sonne enthält.",
+        "vi": "Làn sóng nằm trong thiên hà chứa Mặt Trời của chúng ta.",
+        "pt-BR": "A onda está dentro da galáxia que contém o nosso Sol.",
+        "id": "Gelombang itu berada di dalam galaksi yang berisi Matahari kita.",
+        "fr": "L’onde se trouve dans la galaxie qui contient notre Soleil.",
+        "ar": "الموجة داخل المجرة التي تضم شمسنا.",
+        "tr": "Dalga, Güneşimizi içeren galaksinin içindedir.",
+        "it": "L'onda si trova dentro la galassia che contiene il nostro Sole.",
+        "pl": "Fala znajduje się w galaktyce, w której jest nasze Słońce."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "Why does the Radcliffe Wave look like one long wave?",
+      "choices": [
+        "The dust is wet",
+        "A black hole pulls the gas",
+        "Several bubbles open in different directions",
+        "The stars are all the same age",
+        "The galaxy turns very fast"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Think of the openings of several bubbles side by side.",
+      "hintI18n": {
+        "en": "Think of the openings of several bubbles side by side.",
+        "ko": "여러 거품의 입구가 나란히 있는 모습을 생각해 보세요.",
+        "zh-Hans": "想一想几个气泡的开口并排在一起的样子。",
+        "ja": "いくつかの泡の口が並んでいる様子を思い浮かべてください。",
+        "es": "Piensa en las aberturas de varias burbujas una al lado de la otra.",
+        "hi": "कई बुलबुलों के खुले हिस्सों को अगल-बगल रखा हुआ सोचें।",
+        "de": "Denk an die Öffnungen mehrerer Blasen nebeneinander.",
+        "vi": "Hãy nghĩ đến miệng của nhiều bong bóng nằm cạnh nhau.",
+        "pt-BR": "Pense nas aberturas de várias bolhas lado a lado.",
+        "id": "Bayangkan bukaan beberapa gelembung berdampingan.",
+        "fr": "Pense aux ouvertures de plusieurs bulles côte à côte.",
+        "ar": "تخيل فتحات عدة فقاعات جنبًا إلى جنب.",
+        "tr": "Birkaç baloncuğun açıklıklarını yan yana düşün.",
+        "it": "Pensa alle aperture di diverse bolle fianco a fianco.",
+        "pl": "Wyobraź sobie otwory kilku bąbli obok siebie."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "How wide is the area that the team mapped?",
+      "choices": [
+        "About thirteen hundred light years",
+        "About thirteen thousand light years",
+        "About thirteen kilometres",
+        "About thirteen million years",
+        "About thirteen metres"
+      ],
+      "answerIndex": 1,
+      "hintKo": "A light year is a distance, not a time.",
+      "hintI18n": {
+        "en": "A light year is a distance, not a time.",
+        "ko": "광년은 거리이지 시간이 아닙니다.",
+        "zh-Hans": "光年是距离，不是时间。",
+        "ja": "光年は距離であり、時間ではありません。",
+        "es": "Un año luz es una distancia, no un tiempo.",
+        "hi": "प्रकाश वर्ष एक दूरी है, समय नहीं।",
+        "de": "Ein Lichtjahr ist eine Entfernung, keine Zeit.",
+        "vi": "Năm ánh sáng là khoảng cách, không phải thời gian.",
+        "pt-BR": "Um ano-luz é uma distância, não um tempo.",
+        "id": "Satu tahun cahaya adalah jarak, bukan waktu.",
+        "fr": "Une année-lumière est une distance, pas un temps.",
+        "ar": "السنة الضوئية مسافة وليست زمنًا.",
+        "tr": "Bir ışık yılı bir mesafedir, zaman değildir.",
+        "it": "Un anno luce è una distanza, non un tempo.",
+        "pl": "Rok świetlny to odległość, a nie czas."
+      }
+    }
+  ]
+}

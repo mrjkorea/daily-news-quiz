@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-15",
+  "date": "2026-12-15",
+  "title": "Daily News Quiz · 2026-12-15",
+  "headline": "A park in Mozambique comes back to life after a long war",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Who decided to rebuild the park?",
+      "choices": [
+        "An American businessman",
+        "A British teacher",
+        "A group of tourists",
+        "A football club",
+        "The king of Spain"
+      ],
+      "answerIndex": 0,
+      "hintKo": "This person came from America with his own money.",
+      "hintI18n": {
+        "en": "This person came from America with his own money.",
+        "ko": "이 사람은 미국에서 왔고 자기 돈을 썼습니다.",
+        "zh-Hans": "这个人来自美国，用的是他自己的钱。",
+        "ja": "この人はアメリカから来て、自分のお金を使いました。",
+        "es": "Esta persona vino de Estados Unidos con su propio dinero.",
+        "hi": "यह व्यक्ति अमेरिका से अपने पैसे के साथ आया था।",
+        "de": "Diese Person kam mit ihrem eigenen Geld aus Amerika.",
+        "vi": "Người này đến từ Mỹ bằng tiền của chính mình.",
+        "pt-BR": "Essa pessoa veio dos Estados Unidos com o próprio dinheiro.",
+        "id": "Orang ini datang dari Amerika dengan uangnya sendiri.",
+        "fr": "Cette personne est venue d’Amérique avec son propre argent.",
+        "ar": "جاء هذا الشخص من أمريكا بماله الخاص.",
+        "tr": "Bu kişi kendi parasıyla Amerika'dan geldi.",
+        "it": "Questa persona è venuta dall'America con i propri soldi.",
+        "pl": "Ta osoba przyjechała z Ameryki za własne pieniądze."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "What was the first job in the park?",
+      "choices": [
+        "To open a hotel",
+        "To plant a forest",
+        "To build a new airport",
+        "To remove twenty thousand traps",
+        "To paint the fences"
+      ],
+      "answerIndex": 3,
+      "hintKo": "Think about the danger to animals in the bush.",
+      "hintI18n": {
+        "en": "Think about the danger to animals in the bush.",
+        "ko": "덤불 속 동물들이 겪는 위험을 생각해 보세요.",
+        "zh-Hans": "想一想灌木丛中动物面临的危险。",
+        "ja": "茂みの中の動物が直面する危険を考えてみましょう。",
+        "es": "Piensa en el peligro para los animales en el monte.",
+        "hi": "झाड़ियों में जानवरों के लिए ख़तरे के बारे में सोचें।",
+        "de": "Denke an die Gefahr für die Tiere im Busch.",
+        "vi": "Hãy nghĩ về nguy hiểm cho các loài vật trong bụi rậm.",
+        "pt-BR": "Pense no perigo para os animais no mato.",
+        "id": "Pikirkan bahaya bagi hewan di semak belukar.",
+        "fr": "Pensez au danger pour les animaux dans la brousse.",
+        "ar": "فكّر في الخطر الذي يهدد الحيوانات في الأدغال.",
+        "tr": "Çalılıktaki hayvanlar için tehlikeyi düşünün.",
+        "it": "Pensa al pericolo per gli animali nella boscaglia.",
+        "pl": "Pomyśl o niebezpieczeństwie dla zwierząt w buszu."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "When did the businessman first visit the park?",
+      "choices": [
+        "Last year",
+        "In nineteen ninety",
+        "Two months ago",
+        "In two thousand and twenty",
+        "In two thousand and four"
+      ],
+      "answerIndex": 4,
+      "hintKo": "Twenty years before today.",
+      "hintI18n": {
+        "en": "Twenty years before today.",
+        "ko": "오늘로부터 20년 전입니다.",
+        "zh-Hans": "距今二十年前。",
+        "ja": "今日から20年前です。",
+        "es": "Veinte años antes de hoy.",
+        "hi": "आज से बीस साल पहले।",
+        "de": "Zwanzig Jahre vor heute.",
+        "vi": "Hai mươi năm trước ngày hôm nay.",
+        "pt-BR": "Vinte anos antes de hoje.",
+        "id": "Dua puluh tahun sebelum hari ini.",
+        "fr": "Vingt ans avant aujourd’hui.",
+        "ar": "قبل عشرين سنة من اليوم.",
+        "tr": "Bugünden yirmi yıl önce.",
+        "it": "Vent'anni prima di oggi.",
+        "pl": "Dwadzieścia lat przed dzisiejszym dniem."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "Where is Gorongosa National Park?",
+      "choices": [
+        "In Canada",
+        "In Brazil",
+        "In India",
+        "In Mozambique",
+        "In Spain"
+      ],
+      "answerIndex": 3,
+      "hintKo": "The country is on the east coast of Africa.",
+      "hintI18n": {
+        "en": "The country is on the east coast of Africa.",
+        "ko": "그 나라는 아프리카 동해안에 있습니다.",
+        "zh-Hans": "这个国家位于非洲东海岸。",
+        "ja": "その国はアフリカの東海岸にあります。",
+        "es": "El país está en la costa este de África.",
+        "hi": "यह देश अफ़्रीका के पूर्वी तट पर है।",
+        "de": "Das Land liegt an der Ostküste Afrikas.",
+        "vi": "Đất nước này nằm ở bờ biển phía đông châu Phi.",
+        "pt-BR": "O país fica na costa leste da África.",
+        "id": "Negara itu berada di pantai timur Afrika.",
+        "fr": "Le pays se trouve sur la côte est de l’Afrique.",
+        "ar": "تقع هذه الدولة على الساحل الشرقي لأفريقيا.",
+        "tr": "Ülke Afrika'nın doğu kıyısındadır.",
+        "it": "Il paese si trova sulla costa orientale dell'Africa.",
+        "pl": "Ten kraj leży na wschodnim wybrzeżu Afryki."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "Why did the park lose most of its large animals?",
+      "choices": [
+        "Because visitors fed them",
+        "Because a new road was built",
+        "Because of a long war",
+        "Because a river dried up",
+        "Because of very cold weather"
+      ],
+      "answerIndex": 2,
+      "hintKo": "The park was quiet and dangerous for years.",
+      "hintI18n": {
+        "en": "The park was quiet and dangerous for years.",
+        "ko": "그 공원은 여러 해 동안 조용하고 위험했습니다.",
+        "zh-Hans": "这个公园多年来安静又危险。",
+        "ja": "その公園は何年もの間、静かで危険でした。",
+        "es": "El parque estuvo tranquilo y peligroso durante años.",
+        "hi": "यह पार्क कई सालों तक शांत और ख़तरनाक था।",
+        "de": "Der Park war jahrelang still und gefährlich.",
+        "vi": "Công viên đã yên tĩnh và nguy hiểm trong nhiều năm.",
+        "pt-BR": "O parque ficou silencioso e perigoso por anos.",
+        "id": "Taman itu sunyi dan berbahaya selama bertahun-tahun.",
+        "fr": "Le parc est resté calme et dangereux pendant des années.",
+        "ar": "كانت الحديقة هادئة وخطيرة لسنوات.",
+        "tr": "Park yıllarca sessiz ve tehlikeliydi.",
+        "it": "Il parco è rimasto silenzioso e pericoloso per anni.",
+        "pl": "Park przez lata był cichy i niebezpieczny."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "How many mammals live in the park now?",
+      "choices": [
+        "Fewer than a hundred",
+        "More than one hundred thousand",
+        "More than ten million",
+        "About two hundred",
+        "About fifty"
+      ],
+      "answerIndex": 1,
+      "hintKo": "A very large number: one hundred times a thousand.",
+      "hintI18n": {
+        "en": "A very large number: one hundred times a thousand.",
+        "ko": "아주 큰 수입니다. 100에 1000을 곱한 수입니다.",
+        "zh-Hans": "一个非常大的数字：一百乘以一千。",
+        "ja": "とても大きな数です。百かける千です。",
+        "es": "Un número muy grande: cien por mil.",
+        "hi": "बहुत बड़ी संख्या: एक सौ गुणा एक हज़ार।",
+        "de": "Eine sehr große Zahl: hundert mal tausend.",
+        "vi": "Một con số rất lớn: một trăm nhân một nghìn.",
+        "pt-BR": "Um número muito grande: cem vezes mil.",
+        "id": "Angka yang sangat besar: seratus kali seribu.",
+        "fr": "Un très grand nombre : cent fois mille.",
+        "ar": "عدد كبير جدًا: مئة ضرب ألف.",
+        "tr": "Çok büyük bir sayı: yüz çarpı bin.",
+        "it": "Un numero molto grande: cento per mille.",
+        "pl": "Bardzo duża liczba: sto razy tysiąc."
+      }
+    }
+  ]
+}
