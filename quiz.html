@@ -6,18 +6,24 @@
   <title>News quiz · Daily ESL News · MRJ English</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="css/app.css"/>
+  <link rel="stylesheet" href="css/app.css?v=20261215-layout"/>
   <link rel="stylesheet" href="https://mrjkorea.github.io/mrj-signin/mrj-auth.css?v=20261030-cf-login-1.7.3"/>
 </head>
 <body class="quiz-page">
   <div class="glow" aria-hidden="true"></div>
   <header class="qhead">
-    <a class="back" href="index.html" data-i18n="all_quizzes">← All quizzes</a>
-    <label class="lang-wrap">
-      <span class="sr" data-i18n="language">Language</span>
-      <select id="lang-select" aria-label="Language"></select>
-    </label>
-    <span class="host-pill" data-i18n="quiz_host" title="Q2 Lively Game Show Host">🎙️ Quiz host</span>
+    <div class="qhead-left">
+      <a class="back" href="index.html" data-i18n="all_quizzes">← All quizzes</a>
+      <span class="host-pill" data-i18n="quiz_host" title="Q2 Lively Game Show Host">🎙️ Quiz host</span>
+    </div>
+    <div class="qhead-right">
+      <label class="lang-wrap">
+        <span class="sr" data-i18n="language">Language</span>
+        <select id="lang-select" aria-label="Language"></select>
+      </label>
+      <!-- Shared help button mounts here, in the header row, so nothing floats over the page. -->
+      <div class="tools-slot" data-mrj-tools-slot></div>
+    </div>
   </header>
   <p class="kicker" id="date-line" data-i18n="kicker">Daily ESL News</p>
   <h1 id="title">Loading…</h1>
@@ -50,12 +56,6 @@
       /* Jay 2026-12-12: an OPTIONAL "Student? Sign in to save your score" button. Public visitors can ignore it:
          nothing is gated, the quiz works the same. Students who sign in get their score recorded (100% = pass). */
       function optionalSignIn(slot) {
-        var css = document.createElement("style");
-        css.textContent = "#mrj-optin{position:fixed;top:10px;right:10px;z-index:50;border:0;border-radius:18px;padding:7px 14px;font:800 14px Nunito,system-ui,sans-serif;background:#fff;color:#1f2a44;box-shadow:0 2px 10px rgba(0,0,0,.15);cursor:pointer}" +
-          "#mrj-optin.is-in{background:#dcfce7;color:#166534;cursor:default}" +
-          "#mrj-auth-slot.mrj-optin-open{display:block!important;position:fixed;top:56px;right:10px;z-index:51;width:min(380px,94vw);max-height:80vh;overflow:auto;background:#fff;border-radius:16px;padding:14px;box-shadow:0 10px 40px rgba(0,0,0,.25)}" +
-          "#mrj-optin-x{position:fixed;top:62px;right:18px;z-index:52;border:0;background:#eef1f6;border-radius:12px;width:28px;height:28px;font-weight:900;cursor:pointer}";
-        document.head.appendChild(css);
         var b = document.createElement("button");
         b.type = "button"; b.id = "mrj-optin";
         var x = document.createElement("button");
@@ -69,10 +69,14 @@
         }
         b.addEventListener("click", function () {
           if (who()) return;
+          if (!slot.hidden) { close(); return; }
           slot.hidden = false; slot.classList.add("mrj-optin-open"); x.hidden = false;
         });
         x.addEventListener("click", close);
-        document.body.appendChild(b); document.body.appendChild(x);
+        /* Sign-in sits in the header row, beside the language and help buttons. */
+        var right = document.querySelector(".qhead-right");
+        (right || document.body).appendChild(b);
+        document.body.appendChild(x);
         paint();
         setInterval(paint, 1500);
       }
@@ -84,6 +88,6 @@
     })();
   </script>
   <script src="js/mrj-scores.js?v=20261112-identity-none"></script>
-  <script src="js/quiz.js?v=20261112-no-orphan"></script>
+  <script src="js/quiz.js?v=20261215-layout"></script>
 </body>
 </html>
