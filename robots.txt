@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://mrjkorea.github.io/daily-news-quiz/sitemap.xml
+Sitemap: https://mrjkorea.github.io/daily-news-quiz/video-sitemap.xml
