@@ -246,6 +246,25 @@
     playClip(`${id}/q${qi}c${ci}.mp3`, text, el);
   };
 
+  const loadLessonVideo = async () => {
+    try {
+      const r = await fetch("quizzes/video_map.json");
+      if (!r.ok) return;
+      const map = await r.json();
+      const rec = map && map[id];
+      const vid = rec && String(rec.video_id || "");
+      if (!vid || !/^[A-Za-z0-9_-]{11}$/.test(vid) || document.getElementById("lesson-video")) return;
+      const sec = document.createElement("section");
+      sec.id = "lesson-video";
+      sec.className = "lesson-video";
+      sec.innerHTML = `<div class="lv-head"><span class="lv-step">1 · Watch today's lesson</span><a class="lv-btn" href="https://www.youtube.com/@mrjenglishnews?sub_confirmation=1" target="_blank" rel="noopener">▶ Subscribe on YouTube</a></div>` +
+        `<div class="lv-frame"><iframe src="https://www.youtube.com/embed/${vid}?rel=0" title="Easy English News lesson video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>` +
+        `<p class="lv-hint">Then take the quiz below. <a href="https://www.youtube.com/watch?v=${vid}" target="_blank" rel="noopener">Open the lesson on YouTube</a></p>`;
+      const prog = $("#progress");
+      prog.parentNode.insertBefore(sec, prog);
+    } catch (e) {}
+  };
+
   const boot = async () => {
     bootLang();
     if (!id) {
@@ -262,6 +281,7 @@
     }
     data = await res.json();
     render();
+    loadLessonVideo();
     $("#quiz").addEventListener("click", (e) => {
       const prompt = e.target.closest(".prompt");
       if (prompt) {
