@@ -259,9 +259,28 @@
       sec.className = "lesson-video";
       sec.innerHTML = `<div class="lv-head"><span class="lv-step">1 · Watch today's lesson</span><a class="lv-btn" href="https://www.youtube.com/@mrjenglishnews?sub_confirmation=1" target="_blank" rel="noopener">▶ Subscribe on YouTube</a></div>` +
         `<div class="lv-frame"><iframe src="https://www.youtube.com/embed/${vid}?rel=0" title="Easy English News lesson video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>` +
-        `<p class="lv-hint">Then take the quiz below. <a href="https://www.youtube.com/watch?v=${vid}" target="_blank" rel="noopener">Open the lesson on YouTube</a></p>`;
+        `<p class="lv-hint">Then take the quiz below. <a href="https://www.youtube.com/watch?v=${vid}" target="_blank" rel="noopener">Open the lesson on YouTube</a> · <a href="lessons/${encodeURIComponent(id)}.html">Lesson page</a></p>`;
       const prog = $("#progress");
       prog.parentNode.insertBefore(sec, prog);
+      try {
+        if (!document.getElementById("lesson-video-schema")) {
+          const dur = Number(rec.duration || 0);
+          const iso = dur ? "PT" + Math.floor(dur / 60) + "M" + (dur % 60) + "S" : "PT6M";
+          const ld = document.createElement("script");
+          ld.type = "application/ld+json"; ld.id = "lesson-video-schema";
+          ld.textContent = JSON.stringify({
+            "@context": "https://schema.org", "@type": "VideoObject",
+            name: rec.title || document.title,
+            description: String(rec.description || data.headline || document.title).slice(0, 450),
+            thumbnailUrl: [rec.thumbnailUrl || `https://i.ytimg.com/vi/${vid}/hqdefault.jpg`],
+            uploadDate: rec.uploadDate || id,
+            duration: iso,
+            embedUrl: `https://www.youtube.com/embed/${vid}`,
+            contentUrl: `https://www.youtube.com/watch?v=${vid}`
+          });
+          document.head.appendChild(ld);
+        }
+      } catch (e) {}
     } catch (e) {}
   };
 
