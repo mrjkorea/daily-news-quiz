@@ -41,6 +41,8 @@ def esc(x):
 def build():
     vmap_path = ROOT / "quizzes/video_map.json"
     vmap = json.loads(vmap_path.read_text()) if vmap_path.is_file() else {}
+    tlinks_path = ROOT / "teachers/links.json"
+    tlinks = json.loads(tlinks_path.read_text()) if tlinks_path.is_file() else {}
     lessons = ROOT / "lessons"
     lessons.mkdir(exist_ok=True)
     made = []
@@ -62,6 +64,7 @@ def build():
         dur = iso_duration(dur_sec) if dur_sec else "PT6M"
         thumb = rec.get("thumbnailUrl") or f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
         qs = quiz.get("questions") or []
+        teacher_url = tlinks.get(day) or "https://drive.google.com/drive/folders/1L4XVljflg1q7ZqMiNz0nmS_GBYE1hhXM"
         qhtml = ""
         if qs:
             items = []
@@ -104,7 +107,7 @@ body{{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;ba
 main{{max-width:880px;margin:0 auto;padding:22px 16px 60px}}
 a{{color:#ffd24a}} .top{{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-bottom:14px}}
 .cta,.sub{{display:inline-block;padding:10px 16px;border-radius:999px;font-weight:800;text-decoration:none}}
-.sub{{background:#ff0033;color:#fff}} .cta{{background:#ffd24a;color:#1b1030}}
+.sub{{background:#ff0033;color:#fff}} .cta{{background:#ffd24a;color:#1b1030}} .teach{{color:#7ff0d2;font-weight:800;text-decoration:none}}
 h1{{font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.2;margin:.4rem 0 1rem}}
 .frame{{position:relative;aspect-ratio:16/9;background:#000;border-radius:16px;overflow:hidden;margin:0 0 14px}}
 .frame iframe{{position:absolute;inset:0;width:100%;height:100%;border:0}}
@@ -119,6 +122,7 @@ footer{{margin-top:34px;color:#a7a1cc;font-size:.85rem}}
 <main>
 <div class="top">
   <a class="backlink" href="../index.html">← All Daily ESL News quizzes</a>
+  <a class="teach" href="{esc(teacher_url)}" target="_blank" rel="noopener">Free Teacher Sheet (PDF)</a>
   <a class="sub" href="{SUB}" target="_blank" rel="noopener">▶ Subscribe on YouTube</a>
 </div>
 <p class="kicker">Daily ESL News · {esc(day)} · Easy English B1</p>
@@ -151,14 +155,16 @@ footer{{margin-top:34px;color:#a7a1cc;font-size:.85rem}}
 <style>body{{font-family:system-ui,sans-serif;background:#0c0a1d;color:#f5f4ff;line-height:1.6;max-width:880px;margin:0 auto;padding:24px 16px}}a{{color:#ffd24a}}li{{margin:8px 0}}</style></head>
 <body><h1>Daily ESL News — Slow English Lessons</h1>
 <p>Free B1 English listening lessons with real news stories, captions, an interactive 6-question audio quiz, and word practice. Written for A2-B1 learners and ESL classrooms by Mr. Jay.</p>
-<p><a href="../index.html">All interactive quizzes</a> · <a href="{SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></p>
+<p><a href="../index.html">All interactive quizzes</a> · <a href="teachers/index.html">Free Teacher Classroom Kit</a> · <a href="{SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></p>
 <ul>{rows}</ul></body></html>""")
     # sitemaps
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
              f'  <url><loc>{SITE}/</loc><priority>1.0</priority></url>',
              f'  <url><loc>{SITE}/quiz.html</loc><priority>0.8</priority></url>',
-             f'  <url><loc>{SITE}/lessons/index.html</loc><priority>0.9</priority></url>']
+             f'  <url><loc>{SITE}/lessons/index.html</loc><priority>0.9</priority></url>',
+             f'  <url><loc>{SITE}/teachers/index.html</loc><priority>0.9</priority></url>',
+             f'  <url><loc>{SITE}/teachers/weekly.html</loc><priority>0.6</priority></url>']
     for day in made:
         lines.append(f'  <url><loc>{SITE}/lessons/{esc(day)}.html</loc><priority>0.8</priority></url>')
     lines.append('</urlset>')
