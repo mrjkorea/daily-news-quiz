@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-21",
+  "date": "2026-12-21",
+  "title": "Daily News Quiz · 2026-12-21",
+  "headline": "A smartwatch step drop may warn of knee arthritis",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Who did the new study come from?",
+      "choices": [
+        "A school in Canada",
+        "A sports club in Spain",
+        "The Cleveland Clinic in the United States",
+        "A hospital in Japan",
+        "A food company in Brazil"
+      ],
+      "answerIndex": 2,
+      "hintKo": "The clinic is in the United States.",
+      "hintI18n": {
+        "en": "The clinic is in the United States.",
+        "ko": "그 클리닉은 미국에 있습니다.",
+        "zh-Hans": "这家诊所在美国。",
+        "ja": "そのクリニックはアメリカにあります。",
+        "es": "La clínica está en Estados Unidos.",
+        "hi": "यह क्लिनिक संयुक्त राज्य अमेरिका में है।",
+        "de": "Die Klinik befindet sich in den Vereinigten Staaten.",
+        "vi": "Phòng khám này ở Hoa Kỳ.",
+        "pt-BR": "A clínica fica nos Estados Unidos.",
+        "id": "Klinik itu berada di Amerika Serikat.",
+        "fr": "La clinique se trouve aux États-Unis.",
+        "ar": "العيادة في الولايات المتحدة.",
+        "tr": "Klinik Amerika Birleşik Devletleri'nde bulunuyor.",
+        "it": "La clinica si trova negli Stati Uniti.",
+        "pl": "Klinika znajduje się w Stanach Zjednoczonych."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "How many people did the researchers study?",
+      "choices": [
+        "Three hundred and ninety-four",
+        "Ninety-four",
+        "Three thousand three hundred and ninety-four",
+        "Three million",
+        "Thirty-three thousand"
+      ],
+      "answerIndex": 2,
+      "hintKo": "The number is between three thousand and four thousand.",
+      "hintI18n": {
+        "en": "The number is between three thousand and four thousand.",
+        "ko": "그 수는 3천에서 4천 사이입니다.",
+        "zh-Hans": "这个数字在三千到四千之间。",
+        "ja": "その数は3千から4千の間です。",
+        "es": "El número está entre tres mil y cuatro mil.",
+        "hi": "यह संख्या तीन हज़ार से चार हज़ार के बीच है।",
+        "de": "Die Zahl liegt zwischen dreitausend und viertausend.",
+        "vi": "Con số này nằm trong khoảng từ ba nghìn đến bốn nghìn.",
+        "pt-BR": "O número está entre três mil e quatro mil.",
+        "id": "Jumlahnya antara tiga ribu dan empat ribu.",
+        "fr": "Le nombre se situe entre trois mille et quatre mille.",
+        "ar": "العدد بين ثلاثة آلاف وأربعة آلاف.",
+        "tr": "Sayı üç bin ile dört bin arasındadır.",
+        "it": "Il numero è tra tremila e quattromila.",
+        "pl": "Ta liczba jest między trzema tysiącami a czterema tysiącami."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "What did people with knee arthritis often do before diagnosis?",
+      "choices": [
+        "They slept ten hours a day",
+        "They ate more vegetables",
+        "They stopped using their phone",
+        "They walked at least one thousand fewer steps a day",
+        "They ran five kilometres a day"
+      ],
+      "answerIndex": 3,
+      "hintKo": "The study looked at changes in daily walking.",
+      "hintI18n": {
+        "en": "The study looked at changes in daily walking.",
+        "ko": "이 연구는 일상적인 걷기의 변화를 조사했습니다.",
+        "zh-Hans": "这项研究观察了日常步行的变化。",
+        "ja": "この研究は日常の歩行の変化を調べました。",
+        "es": "El estudio analizó cambios en el caminar diario.",
+        "hi": "इस अध्ययन ने रोज़ाना चलने में बदलावों को देखा।",
+        "de": "Die Studie untersuchte Veränderungen beim täglichen Gehen.",
+        "vi": "Nghiên cứu đã xem xét những thay đổi trong việc đi bộ hàng ngày.",
+        "pt-BR": "O estudo analisou mudanças na caminhada diária.",
+        "id": "Studi ini melihat perubahan dalam berjalan sehari-hari.",
+        "fr": "L'étude a examiné les changements dans la marche quotidienne.",
+        "ar": "درست الدراسة التغيرات في المشي اليومي.",
+        "tr": "Çalışma günlük yürüyüşteki değişiklikleri inceledi.",
+        "it": "Lo studio ha esaminato i cambiamenti nella camminata quotidiana.",
+        "pl": "Badanie przyjrzało się zmianom w codziennym chodzeniu."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "When could the change in walking be seen?",
+      "choices": [
+        "Only during hospital visits",
+        "Two weeks after the first treatment",
+        "Only after ten years",
+        "On the same day as diagnosis",
+        "As early as three months before diagnosis"
+      ],
+      "answerIndex": 4,
+      "hintKo": "The change appeared a few months before diagnosis.",
+      "hintI18n": {
+        "en": "The change appeared a few months before diagnosis.",
+        "ko": "그 변화는 진단 몇 달 전에 나타났습니다.",
+        "zh-Hans": "这种变化在确诊前几个月就出现了。",
+        "ja": "その変化は診断の数か月前に現れました。",
+        "es": "El cambio apareció unos meses antes del diagnóstico.",
+        "hi": "यह बदलाव निदान से कुछ महीने पहले दिखाई दिया।",
+        "de": "Die Veränderung zeigte sich einige Monate vor der Diagnose.",
+        "vi": "Sự thay đổi xuất hiện vài tháng trước khi được chẩn đoán.",
+        "pt-BR": "A mudança apareceu alguns meses antes do diagnóstico.",
+        "id": "Perubahan itu muncul beberapa bulan sebelum diagnosis.",
+        "fr": "Le changement est apparu quelques mois avant le diagnostic.",
+        "ar": "ظهر التغيير قبل التشخيص بعدة أشهر.",
+        "tr": "Değişiklik teşhisten birkaç ay önce ortaya çıktı.",
+        "it": "Il cambiamento è apparso alcuni mesi prima della diagnosi.",
+        "pl": "Zmiana pojawiła się kilka miesięcy przed diagnozą."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "Why is a drop in steps not a diagnosis?",
+      "choices": [
+        "Because arthritis only affects animals",
+        "Because the study was very small",
+        "A drop in steps alone cannot prove arthritis",
+        "Because step counters always break",
+        "Because doctors do not use computers"
+      ],
+      "answerIndex": 2,
+      "hintKo": "A link does not prove a cause.",
+      "hintI18n": {
+        "en": "A link does not prove a cause.",
+        "ko": "연관성은 원인을 증명하지 않습니다.",
+        "zh-Hans": "有关联并不能证明因果关系。",
+        "ja": "関連性があっても原因を証明するわけではありません。",
+        "es": "Una relación no prueba una causa.",
+        "hi": "संबंध होने से कारण सिद्ध नहीं होता।",
+        "de": "Ein Zusammenhang beweist keine Ursache.",
+        "vi": "Mối liên hệ không chứng minh nguyên nhân.",
+        "pt-BR": "Uma ligação não prova uma causa.",
+        "id": "Keterkaitan tidak membuktikan sebab.",
+        "fr": "Un lien ne prouve pas une cause.",
+        "ar": "الارتباط لا يثبت السبب.",
+        "tr": "Bir bağlantı nedeni kanıtlamaz.",
+        "it": "Un legame non prova una causa.",
+        "pl": "Związek nie dowodzi przyczyny."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "How many people in the world have osteoarthritis?",
+      "choices": [
+        "About sixty",
+        "About six thousand",
+        "About sixty billion",
+        "About six million",
+        "About six hundred million"
+      ],
+      "answerIndex": 4,
+      "hintKo": "Osteoarthritis is very common around the world.",
+      "hintI18n": {
+        "en": "Osteoarthritis is very common around the world.",
+        "ko": "골관절염은 전 세계적으로 매우 흔합니다.",
+        "zh-Hans": "骨关节炎在世界各地非常常见。",
+        "ja": "変形性関節症は世界中で非常に一般的です。",
+        "es": "La osteoartritis es muy común en todo el mundo.",
+        "hi": "ऑस्टियोआर्थराइटिस दुनिया भर में बहुत सामान्य है।",
+        "de": "Arthrose ist weltweit sehr verbreitet.",
+        "vi": "Viêm xương khớp rất phổ biến trên toàn thế giới.",
+        "pt-BR": "A osteoartrite é muito comum em todo o mundo.",
+        "id": "Osteoartritis sangat umum di seluruh dunia.",
+        "fr": "L'arthrose est très courante dans le monde entier.",
+        "ar": "التهاب المفاصل العظمي شائع جدًا حول العالم.",
+        "tr": "Osteoartrit dünyada çok yaygındır.",
+        "it": "L'osteoartrite è molto comune in tutto il mondo.",
+        "pl": "Choroba zwyrodnieniowa stawów jest bardzo powszechna na świecie."
+      }
+    }
+  ]
+}

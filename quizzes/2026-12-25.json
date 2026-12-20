@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-25",
+  "date": "2026-12-25",
+  "title": "Daily News Quiz · 2026-12-25",
+  "headline": "Vancouver Whitecaps win their first MLS Cup",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Which team did the Vancouver Whitecaps beat?",
+      "choices": [
+        "The Columbus Crew",
+        "Real Salt Lake",
+        "The New England Revolution",
+        "St. Louis City",
+        "Inter Miami"
+      ],
+      "answerIndex": 2,
+      "hintKo": "New England is on the east coast of the United States.",
+      "hintI18n": {
+        "en": "New England is on the east coast of the United States.",
+        "ko": "뉴잉글랜드는 미국 동해안에 있어요.",
+        "zh-Hans": "新英格兰位于美国东海岸。",
+        "ja": "ニューイングランドはアメリカの東海岸にあります。",
+        "es": "Nueva Inglaterra está en la costa este de Estados Unidos.",
+        "hi": "न्यू इंग्लैंड संयुक्त राज्य अमेरिका के पूर्वी तट पर है।",
+        "de": "New England liegt an der Ostküste der Vereinigten Staaten.",
+        "vi": "New England nằm ở bờ biển phía đông của Hoa Kỳ.",
+        "pt-BR": "New England fica na costa leste dos Estados Unidos.",
+        "id": "New England berada di pesisir timur Amerika Serikat.",
+        "fr": "La Nouvelle-Angleterre se trouve sur la côte est des États-Unis.",
+        "ar": "تقع نيو إنجلاند على الساحل الشرقي للولايات المتحدة.",
+        "tr": "New England, Amerika Birleşik Devletleri'nin doğu kıyısındadır.",
+        "it": "Il New England si trova sulla costa orientale degli Stati Uniti.",
+        "pl": "New England leży na wschodnim wybrzeżu Stanów Zjednoczonych."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "What was the final score?",
+      "choices": [
+        "Three to two for Vancouver",
+        "Two to two",
+        "Four to one for Vancouver",
+        "One to nothing for Vancouver",
+        "One to two for New England"
+      ],
+      "answerIndex": 3,
+      "hintKo": "There was only one goal in the game.",
+      "hintI18n": {
+        "en": "There was only one goal in the game.",
+        "ko": "경기에서는 골이 단 하나뿐이었어요.",
+        "zh-Hans": "比赛中只有一个进球。",
+        "ja": "試合ではゴールが一つだけでした。",
+        "es": "Solo hubo un gol en el partido.",
+        "hi": "मैच में केवल एक गोल हुआ था।",
+        "de": "Im Spiel gab es nur ein Tor.",
+        "vi": "Trận đấu chỉ có một bàn thắng.",
+        "pt-BR": "Houve apenas um gol no jogo.",
+        "id": "Hanya ada satu gol dalam pertandingan itu.",
+        "fr": "Il n'y a eu qu'un seul but dans le match.",
+        "ar": "كان هناك هدف واحد فقط في المباراة.",
+        "tr": "Maçta yalnızca bir gol vardı.",
+        "it": "C'è stato solo un gol nella partita.",
+        "pl": "W meczu padł tylko jeden gol."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "Who scored the winning goal?",
+      "choices": [
+        "Edier Ocampo",
+        "Ryan Gauld",
+        "Bruno Caicedo",
+        "Matt Turner",
+        "Mathias Laborda"
+      ],
+      "answerIndex": 4,
+      "hintKo": "The scorer came on in the first half.",
+      "hintI18n": {
+        "en": "The scorer came on in the first half.",
+        "ko": "득점자는 전반전에 교체 투입됐어요.",
+        "zh-Hans": "进球者在上半场替补登场。",
+        "ja": "得点者は前半に途中出場しました。",
+        "es": "El goleador entró en el primer tiempo.",
+        "hi": "गोल करने वाला खिलाड़ी पहले हाफ में मैदान में आया।",
+        "de": "Der Torschütze kam in der ersten Halbzeit ins Spiel.",
+        "vi": "Cầu thủ ghi bàn vào sân trong hiệp một.",
+        "pt-BR": "O autor do gol entrou no primeiro tempo.",
+        "id": "Pencetak gol masuk pada babak pertama.",
+        "fr": "Le buteur est entré en jeu en première mi-temps.",
+        "ar": "دخل اللاعب الذي سجل الهدف في الشوط الأول.",
+        "tr": "Golü atan oyuncu ilk yarıda oyuna girdi.",
+        "it": "Il marcatore è entrato nel primo tempo.",
+        "pl": "Strzelec gola wszedł na boisko w pierwszej połowie."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "How many fans were at the stadium?",
+      "choices": [
+        "Twenty thousand",
+        "Five thousand four hundred",
+        "Fifty-four thousand six hundred and twenty",
+        "Fifty thousand",
+        "One hundred thousand"
+      ],
+      "answerIndex": 2,
+      "hintKo": "The crowd was the biggest at the stadium in the club's MLS history.",
+      "hintI18n": {
+        "en": "The crowd was the biggest at the stadium in the club's MLS history.",
+        "ko": "그 경기장에서 열린 구단의 MLS 역사상 최다 관중이었어요.",
+        "zh-Hans": "这是该俱乐部在 MLS 历史上于该球场最多的观众人数。",
+        "ja": "このスタジアムでの観客数は、クラブのMLS史上最多でした。",
+        "es": "El público fue el más numeroso en la historia del club en la MLS en ese estadio.",
+        "hi": "यह स्टेडियम में क्लब के MLS इतिहास की सबसे बड़ी भीड़ थी।",
+        "de": "Es war die größte Zuschauermenge in der MLS-Geschichte des Vereins in diesem Stadion.",
+        "vi": "Đây là lượng khán giả đông nhất tại sân vận động trong lịch sử MLS của câu lạc bộ.",
+        "pt-BR": "Foi o maior público no estádio na história do clube na MLS.",
+        "id": "Itu adalah jumlah penonton terbesar di stadion itu dalam sejarah MLS klub.",
+        "fr": "C'était la plus grande affluence dans ce stade dans l'histoire du club en MLS.",
+        "ar": "كان هذا أكبر حضور جماهيري في الملعب في تاريخ النادي في الدوري الأمريكي MLS.",
+        "tr": "Bu, kulübün MLS tarihinde o stadyumdaki en büyük seyirci topluluğuydu.",
+        "it": "È stata la maggiore affluenza allo stadio nella storia del club in MLS.",
+        "pl": "Była to największa frekwencja na tym stadionie w historii klubu w MLS."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "When did Laborda score?",
+      "choices": [
+        "In the last minute",
+        "In the twenty-sixth minute",
+        "In the first minute",
+        "At halftime",
+        "In the sixty-third minute"
+      ],
+      "answerIndex": 4,
+      "hintKo": "It happened in the second half around the hour mark.",
+      "hintI18n": {
+        "en": "It happened in the second half around the hour mark.",
+        "ko": "후반전 약 60분 무렵에 일어났어요.",
+        "zh-Hans": "这发生在下半场大约第60分钟。",
+        "ja": "後半の60分ごろに起こりました。",
+        "es": "Ocurrió en el segundo tiempo, alrededor del minuto 60.",
+        "hi": "यह दूसरे हाफ में लगभग 60वें मिनट के आसपास हुआ।",
+        "de": "Es geschah in der zweiten Halbzeit etwa um die 60. Minute.",
+        "vi": "Điều đó xảy ra trong hiệp hai, khoảng phút 60.",
+        "pt-BR": "Aconteceu no segundo tempo, por volta dos 60 minutos.",
+        "id": "Itu terjadi di babak kedua sekitar menit ke-60.",
+        "fr": "Cela s'est produit en seconde période, vers la 60e minute.",
+        "ar": "حدث ذلك في الشوط الثاني حول الدقيقة الستين.",
+        "tr": "İkinci yarıda yaklaşık 60. dakikada oldu.",
+        "it": "È successo nel secondo tempo, intorno al 60° minuto.",
+        "pl": "Stało się to w drugiej połowie około 60. minuty."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "Which team won the Western Conference title?",
+      "choices": [
+        "St. Louis City",
+        "New England Revolution",
+        "Inter Miami",
+        "Columbus Crew",
+        "Vancouver Whitecaps"
+      ],
+      "answerIndex": 4,
+      "hintKo": "Vancouver won the West.",
+      "hintI18n": {
+        "en": "Vancouver won the West.",
+        "ko": "밴쿠버가 서부에서 우승했어요.",
+        "zh-Hans": "温哥华赢得了西部冠军。",
+        "ja": "バンクーバーが西部を制しました。",
+        "es": "Vancouver ganó el Oeste.",
+        "hi": "वैंकूवर ने पश्चिमी खिताब जीता।",
+        "de": "Vancouver gewann den Westen.",
+        "vi": "Vancouver đã thắng khu vực miền Tây.",
+        "pt-BR": "Vancouver venceu o Oeste.",
+        "id": "Vancouver memenangkan wilayah Barat.",
+        "fr": "Vancouver a remporté l'Ouest.",
+        "ar": "فاز فانكوفر بلقب الغرب.",
+        "tr": "Vancouver Batı'yı kazandı.",
+        "it": "Vancouver ha vinto l'Ovest.",
+        "pl": "Vancouver wygrał Zachód."
+      }
+    }
+  ]
+}

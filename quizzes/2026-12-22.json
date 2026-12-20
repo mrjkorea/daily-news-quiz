@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-22",
+  "date": "2026-12-22",
+  "title": "Daily News Quiz · 2026-12-22",
+  "headline": "China's artificial sun runs for five and a half hours",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "What did the Shanghai company's machine keep stable?",
+      "choices": [
+        "A hot gas called plasma",
+        "A metal ball of iron",
+        "A glass of cold water",
+        "A block of ice",
+        "A stream of liquid air"
+      ],
+      "answerIndex": 0,
+      "hintKo": "The gas is called plasma.",
+      "hintI18n": {
+        "en": "The gas is called plasma.",
+        "ko": "그 기체는 플라즈마라고 불립니다.",
+        "zh-Hans": "这种气体叫作等离子体。",
+        "ja": "その気体はプラズマと呼ばれます。",
+        "es": "Ese gas se llama plasma.",
+        "hi": "उस गैस को प्लाज़्मा कहा जाता है।",
+        "de": "Dieses Gas heißt Plasma.",
+        "vi": "Khí đó được gọi là plasma.",
+        "pt-BR": "Esse gás é chamado de plasma.",
+        "id": "Gas itu disebut plasma.",
+        "fr": "Ce gaz s'appelle le plasma.",
+        "ar": "يُسمى ذلك الغاز بالبلازما.",
+        "tr": "Bu gaza plazma denir.",
+        "it": "Quel gas si chiama plasma.",
+        "pl": "Ten gaz nazywa się plazma."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "How long did the machine hold the record time?",
+      "choices": [
+        "About fifty minutes",
+        "About five and a half hours",
+        "About two days",
+        "About ten seconds",
+        "About one year"
+      ],
+      "answerIndex": 1,
+      "hintKo": "Five and a half hours is a little less than six hours.",
+      "hintI18n": {
+        "en": "Five and a half hours is a little less than six hours.",
+        "ko": "5시간 30분은 6시간보다 조금 적습니다.",
+        "zh-Hans": "五个半小时比六小时少一点。",
+        "ja": "5時間半は6時間より少し短いです。",
+        "es": "Cinco horas y media es un poco menos que seis horas.",
+        "hi": "साढ़े पाँच घंटे छह घंटे से थोड़ा कम है।",
+        "de": "Fünf und eine halbe Stunde ist etwas weniger als sechs Stunden.",
+        "vi": "Năm tiếng rưỡi ít hơn sáu tiếng một chút.",
+        "pt-BR": "Cinco horas e meia é um pouco menos que seis horas.",
+        "id": "Lima setengah jam sedikit kurang dari enam jam.",
+        "fr": "Cinq heures et demie, c'est un peu moins que six heures.",
+        "ar": "خمس ساعات ونصف أقل قليلاً من ست ساعات.",
+        "tr": "Beş buçuk saat, altı saatten biraz azdır.",
+        "it": "Cinque ore e mezza è un po' meno di sei ore.",
+        "pl": "Pięć i pół godziny to trochę mniej niż sześć godzin."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "Whose old record did the company beat?",
+      "choices": [
+        "A Russian ship from nineteen ninety",
+        "A German train from nineteen fifty",
+        "A French plane from two thousand and ten",
+        "A Japanese machine from two thousand and three",
+        "A school team from Canada"
+      ],
+      "answerIndex": 3,
+      "hintKo": "Japan held the old record.",
+      "hintI18n": {
+        "en": "Japan held the old record.",
+        "ko": "일본이 이전 기록을 보유하고 있었습니다.",
+        "zh-Hans": "日本保持过旧纪录。",
+        "ja": "日本が以前の記録を持っていました。",
+        "es": "Japón tenía el récord anterior.",
+        "hi": "पुराना रिकॉर्ड जापान के पास था।",
+        "de": "Japan hielt den alten Rekord.",
+        "vi": "Nhật Bản giữ kỷ lục cũ.",
+        "pt-BR": "O Japão detinha o recorde anterior.",
+        "id": "Jepang memegang rekor lama.",
+        "fr": "Le Japon détenait l'ancien record.",
+        "ar": "كانت اليابان تحمل الرقم القياسي القديم.",
+        "tr": "Eski rekoru Japonya elinde tutuyordu.",
+        "it": "Il Giappone deteneva il vecchio record.",
+        "pl": "Japonia miała stary rekord."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "Where is Energy Singularity based?",
+      "choices": [
+        "In New York",
+        "In Tokyo",
+        "In Shanghai",
+        "In London",
+        "In Sydney"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Shanghai is in China.",
+      "hintI18n": {
+        "en": "Shanghai is in China.",
+        "ko": "상하이는 중국에 있습니다.",
+        "zh-Hans": "上海在中国。",
+        "ja": "上海は中国にあります。",
+        "es": "Shanghái está en China.",
+        "hi": "शंघाई चीन में है।",
+        "de": "Shanghai liegt in China.",
+        "vi": "Thượng Hải ở Trung Quốc.",
+        "pt-BR": "Xangai fica na China.",
+        "id": "Shanghai ada di Tiongkok.",
+        "fr": "Shanghai se trouve en Chine.",
+        "ar": "تقع شنغهاي في الصين.",
+        "tr": "Şanghay Çin'dedir.",
+        "it": "Shanghai è in Cina.",
+        "pl": "Szanghaj leży w Chinach."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "What makes Honghuang Seventy different from many older machines?",
+      "choices": [
+        "It uses high temperature superconducting magnets",
+        "It has no magnets at all",
+        "It is powered by wind",
+        "It uses water from a river",
+        "It burns coal to make heat"
+      ],
+      "answerIndex": 0,
+      "hintKo": "The magnets are called superconducting.",
+      "hintI18n": {
+        "en": "The magnets are called superconducting.",
+        "ko": "그 자석들은 초전도 자석이라고 불립니다.",
+        "zh-Hans": "这些磁体被称为超导磁体。",
+        "ja": "その磁石は超伝導磁石と呼ばれます。",
+        "es": "Esos imanes se llaman superconductores.",
+        "hi": "उन चुंबकों को अतिचालक कहा जाता है।",
+        "de": "Diese Magnete heißen supraleitend.",
+        "vi": "Những nam châm đó được gọi là siêu dẫn.",
+        "pt-BR": "Esses ímãs são chamados de supercondutores.",
+        "id": "Magnet itu disebut superkonduktor.",
+        "fr": "Ces aimants sont appelés supraconducteurs.",
+        "ar": "تُسمى تلك المغناطيسات موصلة فائقة.",
+        "tr": "Bu mıknatıslara süper iletken denir.",
+        "it": "Quei magneti si chiamano superconduttori.",
+        "pl": "Te magnesy nazywa się nadprzewodzącymi."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "What is the next machine the company plans?",
+      "choices": [
+        "Honghuang One Hundred and Seventy",
+        "The Tokyo Sun",
+        "Honghuang Twenty",
+        "Honghuang Ten",
+        "The Shanghai Tower"
+      ],
+      "answerIndex": 0,
+      "hintKo": "The next machine has a bigger number.",
+      "hintI18n": {
+        "en": "The next machine has a bigger number.",
+        "ko": "다음 기계는 더 큰 번호를 가집니다.",
+        "zh-Hans": "下一台机器的编号更大。",
+        "ja": "次の機械はより大きな番号を持っています。",
+        "es": "La siguiente máquina tiene un número más grande.",
+        "hi": "अगली मशीन का नंबर बड़ा है।",
+        "de": "Die nächste Maschine hat eine größere Nummer.",
+        "vi": "Cỗ máy tiếp theo có số lớn hơn.",
+        "pt-BR": "A próxima máquina tem um número maior.",
+        "id": "Mesin berikutnya memiliki angka yang lebih besar.",
+        "fr": "La machine suivante a un numéro plus grand.",
+        "ar": "الآلة التالية لها رقم أكبر.",
+        "tr": "Sonraki makinenin numarası daha büyük.",
+        "it": "La macchina successiva ha un numero più grande.",
+        "pl": "Następna maszyna ma większy numer."
+      }
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-23",
+  "date": "2026-12-23",
+  "title": "Daily News Quiz · 2026-12-23",
+  "headline": "Two rare oryx calves born as their species recovers",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "How many Arabian oryx calves were born at the park?",
+      "choices": [
+        "Two",
+        "Ten",
+        "One",
+        "Twenty",
+        "Five"
+      ],
+      "answerIndex": 0,
+      "hintKo": "The number is more than one and less than three.",
+      "hintI18n": {
+        "en": "The number is more than one and less than three.",
+        "ko": "그 수는 1보다 크고 3보다 작습니다.",
+        "zh-Hans": "这个数字大于一，小于三。",
+        "ja": "その数は1より大きく、3より小さいです。",
+        "es": "El número es mayor que uno y menor que tres.",
+        "hi": "संख्या एक से अधिक और तीन से कम है।",
+        "de": "Die Zahl ist größer als eins und kleiner als drei.",
+        "vi": "Con số này lớn hơn một và nhỏ hơn ba.",
+        "pt-BR": "O número é maior que um e menor que três.",
+        "id": "Jumlahnya lebih dari satu dan kurang dari tiga.",
+        "fr": "Le nombre est supérieur à un et inférieur à trois.",
+        "ar": "العدد أكبر من واحد وأقل من ثلاثة.",
+        "tr": "Sayı birden büyük ve üçten küçüktür.",
+        "it": "Il numero è maggiore di uno e minore di tre.",
+        "pl": "Liczba jest większa od jednego i mniejsza od trzech."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "Where is Qassim National Park?",
+      "choices": [
+        "In South Africa",
+        "In Brazil",
+        "In Saudi Arabia",
+        "In Japan",
+        "In Canada"
+      ],
+      "answerIndex": 2,
+      "hintKo": "The park is in the Saudi desert.",
+      "hintI18n": {
+        "en": "The park is in the Saudi desert.",
+        "ko": "그 공원은 사우디아라비아 사막에 있습니다.",
+        "zh-Hans": "该公园位于沙特沙漠中。",
+        "ja": "その公園はサウジアラビアの砂漠にあります。",
+        "es": "El parque está en el desierto saudí.",
+        "hi": "यह पार्क सऊदी रेगिस्तान में है।",
+        "de": "Der Park liegt in der saudischen Wüste.",
+        "vi": "Công viên nằm trong sa mạc Ả Rập Xê Út.",
+        "pt-BR": "O parque fica no deserto saudita.",
+        "id": "Taman ini berada di gurun Saudi.",
+        "fr": "Le parc se trouve dans le désert saoudien.",
+        "ar": "تقع الحديقة في الصحراء السعودية.",
+        "tr": "Park Suudi çölünde yer alır.",
+        "it": "Il parco si trova nel deserto saudita.",
+        "pl": "Park znajduje się na saudyjskiej pustyni."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "Why did the Arabian oryx become extinct in the wild?",
+      "choices": [
+        "Because new cities were built",
+        "Because of a large fire",
+        "Because of a long winter",
+        "Because of uncontrolled hunting",
+        "Because rivers ran dry"
+      ],
+      "answerIndex": 3,
+      "hintKo": "People hunted the animals with cars and guns.",
+      "hintI18n": {
+        "en": "People hunted the animals with cars and guns.",
+        "ko": "사람들이 자동차와 총으로 그 동물들을 사냥했습니다.",
+        "zh-Hans": "人们开着车、拿着枪猎杀这些动物。",
+        "ja": "人々は車と銃でその動物を狩りました。",
+        "es": "La gente cazaba a los animales con coches y armas de fuego.",
+        "hi": "लोगों ने कारों और बंदूकों से उन जानवरों का शिकार किया।",
+        "de": "Die Menschen jagten die Tiere mit Autos und Gewehren.",
+        "vi": "Người ta săn bắt các con vật bằng ô tô và súng.",
+        "pt-BR": "As pessoas caçavam os animais com carros e armas.",
+        "id": "Orang-orang berburu hewan itu dengan mobil dan senjata.",
+        "fr": "Les gens chassaient ces animaux avec des voitures et des armes à feu.",
+        "ar": "كان الناس يصطادون الحيوانات بالسيارات والبنادق.",
+        "tr": "İnsanlar hayvanları arabalar ve silahlarla avladı.",
+        "it": "Le persone cacciavano gli animali con auto e fucili.",
+        "pl": "Ludzie polowali na te zwierzęta samochodami i bronią."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "What new status did the Arabian oryx get on the IUCN Red List?",
+      "choices": [
+        "Least Concern",
+        "Extinct in the Wild",
+        "Data Deficient",
+        "Near Threatened",
+        "Critically Endangered"
+      ],
+      "answerIndex": 3,
+      "hintKo": "It moved one step better from Vulnerable.",
+      "hintI18n": {
+        "en": "It moved one step better from Vulnerable.",
+        "ko": "취약에서 한 단계 더 나은 상태로 이동했습니다.",
+        "zh-Hans": "它从“易危”提升了一级。",
+        "ja": "「絶滅危惧II類」から一段階良い状態に移りました。",
+        "es": "Pasó un nivel mejor desde Vulnerable.",
+        "hi": "यह असुरक्षित से एक कदम बेहतर स्थिति में पहुंचा।",
+        "de": "Es rückte von „gefährdet“ eine Stufe besser vor.",
+        "vi": "Nó đã chuyển lên tốt hơn một bậc so với mức Sắp nguy cấp.",
+        "pt-BR": "Subiu um nível, ficando melhor que Vulnerável.",
+        "id": "Statusnya naik satu tingkat lebih baik dari Rentan.",
+        "fr": "Il est passé un cran au-dessus de « vulnérable ».",
+        "ar": "انتقل درجة واحدة إلى حالة أفضل من «مهدد بالانقراض».",
+        "tr": "Savunmasız kategorisinden bir basamak daha iyiye geçti.",
+        "it": "È passato di un livello in meglio rispetto a Vulnerabile.",
+        "pl": "Przesunął się o jeden stopień lepiej niż kategoria „narażony”."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "How many mature oryx live in the wild now?",
+      "choices": [
+        "Fewer than ten",
+        "About fifty",
+        "More than one hundred thousand",
+        "More than one thousand two hundred",
+        "About twenty"
+      ],
+      "answerIndex": 3,
+      "hintKo": "The number is one thousand two hundred and more.",
+      "hintI18n": {
+        "en": "The number is one thousand two hundred and more.",
+        "ko": "그 수는 1,200마리 이상입니다.",
+        "zh-Hans": "数量为一千二百以上。",
+        "ja": "その数は1200以上です。",
+        "es": "El número es de mil doscientos o más.",
+        "hi": "संख्या एक हजार दो सौ या उससे अधिक है।",
+        "de": "Die Zahl liegt bei eintausendzweihundert oder mehr.",
+        "vi": "Con số là một nghìn hai trăm trở lên.",
+        "pt-BR": "O número é de mil e duzentos ou mais.",
+        "id": "Jumlahnya seribu dua ratus atau lebih.",
+        "fr": "Le nombre est de mille deux cents ou plus.",
+        "ar": "العدد ألف ومئتان أو أكثر.",
+        "tr": "Sayı bin iki yüz veya daha fazladır.",
+        "it": "Il numero è mille e duecento o più.",
+        "pl": "Liczba wynosi tysiąc dwieście lub więcej."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "When were six oryx released at Qassim National Park?",
+      "choices": [
+        "In December two thousand and twenty-three",
+        "Last month",
+        "In January two thousand and ten",
+        "In nineteen seventy-two",
+        "In two thousand and twenty-six"
+      ],
+      "answerIndex": 0,
+      "hintKo": "The release happened three years ago.",
+      "hintI18n": {
+        "en": "The release happened three years ago.",
+        "ko": "방사는 3년 전에 이루어졌습니다.",
+        "zh-Hans": "放归发生在三年前。",
+        "ja": "放獣は3年前に行われました。",
+        "es": "La liberación ocurrió hace tres años.",
+        "hi": "रिहाई तीन साल पहले हुई थी।",
+        "de": "Die Freilassung fand vor drei Jahren statt.",
+        "vi": "Việc thả xảy ra cách đây ba năm.",
+        "pt-BR": "A soltura aconteceu há três anos.",
+        "id": "Pelepasan terjadi tiga tahun lalu.",
+        "fr": "Le lâcher a eu lieu il y a trois ans.",
+        "ar": "حدث الإطلاق قبل ثلاث سنوات.",
+        "tr": "Serbest bırakma üç yıl önce gerçekleşti.",
+        "it": "Il rilascio è avvenuto tre anni fa.",
+        "pl": "Wypuszczenie miało miejsce trzy lata temu."
+      }
+    }
+  ]
+}

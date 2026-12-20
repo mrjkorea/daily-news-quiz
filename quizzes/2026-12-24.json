@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-24",
+  "date": "2026-12-24",
+  "title": "Daily News Quiz · 2026-12-24",
+  "headline": "Japan raises interest rates to a thirty-one year high",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Which bank raised its main interest rate?",
+      "choices": [
+        "The Bank of Brazil",
+        "The Bank of France",
+        "The Bank of Canada",
+        "The Bank of India",
+        "The Bank of Japan"
+      ],
+      "answerIndex": 4,
+      "hintKo": "Japan's central bank made the decision.",
+      "hintI18n": {
+        "en": "Japan's central bank made the decision.",
+        "ko": "일본 중앙은행이 결정했습니다.",
+        "zh-Hans": "日本央行做出了这个决定。",
+        "ja": "日本の中央銀行が決めました。",
+        "es": "El banco central de Japón tomó la decisión.",
+        "hi": "जापान के केंद्रीय बैंक ने यह फैसला किया।",
+        "de": "Japans Zentralbank hat die Entscheidung getroffen.",
+        "vi": "Ngân hàng trung ương Nhật Bản đã đưa ra quyết định.",
+        "pt-BR": "O banco central do Japão tomou a decisão.",
+        "id": "Bank sentral Jepang membuat keputusan itu.",
+        "fr": "La banque centrale du Japon a pris la décision.",
+        "ar": "اتخذ البنك المركزي الياباني القرار.",
+        "tr": "Japonya'nın merkez bankası kararı verdi.",
+        "it": "La banca centrale del Giappone ha preso la decisione.",
+        "pl": "Bank centralny Japonii podjął decyzję."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "What is the new interest rate?",
+      "choices": [
+        "One and a half percent",
+        "Twenty percent",
+        "Five percent",
+        "Ten percent",
+        "Half a percent"
+      ],
+      "answerIndex": 0,
+      "hintKo": "One and a half is between one and two.",
+      "hintI18n": {
+        "en": "One and a half is between one and two.",
+        "ko": "1.5는 1과 2 사이입니다.",
+        "zh-Hans": "1.5 在 1 和 2 之间。",
+        "ja": "1.5は1と2の間です。",
+        "es": "Uno y medio está entre uno y dos.",
+        "hi": "डेढ़, एक और दो के बीच है।",
+        "de": "Eineinhalb liegt zwischen eins und zwei.",
+        "vi": "Một phẩy năm nằm giữa một và hai.",
+        "pt-BR": "Um e meio está entre um e dois.",
+        "id": "Satu setengah berada di antara satu dan dua.",
+        "fr": "Un et demi se situe entre un et deux.",
+        "ar": "واحد ونصف بين واحد واثنين.",
+        "tr": "Bir buçuk, bir ile iki arasındadır.",
+        "it": "Uno e mezzo è tra uno e due.",
+        "pl": "Półtora jest między jeden a dwa."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "How many times has the bank raised rates this year?",
+      "choices": [
+        "Ten times",
+        "Five times",
+        "Three times",
+        "One time",
+        "Zero times"
+      ],
+      "answerIndex": 2,
+      "hintKo": "June and September were the earlier rises.",
+      "hintI18n": {
+        "en": "June and September were the earlier rises.",
+        "ko": "이전 인상은 6월과 9월이었습니다.",
+        "zh-Hans": "之前的加息是在六月和九月。",
+        "ja": "前回の利上げは6月と9月でした。",
+        "es": "Las subidas anteriores fueron en junio y septiembre.",
+        "hi": "पहले की बढ़ोतरी जून और सितंबर में हुई थी।",
+        "de": "Die früheren Erhöhungen waren im Juni und September.",
+        "vi": "Các lần tăng trước đó là vào tháng Sáu và tháng Chín.",
+        "pt-BR": "Os aumentos anteriores foram em junho e setembro.",
+        "id": "Kenaikan sebelumnya terjadi pada Juni dan September.",
+        "fr": "Les hausses précédentes ont eu lieu en juin et septembre.",
+        "ar": "كانت الزيادات السابقة في يونيو وسبتمبر.",
+        "tr": "Önceki artışlar haziran ve eylülde oldu.",
+        "it": "I precedenti aumenti sono stati a giugno e settembre.",
+        "pl": "Wcześniejsze podwyżki były w czerwcu i wrześniu."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "How much did core consumer prices rise in November?",
+      "choices": [
+        "Two point six percent",
+        "Half a percent",
+        "Ten percent",
+        "One percent",
+        "Seven point seven percent"
+      ],
+      "answerIndex": 0,
+      "hintKo": "The rate is two point six percent.",
+      "hintI18n": {
+        "en": "The rate is two point six percent.",
+        "ko": "그 비율은 2.6퍼센트입니다.",
+        "zh-Hans": "这个比率是百分之二点六。",
+        "ja": "率は2.6パーセントです。",
+        "es": "La tasa es del dos coma seis por ciento.",
+        "hi": "दर दो दशमलव छह प्रतिशत है।",
+        "de": "Die Rate liegt bei zwei Komma sechs Prozent.",
+        "vi": "Tỷ lệ là hai phẩy sáu phần trăm.",
+        "pt-BR": "A taxa é de dois vírgula seis por cento.",
+        "id": "Angkanya dua koma enam persen.",
+        "fr": "Le taux est de deux virgule six pour cent.",
+        "ar": "النسبة هي اثنان فاصلة ستة بالمئة.",
+        "tr": "Oran yüzde iki virgül altı.",
+        "it": "Il tasso è del due virgola sei per cento.",
+        "pl": "Stopa wynosi dwa przecinek sześć procent."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "Why does a weak yen push prices up?",
+      "choices": [
+        "It makes oil free",
+        "It lowers every wage",
+        "It closes the banks",
+        "It makes imported goods cost more",
+        "It stops all exports"
+      ],
+      "answerIndex": 3,
+      "hintKo": "A weak yen makes imports pricier.",
+      "hintI18n": {
+        "en": "A weak yen makes imports pricier.",
+        "ko": "약한 엔화는 수입품을 더 비싸게 만듭니다.",
+        "zh-Hans": "日元疲软使进口商品更贵。",
+        "ja": "弱い円は輸入品を高くします。",
+        "es": "Un yen débil hace que las importaciones sean más caras.",
+        "hi": "कमज़ोर येन आयात को महंगा बनाता है।",
+        "de": "Ein schwacher Yen macht Importe teurer.",
+        "vi": "Yên yếu làm hàng nhập khẩu đắt hơn.",
+        "pt-BR": "Um iene fraco deixa as importações mais caras.",
+        "id": "Yen yang lemah membuat impor lebih mahal.",
+        "fr": "Un yen faible rend les importations plus chères.",
+        "ar": "الين الضعيف يجعل الواردات أغلى.",
+        "tr": "Zayıf yen, ithalatı daha pahalı hale getirir.",
+        "it": "Uno yen debole rende le importazioni più care.",
+        "pl": "Słaby jen sprawia, że import jest droższy."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "Why do some members want to wait before the next rate rise?",
+      "choices": [
+        "There are no banks in Japan",
+        "The bank has no staff",
+        "The yen is too strong",
+        "Prices are falling very fast",
+        "Household spending is still weak"
+      ],
+      "answerIndex": 4,
+      "hintKo": "Some people are not spending much yet.",
+      "hintI18n": {
+        "en": "Some people are not spending much yet.",
+        "ko": "일부 사람들은 아직 소비를 많이 하지 않습니다.",
+        "zh-Hans": "一些人还没有花很多钱。",
+        "ja": "一部の人々はまだあまりお金を使っていません。",
+        "es": "Algunas personas todavía no gastan mucho.",
+        "hi": "कुछ लोग अभी ज़्यादा खर्च नहीं कर रहे हैं।",
+        "de": "Manche Menschen geben noch nicht viel aus.",
+        "vi": "Một số người vẫn chưa chi tiêu nhiều.",
+        "pt-BR": "Algumas pessoas ainda não estão gastando muito.",
+        "id": "Sebagian orang belum banyak berbelanja.",
+        "fr": "Certaines personnes ne dépensent pas encore beaucoup.",
+        "ar": "بعض الناس لا ينفقون كثيرًا بعد.",
+        "tr": "Bazı insanlar henüz fazla harcamıyor.",
+        "it": "Alcune persone non spendono ancora molto.",
+        "pl": "Niektórzy ludzie jeszcze nie wydają dużo."
+      }
+    }
+  ]
+}
