@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-29",
+  "date": "2026-12-29",
+  "title": "Daily News Quiz · 2026-12-29",
+  "headline": "Hungry California pelicans walk up to restaurants as warm seas cut fish",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "How many pelicans did SPCA Monterey County care for in December alone?",
+      "choices": [
+        "Two hundred and seventeen",
+        "Twenty-seven",
+        "Two thousand",
+        "Seventeen",
+        "One hundred and two"
+      ],
+      "answerIndex": 0,
+      "hintKo": "The number is slightly over two hundred.",
+      "hintI18n": {
+        "en": "The number is slightly over two hundred.",
+        "ko": "그 수는 200을 조금 넘습니다.",
+        "zh-Hans": "这个数字略高于两百。",
+        "ja": "その数は200を少し超えています。",
+        "es": "El número es un poco más de doscientos.",
+        "hi": "यह संख्या दो सौ से थोड़ी अधिक है।",
+        "de": "Die Zahl liegt etwas über zweihundert.",
+        "vi": "Con số này cao hơn hai trăm một chút.",
+        "pt-BR": "O número é um pouco mais de duzentos.",
+        "id": "Jumlahnya sedikit lebih dari dua ratus.",
+        "fr": "Le nombre est un peu plus de deux cents.",
+        "ar": "العدد يزيد قليلاً على مئتين.",
+        "tr": "Sayı iki yüzün biraz üzerinde.",
+        "it": "Il numero è poco più di duecento.",
+        "pl": "Liczba jest nieco ponad dwieście."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "What did medical tests from International Bird Rescue show?",
+      "choices": [
+        "The birds had bird flu",
+        "The birds were starving, not sick from those diseases",
+        "The birds ate too much salt",
+        "The birds were hurt by cold snow",
+        "The birds had cholera"
+      ],
+      "answerIndex": 1,
+      "hintKo": "All tests for flu and poisoning were negative.",
+      "hintI18n": {
+        "en": "All tests for flu and poisoning were negative.",
+        "ko": "독감과 중독 검사는 모두 음성이었습니다.",
+        "zh-Hans": "所有流感和中毒检测结果均为阴性。",
+        "ja": "インフルエンザと中毒の検査はすべて陰性でした。",
+        "es": "Todas las pruebas de gripe y envenenamiento fueron negativas.",
+        "hi": "फ्लू और ज़हर की सभी जाँचें नकारात्मक थीं।",
+        "de": "Alle Tests auf Grippe und Vergiftung waren negativ.",
+        "vi": "Tất cả xét nghiệm cúm và ngộ độc đều âm tính.",
+        "pt-BR": "Todos os testes de gripe e envenenamento foram negativos.",
+        "id": "Semua tes flu dan keracunan hasilnya negatif.",
+        "fr": "Tous les tests de grippe et d’empoisonnement étaient négatifs.",
+        "ar": "كانت جميع اختبارات الإنفلونزا والتسمم سلبية.",
+        "tr": "Grip ve zehirlenme testlerinin tümü negatif çıktı.",
+        "it": "Tutti i test per influenza e avvelenamento sono risultati negativi.",
+        "pl": "Wszystkie testy na grypę i zatrucie były negatywne."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "Why do many rescued pelicans have injuries on their throat pouches?",
+      "choices": [
+        "From fighting with seagulls",
+        "From flying into tall trees",
+        "From diving at fish hooked on fishing lines",
+        "From resting on hot rocks",
+        "From swimming in fresh rivers"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Think about how anglers catch fish from piers.",
+      "hintI18n": {
+        "en": "Think about how anglers catch fish from piers.",
+        "ko": "낚시꾼이 부두에서 물고기를 어떻게 잡는지 생각해 보세요.",
+        "zh-Hans": "想想钓鱼者如何从码头捕鱼。",
+        "ja": "釣り人が桟橋からどう魚を釣るか考えてみましょう。",
+        "es": "Piensa en cómo los pescadores capturan peces desde los muelles.",
+        "hi": "सोचिए कि मछुआरे पियर से मछली कैसे पकड़ते हैं।",
+        "de": "Denk daran, wie Angler von Piers aus Fische fangen.",
+        "vi": "Hãy nghĩ xem người câu cá bắt cá từ cầu tàu như thế nào.",
+        "pt-BR": "Pense em como os pescadores capturam peixes dos cais.",
+        "id": "Pikirkan bagaimana pemancing menangkap ikan dari dermaga.",
+        "fr": "Pensez à la façon dont les pêcheurs capturent les poissons depuis les jetées.",
+        "ar": "فكّر في كيفية اصطياد الصيادين للأسماك من الأرصفة.",
+        "tr": "Balıkçıların iskelelerden balıkları nasıl yakaladığını düşünün.",
+        "it": "Pensa a come i pescatori catturano i pesci dai moli.",
+        "pl": "Pomyśl, jak wędkarze łowią ryby z pomostów."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "What unusual behaviour have pelicans shown in Monterey towns?",
+      "choices": [
+        "Building nests inside schools",
+        "Swimming across mountain lakes",
+        "Flying south to Antarctica",
+        "Walking up to outdoor restaurant tables begging for food",
+        "Sleeping inside fishing boats"
+      ],
+      "answerIndex": 3,
+      "hintKo": "The birds are approaching diners outside cafes.",
+      "hintI18n": {
+        "en": "The birds are approaching diners outside cafes.",
+        "ko": "새들이 카페 밖의 식사하는 사람들에게 다가가고 있습니다.",
+        "zh-Hans": "这些鸟正在靠近咖啡馆外的就餐者。",
+        "ja": "鳥たちがカフェの外にいる食事客に近づいています。",
+        "es": "Las aves se acercan a los clientes que comen fuera de las cafeterías.",
+        "hi": "पक्षी कैफ़े के बाहर भोजन करने वालों के पास आ रहे हैं।",
+        "de": "Die Vögel nähern sich den Gästen vor den Cafés.",
+        "vi": "Những con chim đang tiến lại gần những người ăn uống bên ngoài quán cà phê.",
+        "pt-BR": "As aves estão se aproximando dos clientes que comem fora dos cafés.",
+        "id": "Burung-burung itu mendekati orang yang makan di luar kafe.",
+        "fr": "Les oiseaux s’approchent des clients qui mangent devant les cafés.",
+        "ar": "تقترب الطيور من المتناولين للطعام خارج المقاهي.",
+        "tr": "Kuşlar kafelerin dışında yemek yiyenlere yaklaşıyor.",
+        "it": "Gli uccelli si avvicinano ai clienti che mangiano fuori dai caffè.",
+        "pl": "Ptaki zbliżają się do osób jedzących na zewnątrz kawiarni."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "What weather cycle do scientists suspect is warming the coastal ocean?",
+      "choices": [
+        "A polar ice age",
+        "A desert sandstorm",
+        "A mountain glacier melt",
+        "A winter hurricane",
+        "An intense El Nino cycle"
+      ],
+      "answerIndex": 4,
+      "hintKo": "It is a famous Pacific Ocean warming pattern.",
+      "hintI18n": {
+        "en": "It is a famous Pacific Ocean warming pattern.",
+        "ko": "그것은 유명한 태평양 온난화 패턴입니다.",
+        "zh-Hans": "这是一种著名的太平洋变暖模式。",
+        "ja": "それは有名な太平洋の温暖化パターンです。",
+        "es": "Es un patrón famoso de calentamiento del océano Pacífico.",
+        "hi": "यह प्रशांत महासागर के गर्म होने का एक प्रसिद्ध पैटर्न है।",
+        "de": "Es ist ein bekanntes Erwärmungsmuster des Pazifischen Ozeans.",
+        "vi": "Đó là một kiểu nóng lên nổi tiếng của Thái Bình Dương.",
+        "pt-BR": "É um padrão famoso de aquecimento do Oceano Pacífico.",
+        "id": "Ini adalah pola pemanasan Samudra Pasifik yang terkenal.",
+        "fr": "C’est un célèbre schéma de réchauffement de l’océan Pacifique.",
+        "ar": "إنه نمط شهير لاحترار المحيط الهادئ.",
+        "tr": "Bu, Pasifik Okyanusu’nun bilinen bir ısınma düzenidir.",
+        "it": "È un famoso modello di riscaldamento dell’Oceano Pacifico.",
+        "pl": "To znany wzorzec ocieplania się Oceanu Spokojnego."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "When did scientists first detect signs that the tropical Pacific was warming?",
+      "choices": [
+        "Last February",
+        "In December twenty twenty-six",
+        "Five years ago",
+        "Last week",
+        "In July twenty twenty-six"
+      ],
+      "answerIndex": 0,
+      "hintKo": "Early signs appeared in the second month of the year.",
+      "hintI18n": {
+        "en": "Early signs appeared in the second month of the year.",
+        "ko": "초기 징후는 그해 두 번째 달에 나타났습니다.",
+        "zh-Hans": "早期迹象出现在一年中的第二个月。",
+        "ja": "初期の兆候はその年の2番目の月に現れました。",
+        "es": "Las primeras señales aparecieron en el segundo mes del año.",
+        "hi": "शुरुआती संकेत वर्ष के दूसरे महीने में दिखे।",
+        "de": "Erste Anzeichen erschienen im zweiten Monat des Jahres.",
+        "vi": "Những dấu hiệu ban đầu xuất hiện vào tháng thứ hai của năm.",
+        "pt-BR": "Os primeiros sinais apareceram no segundo mês do ano.",
+        "id": "Tanda-tanda awal muncul pada bulan kedua tahun itu.",
+        "fr": "Les premiers signes sont apparus au deuxième mois de l’année.",
+        "ar": "ظهرت العلامات الأولى في الشهر الثاني من السنة.",
+        "tr": "İlk belirtiler yılın ikinci ayında ortaya çıktı.",
+        "it": "I primi segni sono comparsi nel secondo mese dell’anno.",
+        "pl": "Pierwsze oznaki pojawiły się w drugim miesiącu roku."
+      }
+    }
+  ]
+}

@@ -887,5 +887,33 @@
     "title": "Daily News Quiz · 2026-12-25",
     "questionCount": 6,
     "data": "quizzes/2026-12-25.json"
+  },
+  {
+    "id": "2026-12-28",
+    "date": "2026-12-28",
+    "title": "Daily News Quiz · 2026-12-28",
+    "questionCount": 6,
+    "data": "quizzes/2026-12-28.json"
+  },
+  {
+    "id": "2026-12-29",
+    "date": "2026-12-29",
+    "title": "Daily News Quiz · 2026-12-29",
+    "questionCount": 6,
+    "data": "quizzes/2026-12-29.json"
+  },
+  {
+    "id": "2026-12-30",
+    "date": "2026-12-30",
+    "title": "Daily News Quiz · 2026-12-30",
+    "questionCount": 6,
+    "data": "quizzes/2026-12-30.json"
+  },
+  {
+    "id": "2026-12-31",
+    "date": "2026-12-31",
+    "title": "Daily News Quiz · 2026-12-31",
+    "questionCount": 6,
+    "data": "quizzes/2026-12-31.json"
   }
 ]

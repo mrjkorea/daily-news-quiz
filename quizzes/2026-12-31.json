@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-31",
+  "date": "2026-12-31",
+  "title": "Daily News Quiz · 2026-12-31",
+  "headline": "Cambodia opens two free heritage centres at Angkor for its anniversary",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Which anniversary did the opening of the two Angkor centres celebrate?",
+      "choices": [
+        "The tenth anniversary",
+        "The twentieth anniversary",
+        "The thirty-fourth anniversary",
+        "The fiftieth anniversary",
+        "The hundredth anniversary"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Angkor joined UNESCO in December nineteen ninety-two.",
+      "hintI18n": {
+        "en": "Angkor joined UNESCO in December nineteen ninety-two.",
+        "ko": "앙코르는 1992년 12월에 유네스코에 등재되었습니다.",
+        "zh-Hans": "吴哥于1992年12月加入联合国教科文组织。",
+        "ja": "アンコールは1992年12月にユネスコに登録されました。",
+        "es": "Angkor se unió a la UNESCO en diciembre de 1992.",
+        "hi": "अंगकोर दिसंबर 1992 में यूनेस्को में शामिल हुआ।",
+        "de": "Angkor wurde im Dezember 1992 in die UNESCO aufgenommen.",
+        "vi": "Angkor gia nhập UNESCO vào tháng 12 năm 1992.",
+        "pt-BR": "Angkor se juntou à UNESCO em dezembro de 1992.",
+        "id": "Angkor bergabung dengan UNESCO pada Desember 1992.",
+        "fr": "Angkor a rejoint l’UNESCO en décembre 1992.",
+        "ar": "انضم أنغكور إلى اليونسكو في ديسمبر 1992.",
+        "tr": "Angkor, Aralık 1992'de UNESCO'ya katıldı.",
+        "it": "Angkor è entrato a far parte dell'UNESCO nel dicembre 1992.",
+        "pl": "Angkor dołączył do UNESCO w grudniu 1992 roku."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "How much does it cost to visit the two new heritage centres?",
+      "choices": [
+        "Five dollars",
+        "Twenty dollars",
+        "Ten dollars",
+        "Nothing, they are open free of charge",
+        "Thirty dollars"
+      ],
+      "answerIndex": 3,
+      "hintKo": "Visitors do not need to pay extra to walk in.",
+      "hintI18n": {
+        "en": "Visitors do not need to pay extra to walk in.",
+        "ko": "방문객은 들어가는 데 추가 요금을 낼 필요가 없습니다.",
+        "zh-Hans": "游客无需额外付费即可进入。",
+        "ja": "見学するために追加料金を払う必要はありません。",
+        "es": "Los visitantes no necesitan pagar extra para entrar.",
+        "hi": "आगंतुकों को अंदर जाने के लिए अतिरिक्त भुगतान नहीं करना पड़ता।",
+        "de": "Besucher müssen für den Eintritt nichts extra zahlen.",
+        "vi": "Khách tham quan không cần trả thêm tiền để vào.",
+        "pt-BR": "Os visitantes não precisam pagar a mais para entrar.",
+        "id": "Pengunjung tidak perlu membayar ekstra untuk masuk.",
+        "fr": "Les visiteurs n’ont pas besoin de payer un supplément pour entrer.",
+        "ar": "لا يحتاج الزوار إلى دفع مبلغ إضافي للدخول.",
+        "tr": "Ziyaretçilerin içeri girmek için ekstra ödeme yapması gerekmez.",
+        "it": "I visitatori non devono pagare un extra per entrare.",
+        "pl": "Zwiedzający nie muszą płacić dodatkowo za wejście."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "Why do officials encourage tourists to visit smaller temples at Angkor?",
+      "choices": [
+        "Because the main temple is closed forever",
+        "Because smaller temples have souvenir shops",
+        "Because buses cannot reach the park",
+        "Because rain only falls on big temples",
+        "To reduce crowding at major temples and extend stays in Siem Reap"
+      ],
+      "answerIndex": 4,
+      "hintKo": "Think about heavy crowds at the biggest monuments.",
+      "hintI18n": {
+        "en": "Think about heavy crowds at the biggest monuments.",
+        "ko": "가장 큰 유적지에는 사람이 매우 많다는 점을 생각해 보세요.",
+        "zh-Hans": "想想最大古迹处拥挤的人群。",
+        "ja": "最大の遺跡では混雑がひどいことを考えてみてください。",
+        "es": "Piensa en las grandes aglomeraciones en los monumentos más grandes.",
+        "hi": "सबसे बड़े स्मारकों पर भीड़ का दबाव सोचिए।",
+        "de": "Denken Sie an den starken Andrang bei den größten Monumenten.",
+        "vi": "Hãy nghĩ đến cảnh đông đúc ở những di tích lớn nhất.",
+        "pt-BR": "Pense nas multidões nos maiores monumentos.",
+        "id": "Pikirkan kerumunan besar di monumen-monumen terbesar.",
+        "fr": "Pensez aux fortes foules sur les plus grands monuments.",
+        "ar": "فكر في الازدحام الشديد عند أكبر الآثار.",
+        "tr": "En büyük anıtlardaki yoğun kalabalığı düşünün.",
+        "it": "Pensa alle grandi folle nei monumenti più grandi.",
+        "pl": "Pomyśl o dużych tłumach przy największych zabytkach."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "What special ancient object discovered at Ta Prohm Temple is featured in the Hospitality Center?",
+      "choices": [
+        "An Angkorian-era standing Buddha statue",
+        "A golden royal crown",
+        "A wooden river boat",
+        "A set of bronze bells",
+        "A painted silk map"
+      ],
+      "answerIndex": 0,
+      "hintKo": "It is a stone figure discovered at Ta Prohm.",
+      "hintI18n": {
+        "en": "It is a stone figure discovered at Ta Prohm.",
+        "ko": "타 프롬에서 발견된 돌 조각상입니다.",
+        "zh-Hans": "它是在塔布茏寺发现的一尊石像。",
+        "ja": "タ・プロームで発見された石像です。",
+        "es": "Es una figura de piedra descubierta en Ta Prohm.",
+        "hi": "यह ता प्रोह्म में मिली एक पत्थर की मूर्ति है।",
+        "de": "Es ist eine Steinfigur, die in Ta Prohm entdeckt wurde.",
+        "vi": "Đó là một tượng đá được phát hiện tại Ta Prohm.",
+        "pt-BR": "É uma figura de pedra descoberta em Ta Prohm.",
+        "id": "Itu adalah patung batu yang ditemukan di Ta Prohm.",
+        "fr": "C’est une figure en pierre découverte à Ta Prohm.",
+        "ar": "إنه تمثال حجري اكتُشف في تا بروم.",
+        "tr": "Ta Prohm'da bulunan bir taş heykeldir.",
+        "it": "È una figura di pietra scoperta a Ta Prohm.",
+        "pl": "To kamienna figura odkryta w Ta Prohm."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "How many exhibition themes are inside the Angkor Hospitality Center?",
+      "choices": [
+        "Three",
+        "Nine",
+        "Twelve",
+        "Five",
+        "Twenty"
+      ],
+      "answerIndex": 1,
+      "hintKo": "The Hospitality Center has more themes than the three halls next door.",
+      "hintI18n": {
+        "en": "The Hospitality Center has more themes than the three halls next door.",
+        "ko": "환대 센터는 옆의 세 개 홀보다 주제가 더 많습니다.",
+        "zh-Hans": "接待中心比隔壁的三个展厅有更多主题。",
+        "ja": "ホスピタリティセンターには、隣の3つのホールより多くのテーマがあります。",
+        "es": "El Centro de Hospitalidad tiene más temas que las tres salas de al lado.",
+        "hi": "आतिथ्य केंद्र में बगल के तीन हॉलों से अधिक विषय हैं।",
+        "de": "Das Hospitality Center hat mehr Themen als die drei Hallen nebenan.",
+        "vi": "Trung tâm Hiếu khách có nhiều chủ đề hơn ba hội trường bên cạnh.",
+        "pt-BR": "O Centro de Hospitalidade tem mais temas do que as três salas ao lado.",
+        "id": "Pusat Keramahan memiliki lebih banyak tema daripada tiga aula di sebelah.",
+        "fr": "Le Centre d’hospitalité propose plus de thèmes que les trois salles voisines.",
+        "ar": "يحتوي مركز الضيافة على موضوعات أكثر من القاعات الثلاث المجاورة.",
+        "tr": "Karşılama Merkezi, yanındaki üç salondan daha fazla temaya sahiptir.",
+        "it": "Il Centro di Ospitalità ha più temi delle tre sale accanto.",
+        "pl": "Centrum Gościnności ma więcej tematów niż trzy sąsiednie sale."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "How many partner countries are showcased in the Interpretation Center's conservation halls?",
+      "choices": [
+        "Four",
+        "Six",
+        "Twelve",
+        "Two",
+        "Thirty"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Think of a dozen partner nations.",
+      "hintI18n": {
+        "en": "Think of a dozen partner nations.",
+        "ko": "열두 개의 협력 국가를 생각해 보세요.",
+        "zh-Hans": "想想十二个伙伴国家。",
+        "ja": "12のパートナー国を思い浮かべてください。",
+        "es": "Piensa en una docena de países asociados.",
+        "hi": "एक दर्जन साझेदार देशों के बारे में सोचिए।",
+        "de": "Denken Sie an ein Dutzend Partnerländer.",
+        "vi": "Hãy nghĩ đến mười hai quốc gia đối tác.",
+        "pt-BR": "Pense em uma dúzia de países parceiros.",
+        "id": "Pikirkan tentang selusin negara mitra.",
+        "fr": "Pensez à une douzaine de pays partenaires.",
+        "ar": "فكر في اثني عشر دولة شريكة.",
+        "tr": "Bir düzine ortak ülkeyi düşünün.",
+        "it": "Pensa a una dozzina di paesi partner.",
+        "pl": "Pomyśl o dwunastu krajach partnerskich."
+      }
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-30",
+  "date": "2026-12-30",
+  "title": "Daily News Quiz · 2026-12-30",
+  "headline": "Scientists detect one hundred new black hole signals from deep space",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "How many total gravitational-wave detections have been made since twenty fifteen?",
+      "choices": [
+        "One hundred",
+        "Four hundred and ninety",
+        "One hundred and fifteen",
+        "Three hundred",
+        "Seventy"
+      ],
+      "answerIndex": 1,
+      "hintKo": "The new update added one hundred to the earlier total.",
+      "hintI18n": {
+        "en": "The new update added one hundred to the earlier total.",
+        "ko": "새 업데이트는 이전 총계에 100을 더했습니다.",
+        "zh-Hans": "新的更新在之前的总数上增加了一百。",
+        "ja": "新しい更新で、以前の合計に百が加わりました。",
+        "es": "La nueva actualización añadió cien al total anterior.",
+        "hi": "नए अपडेट ने पहले के कुल में एक सौ जोड़ा।",
+        "de": "Das neue Update fügte der früheren Gesamtzahl hundert hinzu.",
+        "vi": "Bản cập nhật mới đã thêm một trăm vào tổng trước đó.",
+        "pt-BR": "A nova atualização acrescentou cem ao total anterior.",
+        "id": "Pembaruan baru menambahkan seratus pada total sebelumnya.",
+        "fr": "La nouvelle mise à jour a ajouté cent au total précédent.",
+        "ar": "أضاف التحديث الجديد مئة إلى الإجمالي السابق.",
+        "tr": "Yeni güncelleme önceki toplama yüz ekledi.",
+        "it": "Il nuovo aggiornamento ha aggiunto cento al totale precedente.",
+        "pl": "Nowa aktualizacja dodała sto do wcześniejszej sumy."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "Which three countries host the LIGO, Virgo and KAGRA detectors?",
+      "choices": [
+        "France, Spain and Germany",
+        "Brazil, Canada and India",
+        "The United States, Italy and Japan",
+        "China, Australia and Norway",
+        "Mexico, Egypt and Korea"
+      ],
+      "answerIndex": 2,
+      "hintKo": "One detector is in North America, one in Europe and one in Asia.",
+      "hintI18n": {
+        "en": "One detector is in North America, one in Europe and one in Asia.",
+        "ko": "한 검출기는 북아메리카에, 하나는 유럽에, 하나는 아시아에 있습니다.",
+        "zh-Hans": "一个探测器在北美，一个在欧洲，一个在亚洲。",
+        "ja": "検出器は一つが北米、一つが欧州、一つがアジアにあります。",
+        "es": "Un detector está en Norteamérica, uno en Europa y uno en Asia.",
+        "hi": "एक डिटेक्टर उत्तरी अमेरिका में, एक यूरोप में और एक एशिया में है।",
+        "de": "Ein Detektor steht in Nordamerika, einer in Europa und einer in Asien.",
+        "vi": "Một máy dò ở Bắc Mỹ, một ở châu Âu và một ở châu Á.",
+        "pt-BR": "Um detector está na América do Norte, um na Europa e um na Ásia.",
+        "id": "Satu detektor ada di Amerika Utara, satu di Eropa, dan satu di Asia.",
+        "fr": "Un détecteur se trouve en Amérique du Nord, un en Europe et un en Asie.",
+        "ar": "يوجد كاشف واحد في أمريكا الشمالية، وآخر في أوروبا، وآخر في آسيا.",
+        "tr": "Bir dedektör Kuzey Amerika'da, biri Avrupa'da ve biri Asya'da.",
+        "it": "Un rivelatore è in Nord America, uno in Europa e uno in Asia.",
+        "pl": "Jeden detektor jest w Ameryce Północnej, jeden w Europie, a jeden w Azji."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "How many of the new events produced black holes at least one hundred times the Sun's mass?",
+      "choices": [
+        "Two",
+        "Ten",
+        "Forty",
+        "Seven",
+        "Fifteen"
+      ],
+      "answerIndex": 3,
+      "hintKo": "The count is under ten.",
+      "hintI18n": {
+        "en": "The count is under ten.",
+        "ko": "수는 10 미만입니다.",
+        "zh-Hans": "数量不到十。",
+        "ja": "数は十未満です。",
+        "es": "El recuento es inferior a diez.",
+        "hi": "गिनती दस से कम है।",
+        "de": "Die Zahl liegt unter zehn.",
+        "vi": "Số lượng dưới mười.",
+        "pt-BR": "A contagem é inferior a dez.",
+        "id": "Jumlahnya kurang dari sepuluh.",
+        "fr": "Le compte est inférieur à dix.",
+        "ar": "العدد أقل من عشرة.",
+        "tr": "Sayı ondan az.",
+        "it": "Il conteggio è inferiore a dieci.",
+        "pl": "Liczba jest mniejsza niż dziesięć."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "Why might two black holes spin opposite to their orbital motion?",
+      "choices": [
+        "Because they formed near Earth",
+        "Because the Sun pushed them",
+        "Because the detectors moved",
+        "Because light slowed them down",
+        "Because they may have formed in crowded star clusters"
+      ],
+      "answerIndex": 4,
+      "hintKo": "Think of a dense place where many stars sit close together.",
+      "hintI18n": {
+        "en": "Think of a dense place where many stars sit close together.",
+        "ko": "많은 별이 서로 가까이 있는 밀집된 곳을 생각해 보세요.",
+        "zh-Hans": "想想一个许多恒星彼此靠近的密集区域。",
+        "ja": "多くの星が近くに集まる密集した場所を考えてみてください。",
+        "es": "Piensa en un lugar denso donde muchas estrellas están muy juntas.",
+        "hi": "एक घने स्थान की कल्पना करें जहाँ कई तारे पास-पास हों।",
+        "de": "Denk an einen dichten Ort, an dem viele Sterne nah beieinander sind.",
+        "vi": "Hãy nghĩ đến một nơi dày đặc có nhiều ngôi sao nằm gần nhau.",
+        "pt-BR": "Pense em um lugar denso onde muitas estrelas ficam próximas.",
+        "id": "Bayangkan tempat padat tempat banyak bintang berada berdekatan.",
+        "fr": "Pensez à un endroit dense où beaucoup d’étoiles sont proches les unes des autres.",
+        "ar": "فكر في مكان كثيف توجد فيه نجوم كثيرة قريبة من بعضها.",
+        "tr": "Birçok yıldızın birbirine yakın olduğu yoğun bir yeri düşünün.",
+        "it": "Pensa a un luogo denso dove molte stelle sono vicine tra loro.",
+        "pl": "Wyobraź sobie gęste miejsce, gdzie wiele gwiazd jest blisko siebie."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "What precision record did the detector network set for one signal?",
+      "choices": [
+        "Locating its source within three square degrees of sky",
+        "Measuring a star in one second",
+        "Building a mirror ten miles wide",
+        "Finding one thousand planets",
+        "Detecting a comet near Mars"
+      ],
+      "answerIndex": 0,
+      "hintKo": "The record is measured in square degrees of sky.",
+      "hintI18n": {
+        "en": "The record is measured in square degrees of sky.",
+        "ko": "기록은 하늘의 제곱도로 측정됩니다.",
+        "zh-Hans": "该纪录以天空的平方度来衡量。",
+        "ja": "記録は空の平方度で測られます。",
+        "es": "El récord se mide en grados cuadrados de cielo.",
+        "hi": "रिकॉर्ड को आकाश के वर्ग डिग्री में मापा जाता है।",
+        "de": "Der Rekord wird in Quadratgraden des Himmels gemessen.",
+        "vi": "Kỷ lục được đo bằng độ vuông trên bầu trời.",
+        "pt-BR": "O recorde é medido em graus quadrados de céu.",
+        "id": "Rekor ini diukur dalam derajat persegi langit.",
+        "fr": "Le record se mesure en degrés carrés de ciel.",
+        "ar": "يُقاس الرقم القياسي بالدرجات المربعة من السماء.",
+        "tr": "Rekor, gökyüzünün kare dereceleriyle ölçülür.",
+        "it": "Il record si misura in gradi quadrati di cielo.",
+        "pl": "Rekord mierzy się w stopniach kwadratowych nieba."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "When is the next observing phase, Intermediate Run One, scheduled to start?",
+      "choices": [
+        "In December twenty twenty-six",
+        "In the first half of twenty twenty-seven",
+        "In twenty thirty",
+        "In twenty twenty-nine",
+        "Next autumn"
+      ],
+      "answerIndex": 1,
+      "hintKo": "It begins in the first half of the new year.",
+      "hintI18n": {
+        "en": "It begins in the first half of the new year.",
+        "ko": "그것은 새해 상반기에 시작됩니다.",
+        "zh-Hans": "它将在新年的上半年开始。",
+        "ja": "それは新しい年の前半に始まります。",
+        "es": "Comienza en la primera mitad del nuevo año.",
+        "hi": "यह नए साल के पहले भाग में शुरू होता है।",
+        "de": "Es beginnt in der ersten Hälfte des neuen Jahres.",
+        "vi": "Nó bắt đầu vào nửa đầu của năm mới.",
+        "pt-BR": "Começa na primeira metade do novo ano.",
+        "id": "Ini dimulai pada paruh pertama tahun baru.",
+        "fr": "Cela commence dans la première moitié de la nouvelle année.",
+        "ar": "يبدأ في النصف الأول من العام الجديد.",
+        "tr": "Yeni yılın ilk yarısında başlar.",
+        "it": "Inizia nella prima metà del nuovo anno.",
+        "pl": "Zaczyna się w pierwszej połowie nowego roku."
+      }
+    }
+  ]
+}

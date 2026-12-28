@@ -1,0 +1,195 @@
+{
+  "id": "2027-01-01",
+  "date": "2027-01-01",
+  "title": "Daily News Quiz · 2027-01-01",
+  "headline": "Swimmers smash thirty-two world records in six days in Beijing",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "How many world records were broken during the six-day championships in Beijing?",
+      "choices": [
+        "Thirty-two",
+        "Twenty-five",
+        "Thirty",
+        "Twelve",
+        "Sixteen"
+      ],
+      "answerIndex": 0,
+      "hintKo": "It was two more than the thirty set in Budapest.",
+      "hintI18n": {
+        "en": "It was two more than the thirty set in Budapest.",
+        "ko": "부다페스트에서 세운 30개보다 2개 더 많았습니다.",
+        "zh-Hans": "比布达佩斯创下的30项多了两项。",
+        "ja": "ブダペストで樹立された30より2つ多かったです。",
+        "es": "Fueron dos más que los treinta establecidos en Budapest.",
+        "hi": "यह बुडापेस्ट में बने तीस से दो अधिक था।",
+        "de": "Es waren zwei mehr als die dreißig in Budapest.",
+        "vi": "Con số này nhiều hơn hai so với ba mươi kỷ lục lập tại Budapest.",
+        "pt-BR": "Foram dois a mais que os trinta estabelecidos em Budapeste.",
+        "id": "Jumlahnya dua lebih banyak dari tiga puluh yang dibuat di Budapest.",
+        "fr": "C'était deux de plus que les trente établis à Budapest.",
+        "ar": "كانت أكثر باثنين من الثلاثين المسجلة في بودابست.",
+        "tr": "Budapeşte'de kırılan otuzdan iki fazlaydı.",
+        "it": "Erano due in più rispetto ai trenta stabiliti a Budapest.",
+        "pl": "Było to o dwa więcej niż trzydzieści ustanowionych w Budapeszcie."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "How long is a short-course championship swimming pool?",
+      "choices": [
+        "Ten metres",
+        "Twenty-five metres",
+        "Fifty metres",
+        "One hundred metres",
+        "Fifteen metres"
+      ],
+      "answerIndex": 1,
+      "hintKo": "It is half the length of a standard Olympic pool.",
+      "hintI18n": {
+        "en": "It is half the length of a standard Olympic pool.",
+        "ko": "표준 올림픽 수영장 길이의 절반입니다.",
+        "zh-Hans": "它是标准奥运泳池长度的一半。",
+        "ja": "標準的なオリンピックプールの長さの半分です。",
+        "es": "Mide la mitad de la longitud de una piscina olímpica estándar.",
+        "hi": "यह मानक ओलंपिक पूल की लंबाई की आधी है।",
+        "de": "Es ist halb so lang wie ein Standard-Olympiabecken.",
+        "vi": "Nó bằng một nửa chiều dài của bể bơi Olympic tiêu chuẩn.",
+        "pt-BR": "Tem metade do comprimento de uma piscina olímpica padrão.",
+        "id": "Panjangnya setengah dari kolam Olimpiade standar.",
+        "fr": "C'est la moitié de la longueur d'un bassin olympique standard.",
+        "ar": "طوله نصف طول حوض أولمبي قياسي.",
+        "tr": "Standart bir Olimpiyat havuzunun uzunluğunun yarısıdır.",
+        "it": "È metà della lunghezza di una piscina olimpica standard.",
+        "pl": "To połowa długości standardowego basenu olimpijskiego."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "Which swimmer broke world records in all three women's backstroke distances?",
+      "choices": [
+        "Lani Pallister",
+        "Kate Douglass",
+        "Claire Curzan",
+        "A Hungarian swimmer",
+        "A French swimmer"
+      ],
+      "answerIndex": 2,
+      "hintKo": "She is an American backstroke star.",
+      "hintI18n": {
+        "en": "She is an American backstroke star.",
+        "ko": "그녀는 미국의 배영 스타입니다.",
+        "zh-Hans": "她是一位美国仰泳明星。",
+        "ja": "彼女はアメリカの背泳ぎのスターです。",
+        "es": "Es una estrella estadounidense de la espalda.",
+        "hi": "वह एक अमेरिकी बैकस्ट्रोक स्टार हैं।",
+        "de": "Sie ist ein amerikanischer Rückenschwimm-Star.",
+        "vi": "Cô là một ngôi sao bơi ngửa của Mỹ.",
+        "pt-BR": "Ela é uma estrela americana do nado costas.",
+        "id": "Dia adalah bintang renang punggung asal Amerika.",
+        "fr": "C'est une star américaine du dos.",
+        "ar": "هي نجمة أمريكية في سباحة الظهر.",
+        "tr": "O, Amerikalı bir sırtüstü yüzme yıldızı.",
+        "it": "È una stella americana del dorso.",
+        "pl": "Jest amerykańską gwiazdą stylu grzbietowego."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "How many individual freestyle gold medals did Australia's Lani Pallister win?",
+      "choices": [
+        "One",
+        "Two",
+        "Six",
+        "Four",
+        "Eight"
+      ],
+      "answerIndex": 3,
+      "hintKo": "She dominated the Australian distance freestyle races.",
+      "hintI18n": {
+        "en": "She dominated the Australian distance freestyle races.",
+        "ko": "그녀는 호주 장거리 자유형 경기들을 지배했습니다.",
+        "zh-Hans": "她统治了澳大利亚长距离自由泳比赛。",
+        "ja": "彼女はオーストラリアの長距離自由形レースを支配しました。",
+        "es": "Dominó las pruebas australianas de fondo en estilo libre.",
+        "hi": "उन्होंने ऑस्ट्रेलियाई लंबी दूरी की फ्रीस्टाइल दौड़ों में दबदबा रखा।",
+        "de": "Sie beherrschte die australischen Langstrecken-Freistilrennen.",
+        "vi": "Cô thống trị các cuộc đua bơi tự do đường dài của Úc.",
+        "pt-BR": "Ela dominou as provas australianas de fundo no nado livre.",
+        "id": "Dia mendominasi lomba renang gaya bebas jarak jauh Australia.",
+        "fr": "Elle a dominé les courses australiennes de fond en nage libre.",
+        "ar": "هيمنت على سباقات السباحة الحرة الأسترالية لمسافات طويلة.",
+        "tr": "Avustralya'nın uzun mesafe serbest yüzme yarışlarına damga vurdu.",
+        "it": "Ha dominato le gare australiane di fondo a stile libero.",
+        "pl": "Zdominowała australijskie wyścigi długodystansowe stylem dowolnym."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "By how much did the United States beat Russia in the men's freestyle relay?",
+      "choices": [
+        "Four seconds",
+        "Two full seconds",
+        "One minute",
+        "Five seconds",
+        "Twenty-two hundredths of a second"
+      ],
+      "answerIndex": 4,
+      "hintKo": "It was less than a quarter of a second.",
+      "hintI18n": {
+        "en": "It was less than a quarter of a second.",
+        "ko": "0.25초 미만이었습니다.",
+        "zh-Hans": "不到四分之一秒。",
+        "ja": "4分の1秒未満でした。",
+        "es": "Fue menos de un cuarto de segundo.",
+        "hi": "यह एक चौथाई सेकंड से कम था।",
+        "de": "Es war weniger als eine Viertelsekunde.",
+        "vi": "Ít hơn một phần tư giây.",
+        "pt-BR": "Foi menos de um quarto de segundo.",
+        "id": "Selisihnya kurang dari seperempat detik.",
+        "fr": "C'était moins d'un quart de seconde.",
+        "ar": "كان أقل من ربع ثانية.",
+        "tr": "Çeyrek saniyeden azdı.",
+        "it": "Era meno di un quarto di secondo.",
+        "pl": "To było mniej niż ćwierć sekundy."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "Which upcoming Olympic Games are top swimmers now preparing for?",
+      "choices": [
+        "The twenty twenty-eight Los Angeles Games",
+        "The twenty twenty-four Paris Games",
+        "The twenty twenty Tokyo Games",
+        "The twenty thirty-six Games",
+        "The twenty sixteen Rio Games"
+      ],
+      "answerIndex": 0,
+      "hintKo": "They will be Kate Douglass's home Games in the United States.",
+      "hintI18n": {
+        "en": "They will be Kate Douglass's home Games in the United States.",
+        "ko": "그것은 미국에서 열리는 케이트 더글러스의 홈 올림픽이 될 것입니다.",
+        "zh-Hans": "那将是凯特·道格拉斯在美国的主场奥运会。",
+        "ja": "それはアメリカで行われるケイト・ダグラスの地元大会になります。",
+        "es": "Serán los Juegos en casa de Kate Douglass en Estados Unidos.",
+        "hi": "ये संयुक्त राज्य अमेरिका में केट डगलस के घरेलू खेल होंगे।",
+        "de": "Es werden Kate Douglass' Heimspiele in den USA sein.",
+        "vi": "Đó sẽ là kỳ Thế vận hội trên sân nhà của Kate Douglass tại Hoa Kỳ.",
+        "pt-BR": "Serão os Jogos em casa de Kate Douglass nos Estados Unidos.",
+        "id": "Itu akan menjadi Olimpiade kandang Kate Douglass di Amerika Serikat.",
+        "fr": "Ce seront les Jeux à domicile de Kate Douglass aux États-Unis.",
+        "ar": "ستكون هذه الألعاب الأولمبية على أرض كيت دوغلاس في الولايات المتحدة.",
+        "tr": "Kate Douglass'un ABD'deki ev sahibi olduğu Olimpiyatlar olacak.",
+        "it": "Saranno i Giochi in casa di Kate Douglass negli Stati Uniti.",
+        "pl": "Będą to igrzyska u siebie Kate Douglass w Stanach Zjednoczonych."
+      }
+    }
+  ]
+}

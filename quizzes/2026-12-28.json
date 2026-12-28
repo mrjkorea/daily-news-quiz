@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-28",
+  "date": "2026-12-28",
+  "title": "Daily News Quiz · 2026-12-28",
+  "headline": "France opens a new factory for tiny self-driving electric trams",
+  "questionCount": 6,
+  "questions": [
+    {
+      "id": 1,
+      "type": "MC",
+      "prompt": "Where did Urbanloop open its new capsule factory?",
+      "choices": [
+        "In Tomblaine, near Nancy in France",
+        "In London, near the river",
+        "In Madrid, in southern Spain",
+        "In Tokyo, near the harbour",
+        "In Toronto, by the lake"
+      ],
+      "answerIndex": 0,
+      "hintKo": "Look for the town near Nancy in eastern France.",
+      "hintI18n": {
+        "en": "Look for the town near Nancy in eastern France.",
+        "ko": "프랑스 동부 낭시 근처의 마을을 찾아보세요.",
+        "zh-Hans": "找找法国东部南锡附近的那个小镇。",
+        "ja": "フランス東部のナンシー近くの町を探してください。",
+        "es": "Busca el pueblo cerca de Nancy, en el este de Francia.",
+        "hi": "फ्रांस के पूर्व में नैंसी के पास वाला कस्बा देखें।",
+        "de": "Suchen Sie nach dem Ort nahe Nancy im Osten Frankreichs.",
+        "vi": "Hãy tìm thị trấn gần Nancy ở miền đông Pháp.",
+        "pt-BR": "Procure a cidade perto de Nancy, no leste da França.",
+        "id": "Cari kota dekat Nancy di Prancis timur.",
+        "fr": "Cherchez la ville près de Nancy, dans l’est de la France.",
+        "ar": "ابحث عن البلدة القريبة من نانسي في شرق فرنسا.",
+        "tr": "Fransa'nın doğusunda Nancy yakınındaki kasabayı arayın.",
+        "it": "Cerca la città vicino a Nancy, nella Francia orientale.",
+        "pl": "Poszukaj miasta niedaleko Nancy we wschodniej Francji."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MC",
+      "prompt": "Who first developed Urbanloop's self-driving rail vehicles in twenty seventeen?",
+      "choices": [
+        "A group of airline pilots",
+        "Nearly two hundred engineering students",
+        "A team of ski instructors",
+        "A national railway union",
+        "A car racing club"
+      ],
+      "answerIndex": 1,
+      "hintKo": "The company started at the University of Lorraine.",
+      "hintI18n": {
+        "en": "The company started at the University of Lorraine.",
+        "ko": "이 회사는 로렌 대학교에서 시작되었습니다.",
+        "zh-Hans": "这家公司始于洛林大学。",
+        "ja": "この会社はロレーヌ大学で始まりました。",
+        "es": "La empresa comenzó en la Universidad de Lorena.",
+        "hi": "यह कंपनी लोरेन विश्वविद्यालय में शुरू हुई थी।",
+        "de": "Das Unternehmen begann an der Universität Lothringen.",
+        "vi": "Công ty bắt đầu tại Đại học Lorraine.",
+        "pt-BR": "A empresa começou na Universidade de Lorraine.",
+        "id": "Perusahaan ini dimulai di Universitas Lorraine.",
+        "fr": "L’entreprise a débuté à l’Université de Lorraine.",
+        "ar": "بدأت الشركة في جامعة لورين.",
+        "tr": "Şirket Lorraine Üniversitesi'nde başladı.",
+        "it": "L'azienda è nata all'Università della Lorena.",
+        "pl": "Firma rozpoczęła działalność na Uniwersytecie Lotaryngii."
+      }
+    },
+    {
+      "id": 3,
+      "type": "MC",
+      "prompt": "Where were four of the first eight capsules shipped?",
+      "choices": [
+        "To Brazil",
+        "To Japan",
+        "To the United Arab Emirates",
+        "To Canada",
+        "To Australia"
+      ],
+      "answerIndex": 2,
+      "hintKo": "Think of the Middle Eastern country mentioned with Abu Dhabi.",
+      "hintI18n": {
+        "en": "Think of the Middle Eastern country mentioned with Abu Dhabi.",
+        "ko": "아부다비와 함께 언급된 중동 국가를 떠올려 보세요.",
+        "zh-Hans": "想想与阿布扎比一起提到的中东国家。",
+        "ja": "アブダビと一緒に言及された中東の国を思い浮かべてください。",
+        "es": "Piensa en el país de Oriente Medio mencionado junto con Abu Dabi.",
+        "hi": "अबू धाबी के साथ उल्लिखित मध्य पूर्वी देश के बारे में सोचें।",
+        "de": "Denken Sie an das mit Abu Dhabi genannte Land im Nahen Osten.",
+        "vi": "Hãy nghĩ đến quốc gia Trung Đông được nhắc cùng Abu Dhabi.",
+        "pt-BR": "Pense no país do Oriente Médio mencionado com Abu Dhabi.",
+        "id": "Pikirkan negara Timur Tengah yang disebut bersama Abu Dhabi.",
+        "fr": "Pensez au pays du Moyen-Orient mentionné avec Abou Dabi.",
+        "ar": "فكّر في الدولة الشرق أوسطية المذكورة مع أبو ظبي.",
+        "tr": "Abu Dabi ile birlikte anılan Orta Doğu ülkesini düşünün.",
+        "it": "Pensa al paese mediorientale menzionato con Abu Dhabi.",
+        "pl": "Pomyśl o bliskowschodnim kraju wspomnianym razem z Abu Zabi."
+      }
+    },
+    {
+      "id": 4,
+      "type": "MC",
+      "prompt": "What kind of Urbanloop line is planned for Paris Charles de Gaulle Airport?",
+      "choices": [
+        "A cable car above the runways",
+        "A fleet of twenty electric buses",
+        "A high-speed train to Belgium",
+        "Three twelve-seat capsules in underground tunnels",
+        "A ferry across a canal"
+      ],
+      "answerIndex": 3,
+      "hintKo": "The capsules will connect airport terminals underground.",
+      "hintI18n": {
+        "en": "The capsules will connect airport terminals underground.",
+        "ko": "캡슐은 공항 터미널을 지하로 연결할 것입니다.",
+        "zh-Hans": "这些胶囊舱将在地下连接机场航站楼。",
+        "ja": "カプセルは空港ターミナルを地下で結びます。",
+        "es": "Las cápsulas conectarán las terminales del aeropuerto bajo tierra.",
+        "hi": "कैप्सूल हवाई अड्डे के टर्मिनलों को भूमिगत रूप से जोड़ेंगे।",
+        "de": "Die Kapseln verbinden die Flughafenterminals unterirdisch.",
+        "vi": "Các khoang sẽ kết nối các nhà ga sân bay dưới lòng đất.",
+        "pt-BR": "As cápsulas conectarão os terminais do aeroporto no subsolo.",
+        "id": "Kapsul akan menghubungkan terminal bandara di bawah tanah.",
+        "fr": "Les capsules relieront les terminaux de l’aéroport en souterrain.",
+        "ar": "ستربط الكبسولات صالات المطار تحت الأرض.",
+        "tr": "Kapsüller havalimanı terminallerini yer altından bağlayacak.",
+        "it": "Le capsule collegheranno i terminal dell'aeroporto sottoterra.",
+        "pl": "Kapsuły połączą terminale lotniska pod ziemią."
+      }
+    },
+    {
+      "id": 5,
+      "type": "MC",
+      "prompt": "Why will a capsule be tested in Serre Chevalier starting in January?",
+      "choices": [
+        "To break a speed record on ice",
+        "To deliver food to mountain climbers",
+        "To train new bus drivers",
+        "To test solar panels on rooftops",
+        "To check how it runs in snow at high altitude"
+      ],
+      "answerIndex": 4,
+      "hintKo": "Serre Chevalier is a snowy ski resort in the French Alps.",
+      "hintI18n": {
+        "en": "Serre Chevalier is a snowy ski resort in the French Alps.",
+        "ko": "세르 슈발리에는 프랑스 알프스의 눈 덮인 스키 리조트입니다.",
+        "zh-Hans": "塞尔舍瓦利耶是法国阿尔卑斯山的一个滑雪胜地。",
+        "ja": "セール・シュヴァリエはフランスアルプスの雪深いスキーリゾートです。",
+        "es": "Serre Chevalier es una estación de esquí nevada en los Alpes franceses.",
+        "hi": "सेर शेवालिए फ्रांसीसी आल्प्स में एक बर्फीला स्की रिसॉर्ट है।",
+        "de": "Serre Chevalier ist ein verschneites Skigebiet in den französischen Alpen.",
+        "vi": "Serre Chevalier là một khu nghỉ dưỡng trượt tuyết phủ tuyết ở dãy Alps của Pháp.",
+        "pt-BR": "Serre Chevalier é uma estação de esqui nevada nos Alpes franceses.",
+        "id": "Serre Chevalier adalah resor ski bersalju di Pegunungan Alpen Prancis.",
+        "fr": "Serre Chevalier est une station de ski enneigée dans les Alpes françaises.",
+        "ar": "سير شوفالييه منتجع تزلج مغطى بالثلوج في جبال الألب الفرنسية.",
+        "tr": "Serre Chevalier, Fransız Alpleri'nde karlı bir kayak merkezidir.",
+        "it": "Serre Chevalier è una località sciistica innevata nelle Alpi francesi.",
+        "pl": "Serre Chevalier to ośnieżony ośrodek narciarski we francuskich Alpach."
+      }
+    },
+    {
+      "id": 6,
+      "type": "MC",
+      "prompt": "How much of the capsules' materials are sourced inside France?",
+      "choices": [
+        "About ten percent",
+        "More than ninety percent",
+        "About half",
+        "Less than twenty percent",
+        "Exactly seventy percent"
+      ],
+      "answerIndex": 1,
+      "hintKo": "Almost all parts come from inside France.",
+      "hintI18n": {
+        "en": "Almost all parts come from inside France.",
+        "ko": "거의 모든 부품이 프랑스 국내에서 나옵니다.",
+        "zh-Hans": "几乎所有零件都来自法国国内。",
+        "ja": "部品はほとんどすべてフランス国内から調達されています。",
+        "es": "Casi todas las piezas proceden de dentro de Francia.",
+        "hi": "लगभग सभी हिस्से फ्रांस के अंदर से आते हैं।",
+        "de": "Fast alle Teile stammen aus Frankreich.",
+        "vi": "Hầu hết tất cả các bộ phận đều đến từ trong nước Pháp.",
+        "pt-BR": "Quase todas as peças vêm de dentro da França.",
+        "id": "Hampir semua komponen berasal dari dalam Prancis.",
+        "fr": "Presque toutes les pièces viennent de l’intérieur de la France.",
+        "ar": "تأتي جميع الأجزاء تقريبًا من داخل فرنسا.",
+        "tr": "Parçaların neredeyse tamamı Fransa içinden geliyor.",
+        "it": "Quasi tutti i componenti provengono dall'interno della Francia.",
+        "pl": "Prawie wszystkie części pochodzą z terenu Francji."
+      }
+    }
+  ]
+}

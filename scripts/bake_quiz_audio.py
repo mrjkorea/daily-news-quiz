@@ -36,7 +36,6 @@ def tts(text: str, out: Path, key: str) -> None:
     body = {
         "text": f"{EMOTION} {text.strip()}",
         "reference_id": QUIZ_VOICE,
-        "prosody": {"speed": 1.0, "volume": 0, "normalize_loudness": True},
         "format": "mp3",
         "sample_rate": 44100,
         "mp3_bitrate": 128,
